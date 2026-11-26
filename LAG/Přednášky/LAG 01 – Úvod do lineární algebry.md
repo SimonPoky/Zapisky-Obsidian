@@ -42,7 +42,7 @@ Témata: `číselné těleso` · `soustavy 2 × 2` · `axiomy` · `lineární pr
 >
 > *==předpoklad== = co musí platit, aby věta fungovala · **tvrzení** = co věta slibuje*
 
-^priklad-vety
+^veta-jedno-reseni
 
 > [!lidsky] Lidsky
 > Dělit smíš jen nenulovým číslem. Pro $a = 0$ má rovnice $0 \cdot x = b$ buď žádné řešení ($b \neq 0$), nebo nekonečně mnoho ($b = 0$, vyhovuje každé $x$).

@@ -3,7 +3,7 @@ aliases: ["rezoluční metoda", "rezoluční metodou", "ověření důsledku rez
 tags: [pojem, LGR]
 predmet: LGR
 prednaska: 12
-zdroj: "handout 7, slajdy 34–40"
+zdroj: "handout 7, slajd 4 a slajdy 34–40"
 ---
 
 # rezoluční metoda v predikátové logice
@@ -15,4 +15,4 @@ zdroj: "handout 7, slajdy 34–40"
 
 **Formálně:** S ⊨ φ ⟺ S ∪ {¬φ} nesplnitelná ⟺ Kl(S ∪ {¬φ}) nesplnitelná ⟺ ff ∈ R*(Kl(S ∪ {¬φ}))
 
-**Definice:** [[LGR 12 – Unifikace, rezoluce v predikátové logice a první grafy#^def-rezolucni-metoda-pl|přednáška 12, 12. 11. 2026]] · handout 7, slajdy 34–40
+**Definice:** [[LGR 12 – Unifikace, rezoluce v predikátové logice a první grafy#^def-rezolucni-metoda-pl|přednáška 12, 12. 11. 2026]] · handout 7, slajd 4 a slajdy 34–40

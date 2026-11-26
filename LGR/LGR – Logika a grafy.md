@@ -10,7 +10,7 @@ tags: [predmet, LGR]
 
 [Přednášky: prezentace a videa ↗](https://math.fel.cvut.cz/en/people/gollova/lgr/lgr-prednaska.html) · [Prezentace 1 (PDF) ↗](https://math.fel.cvut.cz/en/people/gollova/lgr/lgr_1.pdf) · [Stránka předmětu ↗](https://math.fel.cvut.cz/en/people/gollova/lgr.html) · [Literatura ↗](https://math.fel.cvut.cz/en/people/gollova/lgr/lgr-literatura.html) · [Testy v Moodle ↗](https://moodle.fel.cvut.cz/course/view.php?id=10550) · [Videopřednášky (YouTube) ↗](https://www.youtube.com/playlist?list=PLQL6z4JeTTQkjV5JYF0gB599ekq4zFfPK)
 
-**Kartičky:** 299 povinných + 100 příkladů · [otevřít aplikaci ↗](https://claude.ai/artifact/3CKfKeuwtwrWiz3FSfSh5B) · [[Archiv přednášek#Kartičky|jak to funguje]]
+**Kartičky:** 333 povinných + 109 příkladů · [otevřít aplikaci ↗](https://claude.ai/artifact/3CKfKeuwtwrWiz3FSfSh5B) · [[Archiv přednášek#Kartičky|jak to funguje]]
 
 ## Přednášky
 
@@ -26,6 +26,7 @@ tags: [predmet, LGR]
 - **5. 11. 2026** [[LGR 10 – Zákony pro kvantifikátory, prenexní tvar a skolemizace|Zákony pro kvantifikátory, prenexní tvar a skolemizace]] · sémantický důsledek sentencí, negování a pořadí kvantifikátorů, vytýkání, prenexní tvar, skolemizace
 - **6. 11. 2026** [[LGR 11 – Klauzální tvar a rezolventy v predikátové logice|Klauzální tvar a rezolventy v predikátové logice]] · algoritmus převodu na klauzule, Kl(φ) ≈ φ, skolemizace na modelu, skolemizace po větvích, negace před skolemizací, rezolventy, konflikt na části universa, dosazení termu
 - **12. 11. 2026** [[LGR 12 – Unifikace, rezoluce v predikátové logice a první grafy|Unifikace, rezoluce v predikátové logice a první grafy]] · povolené substituce, unifikační algoritmus, maximální unifikátor, rezolventa formálně, rezoluční princip a metoda, nekonečná výroba rezolvent, nerozhodnutelnost, graf, Kn, Dn, bipartitní graf, Km,n
+- **19. 11. 2026** [[LGR 13 – Skóre grafu, podgrafy, izomorfismus a souvislost|Skóre grafu, podgrafy, izomorfismus a souvislost]] · stupeň, handshaking lemma, regulární graf, skóre, věta o skóre, multigraf, podgraf, faktor, indukovaný podgraf, izomorfismus, Pn, Cn, sled, tah, cesta, kružnice, lemma o zkrácení na cestu, souvislost, komponenty
 
 ## Plán semestru
 
@@ -58,6 +59,7 @@ tags: [predmet, LGR]
 - [[atomická formule]] · Predikát s dosazenými termy P(t₁, …, tₙ) nebo rovnost t₁ = t₂; nejjednodušší tvrzení.
 - [[bipartitní graf]] · Vrcholy jdou rozdělit na partity V₁, V₂ tak, že hrany vedou jen mezi nimi.
 - [[booleovská funkce]] · Sloupec pravdivostní tabulky: f : {0, 1}ⁿ → {0, 1}. Pro n proměnných jich je 2^(2ⁿ).
+- [[cesta]] · Pₙ: n hran, n + 1 vrcholů; v grafu procházka bez opakování vrcholů.
 - [[čisté proměnné]] · Žádná proměnná není ve formuli volná i vázaná; dosáhne se legálním přejmenováním.
 - [[disjunktivní normální forma]] · DNF: disjunkce mintermů. Má ji každá formule.
 - [[diskrétní graf]] · Dₙ: n vrcholů, žádná hrana.
@@ -68,6 +70,7 @@ tags: [predmet, LGR]
 - [[eliminace konjunkce]] · ∧e₁, ∧e₂: z φ ∧ ψ smíš vzít φ i ψ.
 - [[eliminace negace]] · ¬e: φ a ¬φ naráz dají spor ⊥.
 - [[eliminace sporu]] · ⊥e: ze sporu plyne cokoli.
+- [[faktor grafu]] · Podgraf se všemi vrcholy, vyhazují se jen hrany.
 - [[formule]] · Výrok zapsaný z proměnných, spojek a závorek podle pravidel. α, β zastupují libovolnou formuli.
 - [[formule predikátové logiky]] · Z atomických formulí spojkami a kvantifikátory ∀x, ∃x.
 - [[funkční symbol]] · Jméno operace, která z objektů vyrobí objekt: f(x) následník; v interpretaci Uⁿ → U.
@@ -76,22 +79,28 @@ tags: [predmet, LGR]
 - [[hodnota termu]] · Prvek universa, který term označuje při kontextu: ⟦x + 1⟧ρ = 8 pro ρ(x) = 7.
 - [[hrana]] · Dvouprvková množina {u, v} = uv; u, v jsou její koncové vrcholy.
 - [[implikace]] · Slib „jestliže α, pak β“. Nepravdivá jen pro 1 ⇒ 0.
+- [[indukovaný podgraf]] · Vybrané vrcholy a všechny hrany mezi nimi.
 - [[interpretace]] · (U, ⟦−⟧): universum a význam každého predikátu, funkce a konstanty.
 - [[iterace]] · it: už odvozenou formuli smíš zopakovat, i do vnořeného boxu.
+- [[izomorfní grafy]] · Liší se jen jmény vrcholů: bijekce f s uv ∈ E₁ ⟺ f(u)f(v) ∈ E₂.
 - [[jazyk predikátové logiky]] · Logické symboly (proměnné, spojky, ∀, ∃, =) a speciální: Pred, Func, Kons s aritami.
 - [[klauzální tvar]] · Kl(S): formule rozsekané přes CNF na klauzule bez tautologií; splnitelný iff S splnitelná.
 - [[klauzální tvar predikátové logiky]] · Kl(φ) osmi kroky: prenexní tvar, CNF, skolemizace, ∀ pod ∧, rozdělení; jen ekvisplnitelný s φ.
 - [[klauzule predikátové logiky]] · jen ∀ vpředu, za nimi disjunkce literálů
 - [[komplementární literály]] · x a ¬x: stejná proměnná jednou pozitivně, jednou negativně.
+- [[komponenta souvislosti]] · Maximální souvislý podgraf, „ostrov“ grafu.
 - [[konjunktivní normální forma]] · CNF: konjunkce maxtermů. Má ji každá formule.
 - [[konstantní symbol]] · Jméno jednoho konkrétního objektu, např. a pro dvojku.
 - [[kontext proměnných]] · ρ : Var → U, tabulka dosazení: za co právě stojí každá proměnná.
 - [[kontradikce]] · Formule nepravdivá v každém ohodnocení, např. a ∧ ¬a.
 - [[kontradikce predikátové logiky]] · Sentence bez modelu, nepravdivá v každé interpretaci.
 - [[korektní důkazový systém]] · Co jde odvodit, to platí: S ⊢ φ ⇒ S ⊨ φ.
+- [[kružnice]] · Cₙ: n vrcholů v kruhu, n ≥ 3; v grafu uzavřená cesta s aspoň jednou hranou.
 - [[kvantifikátor]] · ∀x „pro každé“, ∃x „existuje“; váže silněji než spojky.
 - [[legální přejmenování]] · Přejmenování vázané proměnné, při kterém se žádná volná proměnná nestane vázanou.
 - [[lemma o literálech řádku]] · u(φ) = 1 ⇒ L_u ⊢ φ, jinak L_u ⊢ ¬φ.
+- [[lemma o podávání rukou]] · Handshaking lemma: Σ d(v) = 2|E|; lichých vrcholů je sudý počet.
+- [[lemma o zkrácení na cestu]] · Ze sledu z u do v jde vystřihnout cestu z u do v, ne delší.
 - [[literál]] · Proměnná nebo její negace: a, ¬a.
 - [[literály řádku]] · L_u: x, nebo ¬x podle u(x); řádek tabulky jako množina literálů.
 - [[logická ekvivalence]] · φ ⊣⊢ ψ: každá jde odvodit z druhé; totéž co |=| díky úplnosti.
@@ -107,6 +116,7 @@ tags: [predmet, LGR]
 - [[negování kvantifikátorů]] · ¬∀x α |=| ∃x ¬α, ¬∃x α |=| ∀x ¬α
 - [[nerozhodnutelnost splnitelnosti v predikátové logice]] · Žádný algoritmus vždy nezastaví se správnou odpovědí na „je S splnitelná?“.
 - [[nezávislost sentence na kontextu]] · Sentence platí v I buď při každém kontextu, nebo při žádném.
+- [[obecný graf]] · (V, E, ε): povoluje smyčky a paralelní hrany (multigraf).
 - [[obecný uzávěr formule]] · ∀ před každou volnou proměnnou, udělá ze šablony sentenci
 - [[obměněná implikace]] · φ ⇒ ψ ⊨⊨ ¬ψ ⇒ ¬φ; základ důkazu obměnou.
 - [[obohacený jazyk]] · Původní jazyk plus nové symboly ze skolemizace; v něm je napsaný Kl(φ).
@@ -114,6 +124,7 @@ tags: [predmet, LGR]
 - [[odvození]] · Důkaz po řádcích, každý řádek s pravidlem a odkazem; na konci φ, boxy zavřené.
 - [[otevřená formule]] · Formule bez vázaných proměnných, např. S(x).
 - [[Peirceova šipka]] · NOR, „ani jedno“. Sama tvoří úplný systém spojek.
+- [[podgraf]] · Některé vrcholy a některé hrany mezi nimi: V′ ⊆ V, E′ ⊆ E.
 - [[pomocný předpoklad]] · Lokální předpoklad otevírá box; jeho formule platí jen uvnitř boxu.
 - [[populace rezolvent]] · R*(S): S a všechny rezolventy, rezolventy rezolvent atd.; pravdivá tam, kde S.
 - [[povolená substituce]] · Dosazení termu za proměnnou, které dá důsledek: x := y, x := a, x := g(…) bez x.
@@ -132,6 +143,7 @@ tags: [predmet, LGR]
 - [[princip slabé indukce]] · Domino: základ n₀ a krok z n na n + 1.
 - [[přirozená dedukce]] · Důkazový systém bez axiomů: ke každé spojce pravidlo zavedení (i) a odstranění (e).
 - [[reductio ad absurdum]] · RAA, důkaz sporem: z ¬φ vyjde spor, tedy φ.
+- [[regulární graf]] · Všechny vrcholy stejného stupně r; pro n, r lichá neexistuje.
 - [[rezoluční metoda v predikátové logice]] · S ⊨ φ: Kl(S ∪ {¬φ}) a rezoluce; ff = důsledek platí, zastavení bez ff = neplatí.
 - [[rezoluční princip]] · Konečná S je splnitelná, právě když ff ∉ R*(S).
 - [[rezoluční princip predikátové logiky]] · Konečná S je nesplnitelná, právě když ff ∈ R*(S); R*(S) může být nekonečná.
@@ -147,19 +159,24 @@ tags: [predmet, LGR]
 - [[skolemizace]] · ∃ nahradí nový symbol, zachová jen splnitelnost
 - [[skolemizace po větvích]] · Algoritmus 2: ∃y nahradí funkce proměnných těch ∀, které jsou nad ním ve stromu.
 - [[skolemizační symbol]] · nová konstanta nebo funkce pojmenovávající svědka
+- [[skóre grafu]] · Stupně vrcholů seřazené sestupně; stejné skóre ⇏ izomorfní.
 - [[slabá věta o úplnosti]] · ⊢ φ ⟺ ⊨ φ: věty výrokové logiky jsou právě tautologie.
+- [[sled]] · Procházka po hranách, opakovat se smí cokoli.
+- [[souvislý graf]] · Mezi každými dvěma vrcholy cesta (ekvivalentně sled).
 - [[splnitelná formule]] · Pravdivá aspoň v jednom ohodnocení.
 - [[splnitelná množina formulí]] · Existuje ohodnocení, kde platí všechny formule naráz. Prázdná množina je splnitelná.
 - [[splnitelná množina sentencí]] · existuje interpretace, kde platí všechny naráz
 - [[splnitelná sentence]] · Sentence, která má aspoň jeden model.
 - [[sporný důkazový systém]] · Odvodí úplně všechno, i φ a ¬φ; nic nerozliší.
 - [[strukturální indukce]] · Vlastnost pro proměnné a její zachování každou spojkou ⇒ platí pro všechny formule.
+- [[stupeň vrcholu]] · d(v): počet hran z vrcholu v.
 - [[svědek pravdivosti]] · Prvek d, jehož dosazením za x platí φ; dokazuje ∃x φ.
 - [[svědek splnitelnosti]] · Ohodnocení, kde platí celá množina; z rezoluční tabulky se hledá pozpátku.
 - [[symbol rovnosti]] · = je logický symbol: v každé interpretaci znamená „tentýž prvek universa“.
 - [[syntaktická věta o dedukci]] · S ∪ {φ} ⊢ ψ, právě když S ⊢ φ ⇒ ψ.
 - [[syntaktická věta o kompaktnosti]] · S ⊢ φ, právě když S′ ⊢ φ pro nějakou konečnou S′ ⊆ S.
 - [[syntaktický strom]] · Stavba formule: listy proměnné, kořen poslední spojka, podstromy podformule.
+- [[tah]] · Sled bez opakování hran.
 - [[tautologická ekvivalence]] · Dvě formule se stejnou hodnotou v každém ohodnocení (stejný sloupec tabulky).
 - [[tautologická ekvivalence predikátové logiky]] · sentence se stejnými modely
 - [[tautologie]] · Formule pravdivá v každém ohodnocení, např. a ∨ ¬a.
@@ -181,6 +198,8 @@ tags: [predmet, LGR]
 - [[věta o korektnosti]] · S ⊢ φ ⇒ S ⊨ φ: přirozená dedukce nedokáže nepravdu.
 - [[věta o normálních formách]] · Ke každé formuli existuje ekvivalentní DNF i CNF (ne jednoznačně).
 - [[věta o sémantickém důkazu sporem]] · S ⊨ φ právě když S ∪ {¬φ} je nesplnitelná.
+- [[věta o skóre]] · Škrtni d₁, od dalších d₁ čísel odečti 1, setřiď; skóre ⟺ zkrácená je skóre.
+- [[věta o skóre obecného grafu]] · S multigrafy je skórem každá posloupnost se sudým součtem.
 - [[věta o úplnosti]] · S ⊢ φ ⟺ S ⊨ φ: odvoditelné = pravdivé.
 - [[věta výrokové logiky]] · Formule φ s ⊢ φ, dokazatelná bez předpokladů.
 - [[volná proměnná]] · Má ve formuli aspoň jeden volný výskyt.

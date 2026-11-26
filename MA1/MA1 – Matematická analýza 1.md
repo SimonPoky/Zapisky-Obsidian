@@ -10,7 +10,7 @@ tags: [predmet, MA1]
 
 [Handouty ke všem přednáškám (PDF) ↗](https://math.fel.cvut.cz/en/people/velebil/files/b0b01ma1/ma1_handout_all.pdf) · [Stránka předmětu ↗](https://math.fel.cvut.cz/en/people/velebil/teaching/b0b01ma1.html) · [Požadavky ↗](https://math.fel.cvut.cz/en/people/velebil/teaching/b0b01ma1_pozadavky.html) · [Ukázka zkoušky ↗](https://math.fel.cvut.cz/en/people/velebil/files/b0b01ma1/ma1_ukazka_2026.pdf) · [Ukázka testu 1 ↗](https://math.fel.cvut.cz/en/people/velebil/files/b0b01ma1/ma1_pisemka01_ukazka_2026.pdf) · [Ukázka testu 2 ↗](https://math.fel.cvut.cz/en/people/velebil/files/b0b01ma1/ma1_pisemka02_ukazka_2026.pdf)
 
-**Kartičky:** 376 povinných + 134 příkladů · [otevřít aplikaci ↗](https://claude.ai/artifact/3CKfKeuwtwrWiz3FSfSh5B) · [[Archiv přednášek#Kartičky|jak to funguje]]
+**Kartičky:** 427 povinných + 149 příkladů · [otevřít aplikaci ↗](https://claude.ai/artifact/3CKfKeuwtwrWiz3FSfSh5B) · [[Archiv přednášek#Kartičky|jak to funguje]]
 
 ## Přednášky
 
@@ -29,6 +29,8 @@ tags: [predmet, MA1]
 - **5. 11. 2026** [[MA1 13 – Racionální funkce a typické integrály|Racionální funkce a typické integrály]] · dělení polynomů se zbytkem, násobnost kořene, základní věta algebry, ireducibilní polynomy, parciální zlomky, doplnění na čtverec, polynom krát sinus, polynom krát exponenciála, exponenciála krát sinus
 - **11. 11. 2026** [[MA1 14 – Nevlastní integrál, délka křivky a objem rotačního tělesa|Nevlastní integrál, délka křivky a objem rotačního tělesa]] · ∫ₐᵇ f = lim ∫ₐˣ f, nevlastní integrál, integrál do ±∞, konečně mnoho nespojitostí, konverguje a diverguje, signum nemá primitivní funkci, Darbouxova vlastnost, obecná věta o určitém integrálu, plocha mezi grafy, délka křivky, objem rotačního tělesa
 - **18. 11. 2026** [[MA1 15 – Momenty, střední hodnota, sinus, kosinus a logaritmus|Momenty, střední hodnota, sinus, kosinus a logaritmus]] · průměr funkce, první moment, těžiště, hustota, střední hodnota, exponenciální rozdělení, π jako integrál, funkce P(z), cos a sin z plochy výseče, (cos x)′ = −sin x, lim sin h / h, 10ˣ a log₁₀, ln x = ∫₁ˣ dt/t, ln součinu, Eulerovo číslo e
+- **19. 11. 2026** [[MA1 16 – Konvoluční filtry a prostory spojitých funkcí|Konvoluční filtry a prostory spojitých funkcí]] · vyhlazení signálu, konvoluce, f ⋆ g = g ⋆ f, box, tent, B-spline a Gaussův filtr, problém aproximace, Cᵏ([a; b]) a C∞([a; b]), Cᵏ ⊆ Cᵐ pro k ≥ m, nekonečná dimenze, norma, sup-norma, vzdálenost ‖f − g‖∞
+- **25. 11. 2026** [[MA1 17 – Skalární součin, L²-norma a okolí funkcí|Skalární součin, L²-norma a okolí funkcí]] · skalární součin a norma z něj, rovnoběžníková rovnost, sup-norma nevzniká ze skalárního součinu, safety critical, ⟨f ∣ g⟩ = ∫ₐᵇ fg, ∫ f² = 0 ⇒ f = 0, L²-norma, otevřené ε-okolí funkce v ‖·‖∞ a ‖·‖₂
 
 ## Slovníček pojmů
 
@@ -39,6 +41,8 @@ tags: [predmet, MA1]
 - [[aditivita integrálu]] · Integrál se sčítá po kouscích: ∫ₐᵛ f = ∫ₐᵘ f + ∫ᵤᵛ f.
 - [[aditivní systém intervalů]] · Dva překrývající se dobré úseky se dají slepit v dobrý úsek.
 - [[Archimedova vlastnost]] · Krokem libovolné kladné délky dojdeš za libovolné číslo, proto inf{1/n} = 0.
+- [[B-spline filtr]] · Tent ⋆ tent, hladký zvon na [−2; 2].
+- [[box filtr]] · Obdélník s plochou 1, konvoluce s ním je klouzavý průměr.
 - [[Carathéodoryho trik]] · f′(p) existuje ⇔ f(x) − f(p) = f*(x)(x − p) se spojitou f*; pak f′(p) = f*(p).
 - [[Cauchyova věta]] · Lagrange pro dvě funkce se společným t: (f(b) − f(a))g′(t) = (g(b) − g(a))f′(t).
 - [[celá čísla]] · Postavená z dvojic přirozených čísel: (5, 8) „kóduje“ rozdíl 5 − 8 = −3.
@@ -68,6 +72,8 @@ tags: [predmet, MA1]
 - [[fundamentální věta kalkulu]] · Integrál spojité f existuje, (∫ₐˣ f)′ = f a ∫ₐˣ f = F(x) − F(a) pro primitivní F.
 - [[funkce P(z)]] · Plocha výseče jednotkového kruhu řezané v z; klesá od π/2 k 0.
 - [[funkce signum]] · Funkce, která vrátí jen znaménko čísla: −1 pro záporná, 0 pro nulu, 1 pro kladná.
+- [[funkce třídy Cᵏ]] · Má spojité derivace až do řádu k.
+- [[Gaussův filtr]] · Zvon normálního rozdělení, váhy nikde nulové.
 - [[globální minimum]] · f(p) ≤ f(x) pro všechna x z definičního oboru, ne jen v okolí.
 - [[gradient descent]] · Hledání minima kroky xᵢ₊₁ = xᵢ − γ · f′(xᵢ); ukázka navíc, základ učení neuronových sítí.
 - [[Hasseův diagram]] · Obrázek uspořádání: menší prvky níž, čáry jen mezi přímými sousedy.
@@ -96,8 +102,11 @@ tags: [predmet, MA1]
 - [[konvexita pomocí druhé derivace]] · f″ ≥ 0 ⇒ konvexní, f″ > 0 ⇒ ryze konvexní; naopak ne (x⁴).
 - [[konvexita pomocí první derivace]] · Konvexní ⇔ f′ neklesající, ryze konvexní ⇔ f′ rostoucí.
 - [[konvexní funkce]] · Miska: tětiva leží nad grafem, f(ax₁ + (1 − a)x₂) ≤ af(x₁) + (1 − a)f(x₂).
+- [[konvoluce]] · (f ⋆ g)(x) = ∫ f(t)·g(x − t) dt, vážený průměr g s vahami f.
 - [[kosinus]] · Jediné z s P(z) = x/2: kde říznout výseč s obloukem x.
 - [[l'Hospitalovo pravidlo]] · U typu 0/0 a ?/|±∞| je lim f/g = lim f′/g′, pokud ta druhá existuje. Jen implikace.
+- [[L²-norma]] · ‖f‖₂ = √∫ₐᵇ f²: velikost funkce jako odmocnina z plochy pod f²; úzká špička přispěje málo.
+- [[L²-skalární součin]] · ⟨f ∣ g⟩ = ∫ₐᵇ fg: skalární součin funkcí, obdoba součtu součinů složek.
 - [[Lagrangeova věta]] · Někde uvnitř je tečna rovnoběžná se sečnou: (f(b) − f(a))/(b − a) = f′(t).
 - [[lemma o konvexních funkcích]] · Konvexní f s derivací: tečna pod grafem, lokální minimum je globální, Jensen.
 - [[limita posloupnosti z limity funkce]] · má-li f(x) limitu pro x → +∞, má stejnou limitu i posloupnost f(n)
@@ -122,11 +131,14 @@ tags: [predmet, MA1]
 - [[násobnost kořene]] · Kolikrát lze z polynomu vytknout závorku (x − p).
 - [[neklesající funkce]] · x₁ < x₂ ⇒ f(x₁) ≤ f(x₂); rovné úseky povolené. Nerostoucí obráceně, monotónní = jedno z toho.
 - [[neklesající posloupnost]] · Členy se nezmenšují; limita je vždy supremum (i +∞).
+- [[nekonečně hladká funkce]] · Spojité derivace všech řádů.
 - [[nerovnost ve směru]] · Nerovnost, která platí jen „nakonec“, na jednom kusu směru blízko cíle.
 - [[neurčitý výraz]] · 0/0, ∞/∞, 0 · ∞, 1^∞…: z limit částí nepoznáš výsledek, musí se počítat dál.
 - [[nevlastní integrál]] · Integrál funkce, která je spojitá jen do kraje intervalu (u kraje může utíkat do nekonečna nebo nebýt definovaná): spočítáš plochu do x a pošleš x ke kraji.
 - [[nevlastní limita]] · Limita rovná ±∞. Vlastní je reálné číslo; rozhoduje výsledek, ne směr.
 - [[nezápornost integrálu]] · f ≥ 0 na [a; b] ⇒ ∫ₐᵇ f ≥ 0; důsledek omezenosti.
+- [[norma]] · „délka“ vektoru: nezáporná, homogenní, trojúhelníková nerovnost.
+- [[norma indukovaná skalárním součinem]] · ‖x‖ = √⟨x ∣ x⟩; každý skalární součin dá normu, obráceně ne.
 - [[nutná podmínka inflexe]] · Inflexe v p ⇒ f″(p) = 0; naopak ne (x⁴ v nule).
 - [[nutná podmínka lokálního extrému]] · Lokální extrém a existující f′(p) ⇒ f′(p) = 0. Obráceně neplatí (x³ v nule).
 - [[obecná věta o určitém integrálu]] · Když se nějaká veličina sčítá po kouscích intervalu a na každém kousku ji odhadneš zespoda i shora stejným vzorcem g ⋆ h (jen s minimy a maximy), pak je to integrál z g ⋆ h.
@@ -136,6 +148,7 @@ tags: [predmet, MA1]
 - [[omezenost integrálu]] · (v − u) · min f ≤ ∫ᵤᵛ f ≤ (v − u) · max f: plocha mezi dvěma obdélníky.
 - [[omezenost ve směru]] · |f| ≤ c na některém kusu směru.
 - [[ostrý lokální extrém]] · Kolem p jsou všechny hodnoty přísně větší (ostré minimum) nebo přísně menší (ostré maximum).
+- [[otevřené ε-okolí funkce]] · Uε(f) = {g ∣ ‖f − g‖ < ε}; v sup-normě pás ±ε kolem grafu.
 - [[parciální zlomek]] · Nejjednodušší kostka racionálních funkcí: ve jmenovateli mocnina jednoho ireducibilního polynomu, v čitateli konstanta (u lineárního) nebo lineární výraz (u kvadratického).
 - [[per partes se zacyklením]] · U exponenciála krát sin/cos dají dvě per partes zase původní integrál I; vznikne rovnice I = (známé) − I a z ní se I vyjádří.
 - [[podmnožina]] · A ⊆ B: všechno z A je i v B. Prázdná množina je podmnožinou čehokoliv.
@@ -150,6 +163,8 @@ tags: [predmet, MA1]
 - [[přirozená čísla]] · 0, 1, 2, … postavená z ∅: číslo n je množina všech menších čísel.
 - [[přirozený logaritmus]] · Plocha pod 1/t od 1 do x: ln x = ∫₁ˣ dt/t pro x > 0.
 - [[prostá funkce]] · Různé vstupy dají různé výstupy; žádnou hodnotu nenabude dvakrát.
+- [[prostor C∞]] · Lineární prostor nekonečně hladkých funkcí na [a; b].
+- [[prostor Cᵏ]] · Lineární prostor funkcí třídy Cᵏ na [a; b]; C([a; b]) = spojité.
 - [[prstencové okolí]] · Okolí bodu p bez bodu p; hodnota v p limitu neovlivní.
 - [[průměr funkce]] · Výška obdélníku se stejnou plochou jako pod grafem: 1/(b − a) · ∫ₐᵇ f.
 - [[první moment]] · Otáčivý účinek hmoty vzhledem k počátku: ∫ₐᵇ t · f(t) dt.
@@ -158,6 +173,7 @@ tags: [predmet, MA1]
 - [[reálná čísla]] · Racionální přímka se zaplněnými dírami: úplné uspořádané těleso Dedekindových řezů.
 - [[rekurzivní definice]] · Úloha spočítaná pomocí o krok menší úlohy plus kotva, kde se zastavit.
 - [[Rolleova věta]] · f(a) = f(b) a derivace na [a; b] ⇒ někde uvnitř vodorovná tečna, f′(t) = 0.
+- [[rovnoběžníková rovnost]] · ‖x − y‖² + ‖x + y‖² = 2(‖x‖² + ‖y‖²); platí jen pro normy ze skalárního součinu.
 - [[rozklad na parciální zlomky]] · Opak sčítání zlomků: ryze lomenou funkci rozložíš na součet parciálních zlomků, protože ty umíš zintegrovat substitucí.
 - [[rozšířená přirozená čísla]] · ℕ s umělým stropem +∞, aby každá množina měla supremum. 0 · ∞ se nedefinuje.
 - [[rozšířená reálná čísla]] · ℝ ∪ {−∞, +∞}; −∞ = (∅, ℚ), +∞ = (ℚ, ∅). Každá množina tu má supremum.
@@ -168,6 +184,7 @@ tags: [predmet, MA1]
 - [[ryze monotónní funkce]] · Rostoucí (x₁ < x₂ ⇒ f(x₁) < f(x₂)) nebo klesající; rostoucí je výtah jen nahoru.
 - [[shora omezená množina]] · Množina se stropem: existuje u ≥ všem prvkům. Zdola omezená má podlahu.
 - [[sinus]] · Výška bodu na kružnici: √(1 − cos² x) pro x ∈ [0; π].
+- [[skalární součin]] · Symetrické, lineární, pozitivně definitní ⟨x ∣ y⟩; dává délku, úhly a kolmost.
 - [[směr]] · Odkud se blížíme k cíli: vnořené neprázdné množiny s prázdným průnikem, cíl do nich nepatří.
 - [[směr substituce]] · Zprava doleva bezpečné, zleva doprava musíš najít a, b s φ(a), φ(b) rovnými mezím.
 - [[spojitá náhodná veličina]] · Náhodné číslo, u kterého je pravděpodobnost intervalu plocha pod hustotou.
@@ -175,11 +192,13 @@ tags: [predmet, MA1]
 - [[spojitost v bodě]] · Limita v bodě p existuje a rovná se f(p): graf jde přes p bez zvednutí tužky.
 - [[stacionární bod]] · Bod s f′(p) = 0, vodorovná tečna. Nemusí to být extrém.
 - [[střední hodnota]] · Dlouhodobý průměr náhodné veličiny: ∫ t · f(t) dt přes celé ℝ.
+- [[sup-norma]] · ‖f‖∞ = max |f(t)|, největší výchylka.
 - [[supremum]] · Nejnižší strop, nejmenší horní odhad. Existuje i tam, kde chybí maximum.
 - [[tabulka primitivních funkcí]] · Tabulka derivací pozpátku: tⁿ, 1/t, eᵗ, sin, cos, arcsin, arctan…
 - [[Taylorův polynom]] · Tₙ(f, p)(x) = Σ f⁽ᵏ⁾(p)/k! · (x − p)ᵏ: polynom se stejnými derivacemi v p do řádu n jako f.
 - [[Taylorův polynom exponenciály]] · Tₙ(eˣ, 0)(x) = 1 + x + x²/2! + … + xⁿ/n!; doporučeno zapamatovat.
 - [[tečna]] · Limitní poloha sečen v bodě [p; f(p)]: y = f(p) + f′(p)(x − p).
+- [[tent filtr]] · Stříška 1 − |x| = box½ ⋆ box½.
 - [[těžiště]] · Bod, kde tyč s hustotou f podepřeš: moment lomeno celková hmotnost.
 - [[určitý integrál]] · Číslo ∫ᵤᵛ f zavedené dvěma axiomy, aditivitou a omezeností; plocha se znaménkem.
 - [[uspořádaná množina]] · Množina s pravidlem „kdo je pod kým“: reflexivní, tranzitivní, antisymetrické.
@@ -193,10 +212,13 @@ tags: [predmet, MA1]
 - [[věta o extrémech]] · EVT: spojitá funkce na [a; b] nabývá maxima i minima.
 - [[věta o ireducibilních reálných polynomech]] · Nad ℝ jsou nerozložitelné jen lineární polynomy a kvadratické se záporným diskriminantem, protože komplexní kořeny chodí v párech z, z̄.
 - [[věta o jednoznačnosti limity]] · Limita ve směru je nejvýš jedna.
+- [[věta o L²-skalárním součinu]] · ∫ₐᵇ fg je skalární součin na C([a; b]) a √∫ₐᵇ f² je norma.
 - [[věta o limitě monotónní posloupnosti]] · Monotónní posloupnost má limitu: supremum, resp. infimum členů.
 - [[věta o mezihodnotě]] · IVT: spojitá funkce na [a; b] nabude každé hodnoty mezi f(a) a f(b).
 - [[věta o největší a nejmenší hodnotě]] · Na [a; b] leží maximum i minimum v krajním bodě nebo ve stacionárním bodě uvnitř.
+- [[věta o nekonečné dimenzi prostorů Cᵏ]] · 1, x, x², … jsou LN, konečná báze neexistuje.
 - [[věta o nulové derivaci]] · f′ = 0 na intervalu ⇒ f je konstantní. Na sjednocení intervalů neplatí.
+- [[věta o nulovém integrálu]] · Spojitá nezáporná funkce s nulovým integrálem je všude nulová.
 - [[věta o odhadu chyby Taylorova polynomu]] · f(x) − Tₙ(f, p)(x) = f⁽ⁿ⁺¹⁾(t)/(n + 1)! · (x − p)ⁿ⁺¹ pro nějaké t mezi x a p.
 - [[věta o omezenosti funkce s vlastní limitou]] · Vlastní limita ⇒ funkce je ve směru omezená.
 - [[věta o omezenosti spojité funkce]] · BT: spojitá funkce na [a; b] je omezená.
@@ -209,10 +231,15 @@ tags: [predmet, MA1]
 - [[věta o spojitosti složené funkce]] · f spojitá v p a g spojitá v f(p) ⇒ g ∘ f spojitá v p. Jednostranně neplatí.
 - [[věta o substituci]] · Limita f(φ(x)) je lim f, když φ míří do cíle a na kusu směru do něj nedopadne.
 - [[věta o substituci v určitém integrálu]] · ∫_{φ(a)}^{φ(b)} f(t) dt = ∫ₐᵇ f(φ(z))φ′(z) dz: otočená Chain Rule.
+- [[věta o sup-normě a skalárním součinu]] · Sup-norma nevzniká z žádného skalárního součinu: f = 1, g = t dá 5 ≠ 4.
+- [[věta o vnoření prostorů Cᵏ]] · K ≥ m ⇒ Cᵏ([a; b]) je podprostor Cᵐ([a; b]).
 - [[věta o zachování intervalů]] · PIT: obraz [a; b] při spojité funkci je interval [min; max].
 - [[věta o znaménku derivace a monotonii]] · Na otevřeném intervalu: f′ ≥ 0 ⇔ neklesající; rostoucí, když navíc f′ není nulová na celém podintervalu.
 - [[věta o znaménku limity]] · L > 0 ⇒ f > 0 blízko cíle; f ≥ 0 ⇒ L ≥ 0.
+- [[vlastnosti konvoluce]] · f ⋆ g = g ⋆ f a asociativita.
 - [[vlastnosti přirozeného logaritmu]] · ln je spojitá, rostoucí, (ln x)′ = 1/x, ln 1 = 0, limity −∞ v 0⁺ a +∞ v +∞.
+- [[vyhlazení signálu]] · Klouzavý průměr přes okno kolem x.
+- [[vzdálenost dvou funkcí]] · ‖f − g‖, v sup-normě největší svislá mezera.
 - [[základní věta algebry]] · V komplexních číslech jde každý nekonstantní polynom rozložit na lineární závorky; polynom stupně n má přesně n kořenů, když se počítají s násobností.
 - [[základní věta o Taylorově polynomu]] · Chyba Tₙ(f, p) jde k 0 rychleji než (x − p)ⁿ a derivace v p do řádu n se shodují s f.
 

@@ -120,7 +120,7 @@ kde druhá matice má na místech $k$ i $l$ tentýž sloupec $\vec{a}_k$. Stač�
 > [!example] Příklad
 > $\det\begin{pmatrix} 3 & 1 \\ 1 & 2 \end{pmatrix} = 6 - 1 = 5 \neq 0$, matice je regulární. $\det\begin{pmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 9 \end{pmatrix} = 0$, matice je [[singulární matice|singulární]]: třetí sloupec je $2 \cdot$ druhý $-$ první.
 
-### Výpočet determinantu $4 \times 4$ (cvičení 10.13 a 10.17)
+### Výpočet determinantu $4 \times 4$ (úloha 10.13 a 10.17)
 
 U větší matice se vyplatí kombinovat obě metody: **rozvíjet podle řádku nebo sloupce s nejvíce nulami**, a když žádný takový není, nuly si nejdřív **vyrobit řádkovými úpravami**.
 
@@ -315,7 +315,7 @@ Lemma 10.25 je jen jinak zapsaný [[rozvoj determinantu]]: nahradíme-li $i$-tý
 >
 > Kontrola: $2 + 3 = 5$, $1 + 9 = 10$. ✓
 
-> [!navic] Kdy Cramer a kdy eliminace (pozn. 10.28, cvičení 10.29)
+> [!navic] Kdy Cramer a kdy eliminace (pozn. 10.28, úloha 10.29)
 > Determinant z definice má $n!$ sčítanců, eliminace potřebuje řádově $n^3$ operací, a Cramer chce $n + 1$ determinantů. Pro konkrétní čísla je tedy eliminace rychlejší. Cramer se hodí pro **soustavy s parametrem** a když chceš **jen jednu neznámou**. Třeba $\lambda x + y = 1$, $x + \lambda y = 1$: $\det A = \lambda^2 - 1 = (\lambda - 1)(\lambda + 1)$, pro $\lambda \neq \pm 1$ je
 >
 > $$

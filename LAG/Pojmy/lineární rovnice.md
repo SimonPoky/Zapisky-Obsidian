@@ -18,4 +18,4 @@ karta: false
 
 **Formálně:** najdi x ∈ ℝ, aby ax = b
 
-**Definice:** [[LAG 01 – Úvod do lineární algebry#^def-rovnice|přednáška 1, 23. 9. 2026]]
+**Definice:** [[LAG 01 – Úvod do lineární algebry#^def-rovnice|přednáška 1, 23. 9. 2026]] · jediné řešení pro a ≠ 0: [[LAG 01 – Úvod do lineární algebry#^veta-jedno-reseni|věta]]

@@ -218,7 +218,7 @@ Velebil píše $\overset{v}{\underset{u}{G}}$ pro hodnotu veličiny $G$ na kousk
 > [!example] Příklad
 > Pro $\star$ = součin, $g = 1$, $h = f$ a $A = B = \min$, $C = D = \max$ je to přesně axiomatika integrálu: $G = \int f$. Pro plochu mezi grafy $f \geq g$ je $\star = -$ a obsah nad $[u; v]$ leží mezi obdélníky s výškou $\min f - \max g$ a $\max f - \min g$, takže obsah je $\int_a^b (f - g)$.
 
-> [!veta] Důsledek · handout 8A, slajd 4 (obsah plochy mezi grafy)
+> [!veta] Důsledek obecné věty (handout 8A, slajd 4): obsah plochy mezi grafy
 > ==Ať $f$, $g$ jsou spojité na $[a; b]$ a $f \geq g$ na $[a; b]$.== Potom obsah plochy mezi grafy $f$ a $g$ nad $[a; b]$ je
 >
 > $$
@@ -271,7 +271,7 @@ Délku grafu $f$ od $u$ do $v$ značíme $\overset{v}{\underset{u}{L}}(f)$. Pož
 
 ## §7 Objem rotačního tělesa
 
-Objem tělesa, které vznikne rotací grafu nezáporné $f$ nad $[u; v]$ kolem osy $x$, značíme $\overset{v}{\underset{u}{V}}(f)$. Požadavky (slajd 8): aditivita a omezenost $\pi(\min f)^2(v - u) \leq \overset{v}{\underset{u}{V}}(f) \leq \pi(\max f)^2(v - u)$, tedy těleso leží mezi vepsaným a opsaným válcem.
+Objem tělesa, které vznikne rotací grafu nezáporné $f$ nad $[u; v]$ kolem osy $x$, značíme $\overset{v}{\underset{u}{V}}(f)$. Požadavky (slajdy 8–9): aditivita a omezenost $\pi(\min f)^2(v - u) \leq \overset{v}{\underset{u}{V}}(f) \leq \pi(\max f)^2(v - u)$, tedy těleso leží mezi vepsaným a opsaným válcem.
 
 > [!definice] Definice · handout 8A, slajd 9 (objem rotačního tělesa)
 > Ať $f \geq 0$ je spojitá na $[a; b]$. Objem tělesa vzniklého rotací grafu $f$ od $a$ do $b$ kolem osy $x$ je (obecná věta s $g = \pi$, $h = f$, $g \star h = g \cdot h^2$)

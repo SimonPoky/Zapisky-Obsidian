@@ -68,7 +68,7 @@ Ve výrokové logice se porovnávala pravdivostní ohodnocení, tady se porovná
 > [!example] Příklad
 > $\forall x\,(P(x) \wedge Q(x)) \models\mid \forall x\,P(x) \wedge \forall x\,Q(x)$: obě chtějí $[\![P]\!] \cap [\![Q]\!] = U$. Naopak $\exists x\,P(x)$ a $\forall x\,P(x)$ ekvivalentní nejsou, rozliší je $[\![P]\!] =$ sudá čísla v $\mathbb{N}$.
 
-> [!veta] Převod na nesplnitelnost · handout 6, slajd 10
+> [!veta] Převod na nesplnitelnost · handout 6, slajdy 11–12
 > Pro sentence platí stejné převody jako ve výrokové logice:
 > - $\varphi$ je tautologie ⟺ **$\neg\varphi$ je nesplnitelná**,
 > - $S \models \varphi$ ⟺ **$S \cup \{\neg\varphi\}$ je nesplnitelná**,

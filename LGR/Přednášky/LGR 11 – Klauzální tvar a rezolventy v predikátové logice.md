@@ -25,7 +25,7 @@ Minule jsme poznali [[prenexní tvar]] a [[skolemizace|skolemizaci]]. Dnes se z 
 | 5. CNF | otevřená část za kvantifikátory do konjunktivní normální formy | $\mathrel{\vert\!=\!\vert}$ |
 | 6. skolemizace | $\exists$ pryč, nové konstanty a funkce | jen $\approx$ |
 | 7. $\forall$ pod $\wedge$ | obecné kvantifikátory jen k částem, kde je jejich proměnná | $\mathrel{\vert\!=\!\vert}$ |
-| 8. rozdělení | konjunkty jsou klauzule, množina $\mathrm{Kl}(\varphi)$ | $\approx$ |
+| 8. rozdělení | konjunkty jsou klauzule, množina $\mathrm{Kl}(\varphi)$ | $\mid\!=\!\mid$ (stejné modely) |
 | [[rezolventa predikátové logiky]] | klauzule, která plyne z $\{\alpha, \beta\}$ díky konfliktu literálů | $\{\alpha, \beta\} \models \mathrm{res}$ |
 | konflikt | $P(x)$ vs. $\neg P(x)$: celé $U$; vs. $\neg P(a)$: bod $[\![a]\!]$; vs. $\neg P(f(y))$: $\mathrm{Im}\,[\![f]\!]$; $P(f(x))$ vs. $\neg P(a)$: žádný | |
 
@@ -147,7 +147,7 @@ Ve výrokové logice měla [[rezolventa]] smysl, když klauzule obsahovaly [[kom
 > \{\alpha, \beta\} \models \mathbf{\forall x\,(Q(x) \vee S(a))} = \mathrm{res}(\alpha, \beta).
 > $$
 
-> [!veta] Dosazení termu · handout 7, slajd 21
+> [!veta] Dosazení termu · handout 7, slajd 25 (příklady slajd 21)
 > ==Je-li $\alpha = \forall x\,\gamma$ klauzule a $t$ term==, pak **$\alpha \models \gamma[x := t]$**: dosazením termu za obecně vázanou proměnnou vznikne důsledek. Obsahuje-li $t$ proměnné, zůstanou obecně vázané (např. $\forall x\,(P(x) \vee Q(x)) \models \forall y\,(P(f(y)) \vee Q(f(y)))$).
 
 ^veta-dosazeni

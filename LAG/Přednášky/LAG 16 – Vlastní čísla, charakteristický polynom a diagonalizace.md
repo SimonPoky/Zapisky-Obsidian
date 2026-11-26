@@ -535,4 +535,4 @@ což sedí s geometrií: čtyři otočení o $90°$ dají identitu a $1000 = 4 \
 > V bázi $(1, x, x^2)$: $[D] = \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 2 \\ 0 & 0 & 0 \end{pmatrix}$, horní trojúhelníková, $p_D(\lambda) = -\lambda^3$. Jediné vlastní číslo **$0$** s algebraickou násobností $3$; vlastní podprostor $\ker D = $ **konstanty** $\operatorname{span}\{1\}$, geometrická násobnost $1$. Báze z vlastních vektorů neexistuje, **diagonalizovatelná není**.
 
 ---
-← [[LAG 15 – Vlastnosti determinantu, Cramerovo pravidlo a Fibonacci|13. 11. 2026 Vlastnosti determinantu, Cramerovo pravidlo a Fibonacci]]
+← [[LAG 15 – Vlastnosti determinantu, Cramerovo pravidlo a Fibonacci|13. 11. 2026 Vlastnosti determinantu, Cramerovo pravidlo a Fibonacci]] · [[LAG 17 – Kritérium diagonalizovatelnosti, aplikace a Jordanův tvar|25. 11. 2026 Kritérium diagonalizovatelnosti, aplikace a Jordanův tvar]] →

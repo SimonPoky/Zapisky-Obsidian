@@ -45,7 +45,7 @@ Otázka „je $\{\alpha, \beta\}$ splnitelná?“ vede k hledání modelu. Konfl
 ^def-povolena-substituce
 
 > [!pozor] Proč zakázat $x := f(x)$
-> Důsledek by dosazení $x := f(x)$ dalo taky: $\forall x\,P(x) \models \forall x\,P(f(x))$, dosadit do obecné klauzule smíš libovolný term. Zakazuje se kvůli **unifikaci**: rovnice $x = f(x)$ nemá konečné řešení (řetězec $f(f(f(\dots)))$ se nikdy nesrovná), proto algoritmus kontroluje, že term neobsahuje dosazovanou proměnnou.
+> Handout (slajd 25) říká, že ostatní substituce jsou zakázané, protože nevedou k sémantickému důsledku; **u testu tedy $x := f(x)$ prostě není povolená substituce.** (Přesně vzato $\forall x\,P(x) \models \forall x\,P(f(x))$ platí; skutečný problém je v **unifikaci**: rovnice $x = f(x)$ nemá konečné řešení (řetězec $f(f(f(\dots)))$ se nikdy nesrovná), proto algoritmus kontroluje, že term neobsahuje dosazovanou proměnnou. Kvůli tomu mají mít i vstupní klauzule rezoluce různé proměnné, slajd 28.)
 
 > [!lidsky] Lidsky
 > Obecné tvrzení smíš zúžit: co platí pro každé $x$, platí pro $a$ i pro každé $f(y)$. Opačně to nejde: z tvrzení o jednom prvku $a$ neplyne nic o všech. Proto se dosazuje **jen za proměnné**, nikdy za konstantu ani za složený term.
@@ -167,7 +167,7 @@ Mají-li $\alpha$ literál $P(t_1, \dots, t_n)$ a $\beta$ literál $\neg P(s_1, 
 
 ## §4 Rezoluční metoda v predikátové logice
 
-> [!definice] Rezoluční metoda · handout 7, slajdy 34–40
+> [!definice] Rezoluční metoda · handout 7, slajd 4 a slajdy 34–40
 > Ověření $S \models \varphi$ pro konečnou množinu sentencí $S$:
 > 1. podle [[věta o sémantickém důkazu sporem|věty o důkazu sporem]] stačí zjistit, zda je $S \cup \{\neg\varphi\}$ nesplnitelná,
 > 2. převedeme ji na [[klauzální tvar predikátové logiky|klauzální tvar]] (každá sentence vlastní skolemizační symboly, každá klauzule vlastní proměnné); je s ní [[ekvisplnitelné množiny|ekvisplnitelný]],
@@ -223,11 +223,11 @@ Druhá polovina předmětu. Graf je nejjednodušší model „věcí a vztahů m
 > [!example] Příklad
 > $G = (V, E)$, $V = \{1, 2, 3, 4\}$, $E = \{\{1, 2\}, \{2, 3\}, \{3, 4\}, \{2, 4\}\} = \{12, 23, 34, 24\}$: 4 vrcholy, 4 hrany, vrchol 2 je koncem tří hran. Nepříklad: $(\{1, 2\}, \{\{1, 1\}\})$ graf není, $\{1, 1\} = \{1\}$ není dvouprvková.
 
-Graf je **množina**, obrázek je jen jeho *nakreslení*: tentýž graf jde nakreslit mnoha způsoby a na poloze teček ani tvaru čar nezáleží, jen na tom, které dvojice jsou spojené. ^nakresleni
+Graf je **dvojice množin** $(V, E)$, obrázek je jen jeho *nakreslení*: tentýž graf jde nakreslit mnoha způsoby a na poloze teček ani tvaru čar nezáleží, jen na tom, které dvojice jsou spojené. ^nakresleni
 
 > [!obrazek] Dvě nakreslení téhož grafu
 > ![[lgr12-nakresleni.png]]
-> *Tentýž graf $G$ z příkladu: vlevo jako čtverec s úhlopříčkou 24, vpravo jako trojúhelník 2, 3, 4 s „ocáskem“ 1. Množiny $V$ a $E$ jsou stejné.*
+> *Tentýž graf $G$ z příkladu: vlevo s vrcholy v rozích čtverce (strany 12, 23, 34 a úhlopříčka 24, strana 14 chybí), vpravo jako trojúhelník 2, 3, 4 s „ocáskem“ 1. Množiny $V$ a $E$ jsou stejné.*
 
 > [!definice] Speciální grafy · handout 8, slajd 4
 > - *Úplný graf* $K_n$ je graf na $n$ vrcholech s $E = \binom{V}{2}$: každé dva vrcholy jsou spojené hranou.
@@ -350,4 +350,4 @@ Graf je **množina**, obrázek je jen jeho *nakreslení*: tentýž graf jde nakr
 > **Ano**, $V_1 = \{1, 4\}$, $V_2 = \{2, 3\}$: každá hrana má jeden konec v každé partitě. Obsahuje všechny $2 \cdot 2 = 4$ hrany mezi nimi, je to **$K_{2,2}$**.
 
 ---
-← [[LGR 11 – Klauzální tvar a rezolventy v predikátové logice|6. 11. 2026 Klauzální tvar a rezolventy v predikátové logice]]
+← [[LGR 11 – Klauzální tvar a rezolventy v predikátové logice|6. 11. 2026 Klauzální tvar a rezolventy v predikátové logice]] · [[LGR 13 – Skóre grafu, podgrafy, izomorfismus a souvislost|19. 11. 2026 Skóre grafu, podgrafy, izomorfismus a souvislost]] →

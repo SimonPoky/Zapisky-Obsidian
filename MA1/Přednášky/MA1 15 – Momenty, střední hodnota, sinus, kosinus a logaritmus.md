@@ -238,7 +238,7 @@ Intuice (slajd 3): bod $p = (\cos x; \sin x)$ leží na jednotkové kružnici ta
 > - $\cos\frac{2\pi}{3} = -\frac{1}{2}$, protože $P(-\frac{1}{2}) = \frac{\pi}{3}$; $\sin\frac{2\pi}{3} = \sqrt{1 - \frac{1}{4}} = \frac{\sqrt{3}}{2}$.
 
 > [!pozor] Zatím jen pro $x \in [0; \pi]$
-> Definice dává $\cos$ a $\sin$ jen na $[0; \pi]$ a $\sin \geq 0$ tam (odmocnina). Pro ostatní $x$ se funkce dodefinují (sinus liše, kosinus sudě, pak periodicky s periodou $2\pi$); to je podle slajdu 7 „téměř hračka“ a na přednášce se dělat nebude. Součtové vzorce přijdou v partii o diferenciálních rovnicích.
+> Definice dává $\cos$ a $\sin$ jen na $[0; \pi]$ a $\sin \geq 0$ tam (odmocnina). Pro ostatní $x$ se funkce dodefinují (sinus liše, kosinus sudě, pak periodicky s periodou $2\pi$); to je podle slajdu 7 „téměř hračka“ a zde se neprobírá. Součtové vzorce přijdou v partii o diferenciálních rovnicích.
 
 Pro derivaci kosinu je potřeba věta z handoutu 3B, kterou jsme zatím jen zmínili:
 
@@ -478,4 +478,4 @@ Protože $10^0 = 1$, je $g(1) = 0$, a podle [[fundamentální věta kalkulu|fund
 > $f \geq 0$ a $\int_0^1 3x^2\,\mathrm{d}x = [x^3]_0^1 = 1$, takže je to hustota. $E(X) = \int_0^1 t\cdot 3t^2\,\mathrm{d}t = \left[\frac{3t^4}{4}\right]_0^1 =$ **$\frac{3}{4}$**.
 
 ---
-← [[MA1 14 – Nevlastní integrál, délka křivky a objem rotačního tělesa|11. 11. 2026 Nevlastní integrál, délka křivky a objem rotačního tělesa]]
+← [[MA1 14 – Nevlastní integrál, délka křivky a objem rotačního tělesa|11. 11. 2026 Nevlastní integrál, délka křivky a objem rotačního tělesa]] · [[MA1 16 – Konvoluční filtry a prostory spojitých funkcí|19. 11. 2026 Konvoluční filtry a prostory spojitých funkcí]] →

@@ -2,5 +2,6 @@
   "enabledCssSnippets": [
     "archiv-prednasek"
   ],
-  "cssTheme": "AnuPpuccin"
+  "cssTheme": "AnuPpuccin",
+  "showRibbon": true
 }

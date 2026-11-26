@@ -3,7 +3,7 @@ aliases: []
 tags: [pojem, MA1]
 predmet: MA1
 prednaska: 14
-zdroj: "handout 8A, slajd 4"
+zdroj: "důsledek obecné věty, handout 8A, slajd 4"
 ---
 
 # obsah plochy mezi grafy
@@ -15,4 +15,4 @@ zdroj: "handout 8A, slajd 4"
 
 **Formálně:** f, g spojité na [a; b], f ≥ g na [a; b] ⇒ obsah plochy mezi grafy je A(f, g) = ∫ₐᵇ (f − g); z obecné věty s ⋆ = −, A = min, B = max, C = max, D = min
 
-**Definice:** [[MA1 14 – Nevlastní integrál, délka křivky a objem rotačního tělesa#^veta-plocha-mezi-grafy|přednáška 14, 11. 11. 2026]] · handout 8A, slajd 4
+**Definice:** [[MA1 14 – Nevlastní integrál, délka křivky a objem rotačního tělesa#^veta-plocha-mezi-grafy|přednáška 14, 11. 11. 2026]] · důsledek obecné věty (handout 8A, slajd 4)

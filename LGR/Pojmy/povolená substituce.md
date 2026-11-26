@@ -9,7 +9,7 @@ zdroj: "handout 7, slajdy 24–25"
 # povolená substituce
 
 > [!lidsky] Lidsky
-> Dosazení termu za proměnnou, které rezoluce smí použít: obecné tvrzení smíš zúžit na konkrétní prvky, opačně ne. Zakázané x := f(x) by důsledek dalo taky, vadí jen unifikaci (x = f(x) nejde srovnat). Dosazuje se jen za proměnné, nikdy za konstantu ani za složený term.
+> Dosazení termu za proměnnou, které rezoluce smí použít: obecné tvrzení smíš zúžit na konkrétní prvky, opačně ne. Substituce typu x := f(x) je zakázaná (handout, slajd 25); u unifikace by navíc rovnice x = f(x) nešla srovnat. Dosazuje se jen za proměnné, nikdy za konstantu ani za složený term.
 >
 > *Příklad:* z ∀x ∀y (¬T(x, y, x) ∨ S(y)) dá x := a klauzuli ∀y (¬T(a, y, a) ∨ S(y)). Nepovolené: z P(a) udělat ∀x P(x), protože P(a) ⊭ ∀x P(x).
 

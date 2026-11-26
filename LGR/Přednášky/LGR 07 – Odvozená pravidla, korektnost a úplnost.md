@@ -456,6 +456,9 @@ $$
 > [!karta|18]- Kolikrát se při skládání odvození tautologie s $n$ proměnnými použije TND?
 > Každý vnitřní uzel stromu rozboru případů je jedno TND: $1 + 2 + \dots + 2^{n-1} = $ **$2^n - 1$** (pro $n = 3$ sedm).
 
+> [!karta|17]- Jak se z odvození $L_u \vdash \varphi$ pro dvě proměnné $x, y$ složí odvození $\vdash \varphi$?
+> $x \vee \neg x$ (TND); v boxu $x$: $y \vee \neg y$ (TND), box $y$ s odvozením z $\{x, y\}$, box $\neg y$ s odvozením z $\{x, \neg y\}$, **$\vee$e** dá $\varphi$. Stejně v boxu $\neg x$. Nakonec **$\vee$e** přes $x \vee \neg x$ dá $\varphi$ bez předpokladů.
+
 ### Příklady na procvičení
 
 > [!priklad|19]- Odvoď ze základních pravidel $\varphi \vdash \neg\neg\varphi$ (pravidlo ¬¬i).
@@ -500,12 +503,6 @@ $$
 > $$
 > \begin{array}{rll}\text{1.} & \neg a & \text{P} \\ \text{2.} & \neg b & \text{P} \\  & \begin{array}{|rll|}\hline \text{3.} & a\wedge\neg b & \text{P} \\ \text{4.} & a & {\wedge}\text{e}_1\ 3 \\ \text{5.} & \bot & {\neg}\text{e}\ 4, 1 \\ \hline\end{array} &  \\ \text{6.} & \neg(a\wedge\neg b) & {\neg}\text{i}\ 3\text{–}5\end{array}
 > $$
-
-> [!priklad|13]- Co říká lemma o literálech řádku pro tautologii $\varphi$?
-> $u(\varphi) = 1$ pro každé $u$, takže **$L_u \vdash \varphi$ pro všech $2^n$ řádků** (nikdy $L_u \vdash \neg\varphi$). Každý řádek tabulky dá jedno odvození $\varphi$ z literálů toho řádku.
-
-> [!priklad|17]- Jak se z odvození $L_u \vdash \varphi$ pro dvě proměnné $x, y$ složí odvození $\vdash \varphi$?
-> $x \vee \neg x$ (TND); v boxu $x$: $y \vee \neg y$ (TND), box $y$ s odvozením z $\{x, y\}$, box $\neg y$ s odvozením z $\{x, \neg y\}$, **$\vee$e** dá $\varphi$. Stejně v boxu $\neg x$. Nakonec **$\vee$e** přes $x \vee \neg x$ dá $\varphi$ bez předpokladů.
 
 ---
 ← [[LGR 06 – Rezoluční tabulka a přirozená dedukce|15. 10. 2026 Rezoluční tabulka a přirozená dedukce]] · [[LGR 08 – Dokončení úplnosti a syntaxe predikátové logiky|23. 10. 2026 Dokončení úplnosti a syntaxe predikátové logiky]] →

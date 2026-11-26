@@ -1,5 +1,5 @@
 ---
-aliases: []
+aliases: ["Cramerova věta"]
 tags: [pojem, LAG]
 predmet: LAG
 prednaska: 15

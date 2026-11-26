@@ -10,7 +10,7 @@ tags: [predmet, LAG]
 
 [Poznámky k přednáškám (PDF) ↗](https://math.fel.cvut.cz/cz/lide/gromadan/LA26/notes.pdf) · [Stránka přednášky ↗](https://math.fel.cvut.cz/cz/lide/gromadan/lag26p.html) · [Sbírka příkladů (Velebil) ↗](https://math.fel.cvut.cz/en/people/velebil/files/lag_2026_podzim/lag_sbirka_2026_01_21.pdf)
 
-**Kartičky:** 410 povinných + 142 příkladů · [otevřít aplikaci ↗](https://claude.ai/artifact/3CKfKeuwtwrWiz3FSfSh5B) · [[Archiv přednášek#Kartičky|jak to funguje]]
+**Kartičky:** 435 povinných + 148 příkladů · [otevřít aplikaci ↗](https://claude.ai/artifact/3CKfKeuwtwrWiz3FSfSh5B) · [[Archiv přednášek#Kartičky|jak to funguje]]
 
 ## Přednášky
 
@@ -30,6 +30,7 @@ tags: [predmet, LAG]
 - **11. 11. 2026** [[LAG 14 – Permutace a determinant|Permutace a determinant]] · zápisy permutace, cyklický zápis, sgn jako homomorfismus, ax = b a a ≠ 0, det 2 × 2 = ad − bc, vzorec pro A⁻¹ (2 × 2), singulární matice, definice determinantu, det Aᵀ = det A, Sarrusovo pravidlo, algebraický doplněk, rozvoj podle řádku a sloupce, horní trojúhelníková matice, determinant a řádkové úpravy
 - **13. 11. 2026** [[LAG 15 – Vlastnosti determinantu, Cramerovo pravidlo a Fibonacci|Vlastnosti determinantu, Cramerovo pravidlo a Fibonacci]] · det není lineární, ale multilineární, det(αA) = αⁿ det A, regulární ⟺ det A ≠ 0, výpočet determinantu 4 × 4, det(AB) = det A · det B, det A⁻¹ = (det A)⁻¹, geometrický význam determinantu, determinant operátoru, adjungovaná matice, Cramerovo pravidlo, Fibonacciho rekurence, zlatý řez, diagonální matice, motivace vlastních čísel
 - **18. 11. 2026** [[LAG 16 – Vlastní čísla, charakteristický polynom a diagonalizace|Vlastní čísla, charakteristický polynom a diagonalizace]] · motivace mocninami Fibonacciho matice, vlastní číslo a vlastní vektor, λ = 0 ⟺ singulární, det(A − λE) = 0, vlastní podprostor, geometrická násobnost, kořen a násobnost kořene, charakteristický polynom, algebraická násobnost, eliminace mění vlastní čísla, podobné matice, diagonalizovatelný operátor, báze z vlastních vektorů, A = TDT⁻¹, otočení o 90° nad ℂ
+- **25. 11. 2026** [[LAG 17 – Kritérium diagonalizovatelnosti, aplikace a Jordanův tvar|Kritérium diagonalizovatelnosti, aplikace a Jordanův tvar]] · vlastní vektory k různým vlastním číslům jsou LN, n různých vlastních čísel ⇒ diagonalizovatelná, geometrická ≤ algebraická násobnost, kritérium diagonalizovatelnosti, odmocnina z matice, symetrická a pozitivně semidefinitní matice, nilpotentní a komutující matice, soustavy y' = Ay, kmity, Jordanova buňka, Jordanův kanonický tvar (stačí existence)
 
 ## Zápočtové testy
 
@@ -37,8 +38,8 @@ tags: [predmet, LAG]
 
 - **Zápočet:** nejvýš 3 absence na cvičení a 2 úspěšné testy, z každého aspoň **10 z 20 b.** Body z testů se přičítají ke zkouškové písemce. Neúspěšný test jde opakovat na hromadném termínu na konci semestru.
 - **Každý test:** 1 početní příklad (**10 b.**) + 1 teoretický příklad (**5 b.**) + 1 definice (**5 b.**). Každé tvrzení je potřeba řádně zdůvodnit.
-- **1. test: pondělí 16. 11. 2026** (8. cvičení, termín se ještě může změnit) · [ukázka početních příkladů ↗](https://math.fel.cvut.cz/en/people/rondojak/linearni-algebra/LAG_Ukazka%20pocetnich%20prikladu%201.pdf) · [ukázka teoretických příkladů ↗](https://math.fel.cvut.cz/en/people/rondojak/linearni-algebra/LAG_Ukazka%20teoretickych%20prikladu%201.pdf) · [seznam definic ↗](https://math.fel.cvut.cz/en/people/rondojak/linearni-algebra/LAG_Definice%201.pdf)
-- **2. test:** nejspíš 12. cvičení (podle rozvrhu 14. 12. 2026), materiály zatím nevyšly.
+- **1. test: pondělí 16. 11. 2026** (8. cvičení, proběhl) · [ukázka početních příkladů ↗](https://math.fel.cvut.cz/en/people/rondojak/linearni-algebra/LAG_Ukazka%20pocetnich%20prikladu%201.pdf) · [ukázka teoretických příkladů ↗](https://math.fel.cvut.cz/en/people/rondojak/linearni-algebra/LAG_Ukazka%20teoretickych%20prikladu%201.pdf) · [seznam definic ↗](https://math.fel.cvut.cz/en/people/rondojak/linearni-algebra/LAG_Definice%201.pdf)
+- **2. test:** nejspíš 12. cvičení (podle rozvrhu pondělí 14. 12. 2026; přesné datum na stránce cvičení zatím není) · [ukázka početních příkladů ↗](https://math.fel.cvut.cz/en/people/rondojak/linearni-algebra/LAG_Ukazka%20pocetnich%20prikladu%202.pdf) · [ukázka teoretických příkladů ↗](https://math.fel.cvut.cz/en/people/rondojak/linearni-algebra/LAG_Ukazka%20teoretickych%20prikladu%202.pdf) · [seznam definic ↗](https://math.fel.cvut.cz/en/people/rondojak/linearni-algebra/LAG_Definice%202.pdf) (vyšly 19. 11. 2026). Látka: determinanty, adjungovaná a inverzní matice, soustavy rovnic (i s parametrem), maticové rovnice, znaménko permutace; vlastní čísla v ukázce nejsou.
 
 ### Definice na 1. test
 
@@ -77,6 +78,27 @@ Na testu se zadá jedna z nich a je potřeba ji napsat přesně, s tím, co je d
 > - Všech **6 z 6** ukázkových početních příkladů (**10 b., 50 % testu**) jde spočítat.
 > - Všech **7 z 7** teoretických ukázek (**5 b.**) jde řešit: 3 o podprostorech a 4 o zobrazeních (linearita, $\operatorname{Im}$, mono-/epi-/izomorfismus přes jádro a větu o dimenzi).
 > - Látka testu je celá probraná v přednáškách 3–13. Přednášky 14 a 15 (determinant) už do 1. testu nepatří. Gaussova eliminace z přednášky 12 zrychlí výpočet jádra, hodnosti a ověření báze, inverze eliminací z přednášky 13 výpočet matice transformace souřadnic ($T_{\mathcal{X} \to \mathcal{Y}} = Y^{-1}X$ z $(Y \mid X) \sim (E \mid Y^{-1}X)$).
+
+### Definice na 2. test
+
+Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s tím, co je dané předem.
+
+| # | definice ze seznamu | pojem | stav |
+|---|---|---|---|
+| 1 | Elementární řádkové úpravy | [[elementární řádkové úpravy]] | přednáška 12 |
+| 2 | Regulární a singulární matice | [[regulární matice]], [[singulární matice]] | přednáška 11, 14 |
+| 3 | Frobeniova věta | [[Frobeniova věta]] | přednáška 12 |
+| 4 | Permutace | [[permutace]] | přednáška 13 |
+| 5 | Znaménko permutace | [[znaménko permutace]] | přednáška 13 |
+| 6 | Symetrická grupa | [[permutace\|permutace (symetrická grupa Sₙ)]] | přednáška 13 |
+| 7 | Determinant | [[determinant]] | přednáška 14 |
+| 8 | Algebraický doplněk | [[algebraický doplněk]] | přednáška 14 |
+| 9 | Adjungovaná matice | [[adjungovaná matice]] | přednáška 15 |
+| 10 | Cramerova věta | [[Cramerovo pravidlo]] | přednáška 15 |
+
+> [!note] Co z toho plyne v číslech (2. test)
+> - Všech **10 z 10 definic (100 %)** je probraných v přednáškách 11–15.
+> - Symetrická grupa nemá vlastní pojem: je to množina $S_n$ všech permutací se skládáním, viz řádek **Formálně** u pojmu [[permutace]].
 
 > [!navic] Značení na cvičení a na přednášce
 > - Souřadnice: na přednášce $[\vec{v}]^{\mathcal{X}}$, na cvičení $[\vec{v}]_{\mathcal{X}}$ nebo $\operatorname{coord}_{\mathcal{X}}(\vec{v})$. Je to totéž.
@@ -146,9 +168,13 @@ Na testu se zadá jedna z nich a je potřeba ji napsat přesně, s tím, co je d
 - [[jádro]] · ker A = {x | Ax = 0} ≤ V: co se zobrazí na nulu.
 - [[jádro homomorfismu]] · ker φ = φ⁻¹{e}: co homomorfismus pošle na neutrální prvek; vždy podgrupa.
 - [[jednotková matice]] · Maticová jednička: jedničky na diagonále, [Eₙ]ᵢⱼ = δᵢⱼ; matice identity v každé bázi.
+- [[Jordanova buňka]] · Matice s jedním číslem λ na diagonále a jedničkami těsně nad ní: λE + N.
+- [[Jordanův kanonický tvar]] · Blokově diagonální matice z Jordanových buněk; každá komplexní matice je podobná matici v tomto tvaru.
 - [[kanonická báze]] · Báze 𝔽ⁿ z vektorů s jedničkou na jednom místě a nulami jinde, např. ((1; 0), (0; 1)).
+- [[komutující matice]] · AB = BA: na pořadí násobení nezáleží; diagonální matice komutují vždy.
 - [[kořen polynomu]] · Číslo, pro které polynom vyjde nula; pak jde vytknout závorku (x − α).
 - [[korespondence lineárních zobrazení a matic]] · Po volbě bází odpovídá každému lineárnímu zobrazení V → W právě jedna matice n × m a naopak.
+- [[kritérium diagonalizovatelnosti]] · Diagonalizovatelná ⟺ n vlastních čísel s násobnostmi a geometrická = algebraická násobnost u každého.
 - [[kritérium linearity]] · Lineární právě když A(αx + y) = αAx + Ay: místo dvou podmínek stačí jedna.
 - [[Kroneckerovo delta]] · δᵢⱼ = 1 pro i = j, jinak 0; v součtu vybere jediný člen.
 - [[lineární kombinace]] · Recept „vezmi α₁ krát první vektor, α₂ krát druhý… a všechno sečti“. Čísla αᵢ jsou dávky jednotlivých ingrediencí.
@@ -174,6 +200,7 @@ Na testu se zadá jedna z nich a je potřeba ji napsat přesně, s tím, co je d
 - [[multilinearita determinantu]] · Determinant je lineární v každém sloupci (i řádku) zvlášť: součet v jednom sloupci se rozdělí na dva determinanty a násobek se vytkne.
 - [[multilineární zobrazení]] · Zobrazení více proměnných, které je lineární v každé proměnné zvlášť, když ostatní zmrazíš.
 - [[netriviální lineární kombinace]] · Kombinace s aspoň jedním nenulovým koeficientem.
+- [[nilpotentní matice]] · Nᵏ = O pro nějaké k; diagonalizovatelná je jen nulová.
 - [[nulová matice]] · Matice ze samých nul, nulový vektor prostoru matic.
 - [[nulové zobrazení]] · Každý vektor pošle do nuly; lineární.
 - [[nulový polynom]] · Polynom, který má všechny koeficienty nulové. Je to nulový vektor prostoru polynomů a jeho stupeň je dohodou −∞.
@@ -181,6 +208,7 @@ Na testu se zadá jedna z nich a je potřeba ji napsat přesně, s tím, co je d
 - [[obor hodnot]] · Všechny opravdu nabyté hodnoty f(A); u lineárního zobrazení im A.
 - [[obraz lineárního zobrazení]] · im A = {Ax | x ∈ V} ≤ W; u matice obal sloupců.
 - [[obraz množiny]] · f(M) = {f(x) | x ∈ M}: kam se dostanou body z M.
+- [[odmocnina z matice]] · √A: jediná pozitivně semidefinitní B s B² = A; počítá se jako T√D T⁻¹.
 - [[opačný vektor]] · Vektor, který daný vektor „vynuluje“. U šipek je to stejná šipka opačným směrem.
 - [[operace po složkách]] · Každá pozice se počítá zvlášť: první s první, druhá s druhou. (1; 2) + (3; 4) = (4; 6).
 - [[operátor derivace]] · Derivace jako lineární operátor na polynomech, xᵏ ↦ k·xᵏ⁻¹.
@@ -192,6 +220,7 @@ Na testu se zadá jedna z nich a je potřeba ji napsat přesně, s tím, co je d
 - [[polynom]] · Součet mocnin x s čísly před nimi. Pro lineární algebru je to hlavně seznam koeficientů.
 - [[polynomiální funkce]] · Polynom je recept, polynomiální funkce hotové jídlo: co vyjde po dosazení. Nad číselnými tělesy si odpovídají jedna ku jedné.
 - [[posloupnosti]] · Nekonečně dlouhý sloupec čísel. Sčítá se člen po členu.
+- [[pozitivně semidefinitní matice]] · Symetrická matice se všemi vlastními čísly ≥ 0, značí se A ≥ 0.
 - [[prostor funkcí]] · Funkce je vektor, jehož „pozice“ nejsou 1, …, n, ale prvky množiny A. Hodnota f(t) je složka na pozici t.
 - [[prostor polynomů stupně nejvýše n]] · Polynomy se stupněm nejvýše n; podprostor 𝔽[x] dimenze n + 1.
 - [[průnik podprostorů]] · Vektory ležící v obou podprostorech; vždy obsahuje 0.
@@ -217,6 +246,7 @@ Na testu se zadá jedna z nich a je potřeba ji napsat přesně, s tím, co je d
 - [[stopa matice]] · Součet prvků na diagonále čtvercové matice.
 - [[stupeň polynomu]] · Nejvyšší mocnina x, která v polynomu opravdu je, tedy s nenulovým číslem před sebou.
 - [[surjektivní zobrazení]] · Na: zasáhne celou cílovou množinu, f(A) = B.
+- [[symetrická matice]] · A = Aᵀ: matice souměrná podle hlavní diagonály.
 - [[transponovaná matice]] · Aᵀ, [Aᵀ]ᵢⱼ = aⱼᵢ: řádky se stanou sloupci, překlopení podle diagonály.
 - [[transpozice (permutace)]] · Permutace, která prohodí dva prvky a zbytek nechá; vždy lichá.
 - [[transpozice součinu matic]] · (AB)ᵀ = BᵀAᵀ: pořadí činitelů se otočí.
@@ -235,16 +265,19 @@ Na testu se zadá jedna z nich a je potřeba ji napsat přesně, s tím, co je d
 - [[věta o dimenzi součtu a průniku]] · dim(V + W) + dim(V ∩ W) = dim V + dim W, obdoba počtu prvků sjednocení.
 - [[věta o doplnění na bázi]] · LN posloupnost v prostoru konečné dimenze jde doplnit na bázi.
 - [[věta o elementárních řádkových úpravách]] · ERÚ rozšířené matice nemění množinu řešení soustavy (obraz matice ale ano).
+- [[věta o geometrické a algebraické násobnosti]] · Nezávislých vlastních vektorů k λ je nejvýš tolik, kolik je algebraická násobnost λ.
 - [[věta o hlavních sloupcích]] · Ve stupňovitém tvaru tvoří hlavní sloupce bázi im A, rank A = počet nenulových řádků.
 - [[věta o hodnosti transponované matice]] · rank A = rank Aᵀ ≤ min{m, n}: LN řádků je stejně jako LN sloupců.
 - [[věta o jádru a obrazu]] · ker A ≤ V a im A ≤ W jsou vždy podprostory.
 - [[věta o jednoznačnosti vyjádření]] · LN právě když se každý vektor dá vyjádřit nejvýš jedním způsobem.
 - [[věta o linearitě inverzního zobrazení]] · Inverze izomorfismu je zase lineární.
 - [[věta o linearitě souřadnic]] · Souřadnice součtu jsou součet souřadnic, souřadnice násobku násobek souřadnic.
+- [[věta o lineární nezávislosti vlastních vektorů]] · Vlastní vektory k navzájem různým vlastním číslům tvoří LN posloupnost.
 - [[věta o lineárním obalu]] · span M je vždy podprostor, a to nejmenší podprostor obsahující M.
 - [[věta o lineárním prostoru lineárních zobrazení]] · Součet i násobek lineárních zobrazení je lineární; Lin(V, W) je lineární prostor.
 - [[věta o matici složeného zobrazení]] · Matice složení je součin matic ve stejném pořadí: [BA] = [B][A].
 - [[věta o matici součtu a násobku zobrazení]] · [A + B] = [A] + [B] a [αA] = α[A]: sčítání zobrazení = sčítání matic.
+- [[věta o n různých vlastních číslech]] · n různých vlastních čísel v dimenzi n ⇒ diagonalizovatelný; obráceně neplatí.
 - [[věta o násobení jednotkovou maticí]] · AEₙ = A = EₘA: jednotková matice se chová jako jednička.
 - [[věta o nulovém vlastním čísle]] · Nula je vlastní číslo, právě když operátor není prostý; u matice právě když je singulární.
 - [[věta o obrazu a vzoru podprostoru]] · Obraz i vzor podprostoru při lineárním zobrazení je podprostor.
