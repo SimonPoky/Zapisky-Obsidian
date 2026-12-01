@@ -10,7 +10,7 @@ tags: [predmet, LAG]
 
 [Poznámky k přednáškám (PDF) ↗](https://math.fel.cvut.cz/cz/lide/gromadan/LA26/notes.pdf) · [Stránka přednášky ↗](https://math.fel.cvut.cz/cz/lide/gromadan/lag26p.html) · [Sbírka příkladů (Velebil) ↗](https://math.fel.cvut.cz/en/people/velebil/files/lag_2026_podzim/lag_sbirka_2026_01_21.pdf)
 
-**Kartičky:** 435 povinných + 148 příkladů · [otevřít aplikaci ↗](https://claude.ai/artifact/3CKfKeuwtwrWiz3FSfSh5B) · [[Archiv přednášek#Kartičky|jak to funguje]]
+**Kartičky:** 461 povinných + 164 příkladů · [otevřít aplikaci ↗](https://claude.ai/artifact/3CKfKeuwtwrWiz3FSfSh5B) · [[Archiv přednášek#Kartičky|jak to funguje]]
 
 ## Přednášky
 
@@ -31,6 +31,7 @@ tags: [predmet, LAG]
 - **13. 11. 2026** [[LAG 15 – Vlastnosti determinantu, Cramerovo pravidlo a Fibonacci|Vlastnosti determinantu, Cramerovo pravidlo a Fibonacci]] · det není lineární, ale multilineární, det(αA) = αⁿ det A, regulární ⟺ det A ≠ 0, výpočet determinantu 4 × 4, det(AB) = det A · det B, det A⁻¹ = (det A)⁻¹, geometrický význam determinantu, determinant operátoru, adjungovaná matice, Cramerovo pravidlo, Fibonacciho rekurence, zlatý řez, diagonální matice, motivace vlastních čísel
 - **18. 11. 2026** [[LAG 16 – Vlastní čísla, charakteristický polynom a diagonalizace|Vlastní čísla, charakteristický polynom a diagonalizace]] · motivace mocninami Fibonacciho matice, vlastní číslo a vlastní vektor, λ = 0 ⟺ singulární, det(A − λE) = 0, vlastní podprostor, geometrická násobnost, kořen a násobnost kořene, charakteristický polynom, algebraická násobnost, eliminace mění vlastní čísla, podobné matice, diagonalizovatelný operátor, báze z vlastních vektorů, A = TDT⁻¹, otočení o 90° nad ℂ
 - **25. 11. 2026** [[LAG 17 – Kritérium diagonalizovatelnosti, aplikace a Jordanův tvar|Kritérium diagonalizovatelnosti, aplikace a Jordanův tvar]] · vlastní vektory k různým vlastním číslům jsou LN, n různých vlastních čísel ⇒ diagonalizovatelná, geometrická ≤ algebraická násobnost, kritérium diagonalizovatelnosti, odmocnina z matice, symetrická a pozitivně semidefinitní matice, nilpotentní a komutující matice, soustavy y' = Ay, kmity, Jordanova buňka, Jordanův kanonický tvar (stačí existence)
+- **27. 11. 2026** [[LAG 18 – Skalární součin a norma|Skalární součin a norma]] · délka, vzdálenost a úhel v ℝ², střední kvadratická odchylka, skalární součin ♥ a norma, bilinearita, standardní, vážený a integrální skalární součin, Cauchyho–Schwarzova nerovnost, úhel vektorů ♥, vlastnosti normy (trojúhelníková nerovnost, rovnoběžníková rovnost), polarizační identita, metrika, normy ‖·‖₁ a ‖·‖∞, konvergence podle normy
 
 ## Zápočtové testy
 
@@ -119,8 +120,10 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[axiomy lineárního prostoru]] · 8 pravidel počítání, která se nedokazují, ale požadují. Říkají, že se sčítáním a násobením vektorů zacházíš jako u čísel.
 - [[báze]] · Souřadnicový systém: vektory, ze kterých poskládáš každý vektor prostoru, a to jediným způsobem. LN a generuje.
 - [[bijekce]] · Prosté a na zároveň: prvky A a B spárované jedna ku jedné; jen bijekce má inverzi.
+- [[bilinearita skalárního součinu]] · Skalární součin je lineární v obou argumentech; ten první dodá symetrie.
 - [[bilineární zobrazení]] · Lineární v každé proměnné zvlášť; třeba součin matic (X, Y) ↦ XY.
 - [[Binetův vzorec]] · Explicitní vzorec pro n-té Fibonacciho číslo bez počítání předchozích: rozdíl n-tých mocnin dvou kořenů φ₊, φ₋ vydělený √5.
+- [[Cauchyho–Schwarzova nerovnost]] · |⟨x|y⟩| ≤ ‖x‖‖y‖, rovnost právě pro lineárně závislou dvojici.
 - [[charakteristický polynom]] · p_A(x) = det(A − xE): polynom stupně n, jehož kořeny jsou vlastní čísla A.
 - [[charakterizace báze]] · Báze = minimální generující = maximální LN posloupnost.
 - [[cílová množina]] · B v zápisu f: A → B; součást zadání, nemusí být zasažena celá.
@@ -172,6 +175,7 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[Jordanův kanonický tvar]] · Blokově diagonální matice z Jordanových buněk; každá komplexní matice je podobná matici v tomto tvaru.
 - [[kanonická báze]] · Báze 𝔽ⁿ z vektorů s jedničkou na jednom místě a nulami jinde, např. ((1; 0), (0; 1)).
 - [[komutující matice]] · AB = BA: na pořadí násobení nezáleží; diagonální matice komutují vždy.
+- [[konvergence podle normy]] · xₙ → y, když vzdálenost ‖y − xₙ‖ jde k nule.
 - [[kořen polynomu]] · Číslo, pro které polynom vyjde nula; pak jde vytknout závorku (x − α).
 - [[korespondence lineárních zobrazení a matic]] · Po volbě bází odpovídá každému lineárnímu zobrazení V → W právě jedna matice n × m a naopak.
 - [[kritérium diagonalizovatelnosti]] · Diagonalizovatelná ⟺ n vlastních čísel s násobnostmi a geometrická = algebraická násobnost u každého.
@@ -183,6 +187,7 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[lineární operátor]] · Lineární zobrazení V → V, které zůstává v tomtéž prostoru; Lin(V) = Lin(V, V).
 - [[lineární podprostor]] · Neprázdný kousek prostoru uzavřený na sčítání a násobení číslem. V ℝ² jen {0}, přímky přes počátek a celá rovina.
 - [[lineární prostor]] · Sbírka věcí, které umíš mezi sebou sčítat a násobit číslem, výsledek zůstane ve sbírce a platí obvyklá pravidla počítání. Co ty věci jsou, je jedno.
+- [[lineární prostor se skalárním součinem]] · Lineární prostor spolu s jedním vybraným skalárním součinem.
 - [[lineární rekurentní rovnice]] · Recept, který další člen posloupnosti spočítá jako lineární kombinaci předchozích.
 - [[lineární rovnice]] · Úloha „kolikrát musím vzít a, abych dostal b“. Když a ≠ 0, je odpověď jediná: b/a.
 - [[lineární závislost]] · Nula jde z vektorů namíchat i netriviálně, takže aspoň jeden vektor jde poskládat z ostatních. Např. ((1; 2), (2; 4)).
@@ -195,6 +200,7 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[matice přechodu]] · [id]^(𝒳→𝒴): ve sloupcích vektory báze 𝒳 zapsané v bázi 𝒴; překládá souřadnice.
 - [[matice soustavy]] · Soustava jako Ax = b: A koeficienty, x neznámé, b sloupec pravých stran.
 - [[matice zobrazení v kanonické bázi]] · Matice (Ae₁ ⋯ Aeₙ): sloupce jsou obrazy jednotkových vektorů, Ax je pak matice krát x.
+- [[maximová norma]] · ‖x‖∞ = největší absolutní hodnota složky; norma, ale ne ze skalárního součinu.
 - [[množina lineárních zobrazení]] · Lin(V, W), katalog všech lineárních zobrazení z V do W.
 - [[monomorfismus]] · Lineární zobrazení, které je prosté; ekvivalentně ker A = {0}.
 - [[multilinearita determinantu]] · Determinant je lineární v každém sloupci (i řádku) zvlášť: součet v jednom sloupci se rozdělí na dva determinanty a násobek se vytkne.
@@ -217,6 +223,7 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[pivot]] · První nenulové číslo nenulového řádku stupňovité matice; počet pivotů = hodnost.
 - [[podgrupa]] · Neprázdná část grupy uzavřená na operaci a inverze; obdoba podprostoru.
 - [[podobné matice]] · B = T⁻¹AT s regulární T: matice téhož operátoru ve dvou různých bázích.
+- [[polarizační identita]] · ⟨x|y⟩ = ¼(‖x + y‖² − ‖x − y‖²): skalární součin spočtený jen z délek.
 - [[polynom]] · Součet mocnin x s čísly před nimi. Pro lineární algebru je to hlavně seznam koeficientů.
 - [[polynomiální funkce]] · Polynom je recept, polynomiální funkce hotové jídlo: co vyjde po dosazení. Nad číselnými tělesy si odpovídají jedna ku jedné.
 - [[posloupnosti]] · Nekonečně dlouhý sloupec čísel. Sčítá se člen po členu.
@@ -238,12 +245,15 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[součet podprostorů]] · Všechny součty v + w; nejmenší podprostor obsahující V i W, obdoba sjednocení.
 - [[součin matic]] · Řádek krát sloupec; j-tý sloupec AB je A krát j-tý sloupec B. Obecně AB ≠ BA.
 - [[součin matice a vektoru]] · Lineární kombinace sloupců matice s koeficienty ze složek vektoru.
+- [[součtová norma]] · ‖x‖₁ = součet absolutních hodnot složek; norma, ale ne ze skalárního součinu.
 - [[souřadnice]] · Čísla α₁, …, αₙ v jediném zápisu v = α₁x₁ + … + αₙxₙ pomocí báze: kolik kroků kterým směrem.
 - [[souřadnicový izomorfismus]] · v ↦ [v]^𝒳 je izomorfismus V → 𝔽ⁿ, takže dim V = n ⇒ V ≅ 𝔽ⁿ.
 - [[souřadnicový vektor]] · Souřadnice vektoru v bázi 𝒳 pod sebou ve sloupci: [v]^𝒳 ∈ 𝔽ⁿ.
+- [[standardní skalární součin]] · x₁y₁ + ⋯ + xₙyₙ; ℝⁿ s ním je eukleidovský prostor.
 - [[Steinitzova věta]] · LN posloupnost nemá víc prvků než generující posloupnost.
 - [[stejnolehlost]] · Ax = kx, zoom se středem v počátku; k = −1 je středová souměrnost.
 - [[stopa matice]] · Součet prvků na diagonále čtvercové matice.
+- [[střední kvadratická odchylka]] · Součet druhých mocnin rozdílů (u funkcí integrál), jedno číslo pro celou chybu.
 - [[stupeň polynomu]] · Nejvyšší mocnina x, která v polynomu opravdu je, tedy s nenulovým číslem před sebou.
 - [[surjektivní zobrazení]] · Na: zasáhne celou cílovou množinu, f(A) = B.
 - [[symetrická matice]] · A = Aᵀ: matice souměrná podle hlavní diagonály.
@@ -252,6 +262,9 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[transpozice součinu matic]] · (AB)ᵀ = BᵀAᵀ: pořadí činitelů se otočí.
 - [[triviální lineární kombinace]] · Všechny koeficienty nulové, výsledek je vždy nulový vektor.
 - [[triviální podprostor]] · Podprostor {0}, nejmenší podprostor každého prostoru.
+- [[trojúhelníková nerovnost pro normu]] · ‖x + y‖ ≤ ‖x‖ + ‖y‖: objížďka není kratší než přímá cesta.
+- [[úhel vektorů]] · arccos(⟨x|y⟩/(‖x‖‖y‖)) pro nenulové x, y; smysl mu dává Cauchyho–Schwarzova nerovnost.
+- [[vážený skalární součin]] · w₁x₁y₁ + ⋯ + wₙxₙyₙ s vahami wᵢ > 0.
 - [[vedlejší sloupec]] · Sloupec stupňovité matice bez pivotu; jeho neznámá je volný parametr.
 - [[vedoucí člen]] · Člen s nejvyšší mocninou x, která v polynomu je. U 2 + 3x − x² je to −x².
 - [[vektor]] · Cokoliv, co jde sčítat s jinými takovými věcmi a násobit číslem podle 8 pravidel: šipka, sloupec čísel, polynom i funkce.
@@ -303,6 +316,7 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[věta o vlastních číslech a charakteristickém polynomu]] · λ je vlastní číslo, právě když det(A − λE) = 0, tedy když je kořenem charakteristického polynomu.
 - [[věta o vlastním podprostoru]] · Vlastní vektory k jednomu λ spolu s nulou tvoří podprostor, jádro A − λ·id.
 - [[věta o vlastnostech lineárního prostoru]] · Nulový i opačný vektor jsou jediné, α ⊙ x = 0 jen pro α = 0 nebo x = 0 a −x = (−1) ⊙ x.
+- [[věta o vlastnostech normy]] · Norma ze skalárního součinu je kladná, absolutně homogenní, splňuje trojúhelníkovou nerovnost i rovnoběžníkovou rovnost.
 - [[věta o výběru báze]] · Z konečné generující množiny jde vybrat bázi.
 - [[věta o zachování lineárních kombinací]] · Obraz lineární kombinace je stejná kombinace obrazů.
 - [[věta o zadání lineárního zobrazení na bázi]] · Obrazy vektorů báze jdou zvolit libovolně a určí lineární zobrazení jednoznačně.

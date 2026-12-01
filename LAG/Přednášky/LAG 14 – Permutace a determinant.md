@@ -413,5 +413,25 @@ Pro $2 \times 2$ jsou ve vzorci $ad - bc$ dva součiny, každý bere z každého
 > [!priklad|20]- Pro $A \in \mathbb{R}^{3 \times 3}$ s $\det A = 2$ spočítej $\det(3A)$ a $\det A^{\mathsf{T}}$.
 > Z každého ze tří řádků se vytkne 3: **$\det(3A) = 3^3 \cdot 2 = 54$**. **$\det A^{\mathsf{T}} = \det A = 2$.**
 
+### Typové příklady na zápočtový test
+
+*Stejný typ úloh jako v ukázce k 2. zápočtovému testu (cvičení J. Rondoš). Na testu je potřeba každé tvrzení zdůvodnit.*
+
+> [!priklad|21]- Spočti $\det A$ pro $A = \begin{pmatrix} 2 & 1 & 0 & 3 \\ 1 & -1 & 2 & 0 \\ 0 & 3 & 1 & -2 \\ 4 & 0 & 1 & 1 \end{pmatrix}$ a rozhodni, zda je $A$ regulární.
+> Prohoď 1. a 2. řádek (determinant změní znaménko), pak od 2. řádku odečti dvojnásobek 1. a od 4. čtyřnásobek 1.:
+> $$\det A = -\begin{vmatrix} 1 & -1 & 2 & 0 \\ 0 & 3 & -4 & 3 \\ 0 & 3 & 1 & -2 \\ 0 & 4 & -7 & 1 \end{vmatrix} = -\begin{vmatrix} 3 & -4 & 3 \\ 3 & 1 & -2 \\ 4 & -7 & 1 \end{vmatrix}.$$
+> Rozvoj podle 1. řádku: $3(1 - 14) + 4(3 + 8) + 3(-21 - 4) = -39 + 44 - 75 = -70$. Tedy **$\det A = 70 \neq 0$**, a proto je **$A$ regulární**.
+
+> [!priklad|22]- Rozhodni o platnosti výroků: (a) Je-li $\pi \in S_n$ lichá, je $\pi \circ \pi \circ \pi$ lichá. (b) $\pi$ a $\pi^{-1}$ mají vždy stejné znaménko.
+> Znaménko je homomorfismus: $\operatorname{sgn}(\pi \circ \sigma) = \operatorname{sgn}\pi \cdot \operatorname{sgn}\sigma$.
+> (a) $\operatorname{sgn}(\pi \circ \pi \circ \pi) = (-1)^3 = -1$, **platí**.
+> (b) $\operatorname{sgn}\pi \cdot \operatorname{sgn}\pi^{-1} = \operatorname{sgn}(\pi \circ \pi^{-1}) = \operatorname{sgn}\mathrm{id} = 1$, takže obě znaménka jsou stejná, **platí**.
+
+> [!priklad|23]- Rozhodni o platnosti výroku: Má-li $A \in \mathbb{R}^{3 \times 3}$ všechny prvky kladné, je $\det A > 0$.
+> **Neplatí.** Protipříklad: $A = \begin{pmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 10 \end{pmatrix}$, rozvoj podle 1. řádku dá $\det A = 1 \cdot (50 - 48) - 2 \cdot (40 - 42) + 3 \cdot (32 - 35) = 2 + 4 - 9 = $ **$-3 < 0$**. (Kladné prvky nic neříkají o znaménku: prohozením dvou řádků se znaménko otočí a prvky zůstanou kladné.)
+
+> [!priklad|24]- Pro $\vec{a} = (1; 2; 3)$ jako sloupec a $\vec{b} = (4\ 5\ 6)$ jako řádek spočti $\det(\vec{a}\,\vec{b})$ a $\det(\vec{b}\,\vec{a})$.
+> $\vec{a}\,\vec{b} = \begin{pmatrix} 4 & 5 & 6 \\ 8 & 10 & 12 \\ 12 & 15 & 18 \end{pmatrix}$ má 2. řádek dvojnásobkem 1., odečtením dostaneš nulový řádek, takže **$\det(\vec{a}\,\vec{b}) = 0$**. $\vec{b}\,\vec{a}$ je matice $1 \times 1$: $4 + 10 + 18 = 32$, tedy **$\det(\vec{b}\,\vec{a}) = 32$**. Věta o determinantu součinu se tu nedá použít, protože $\vec{a}$, $\vec{b}$ nejsou čtvercové.
+
 ---
 ← [[LAG 13 – Inverzní matice eliminací, transpozice a grupy|6. 11. 2026 Inverzní matice eliminací, transpozice a grupy]] · [[LAG 15 – Vlastnosti determinantu, Cramerovo pravidlo a Fibonacci|13. 11. 2026 Vlastnosti determinantu, Cramerovo pravidlo a Fibonacci]] →

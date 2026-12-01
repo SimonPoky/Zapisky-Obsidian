@@ -419,4 +419,4 @@ Co s maticemi, které diagonalizovat nejde? Jdou „skoro diagonalizovat“. Pro
 > $N^2 = \begin{pmatrix} 0 & 0 & 3 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}$, $N^3 = O$, tedy **nilpotentní**. Diagonalizovatelná nilpotentní matice je nulová, a $N \neq O$, takže **není diagonalizovatelná**. (Jinak: jediné vlastní číslo $0$ s algebraickou násobností $3$, ale $\operatorname{rank} N = 2$, geometrická jen $1$.)
 
 ---
-← [[LAG 16 – Vlastní čísla, charakteristický polynom a diagonalizace|18. 11. 2026 Vlastní čísla, charakteristický polynom a diagonalizace]]
+← [[LAG 16 – Vlastní čísla, charakteristický polynom a diagonalizace|18. 11. 2026 Vlastní čísla, charakteristický polynom a diagonalizace]] · [[LAG 18 – Skalární součin a norma|27. 11. 2026 Skalární součin a norma]] →

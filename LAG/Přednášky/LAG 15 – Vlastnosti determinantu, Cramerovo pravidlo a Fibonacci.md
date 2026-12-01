@@ -521,5 +521,27 @@ protože $\varphi_\pm^2 = \varphi_\pm + 1$. Vektory s vlastností $A\vec{x} = \l
 > [!priklad|24]- Spočítej determinant operátoru $P : \mathbb{R}^{\le 2}[x] \to \mathbb{R}^{\le 2}[x]$, $p(x) \mapsto p(x + 1)$.
 > V bázi $(1, x, x^2)$: $P(1) = 1$, $P(x) = 1 + x$, $P(x^2) = 1 + 2x + x^2$, tedy $[P] = \begin{pmatrix} 1 & 1 & 1 \\ 0 & 1 & 2 \\ 0 & 0 & 1 \end{pmatrix}$, horní trojúhelníková s jedničkami na diagonále: **$\det P = 1$** (v každé bázi stejně).
 
+### Typové příklady na zápočtový test
+
+*Stejný typ úloh jako v ukázce k 2. zápočtovému testu (cvičení J. Rondoš). Na testu je potřeba každé tvrzení zdůvodnit.*
+
+> [!priklad|25]- Pro $A = \begin{pmatrix} 1 & 0 & 2 \\ 2 & 1 & 0 \\ 1 & 1 & 3 \end{pmatrix}$ najdi $\operatorname{adj}(A)$, $A \cdot \operatorname{adj}(A)$ a rozhodni, zda existuje $A^{-1}$.
+> Algebraické doplňky $D_{ij} = (-1)^{i+j}\det A_{ij}$, adjungovaná matice je jejich **transpozice**:
+> $$\operatorname{adj}(A) = \begin{pmatrix} 3 & 2 & -2 \\ -6 & 1 & 4 \\ 1 & -1 & 1 \end{pmatrix}.$$
+> $\det A = 1 \cdot 3 - 0 + 2 \cdot 1 = 5$ (rozvoj podle 1. řádku), proto **$A \cdot \operatorname{adj}(A) = 5E_3$**. Protože $\det A \neq 0$, **$A^{-1}$ existuje** a $A^{-1} = \frac{1}{5}\operatorname{adj}(A)$.
+
+> [!priklad|26]- Řeš soustavu s parametrem $a \in \mathbb{R}$: $ax_1 + x_2 = 1$, $x_1 + ax_2 = 1$, $x_2 + x_3 = 2$.
+> Determinant matice soustavy: rozvoj podle 3. sloupce dá $\det = 1 \cdot (a^2 - 1) = (a - 1)(a + 1)$.
+> - **$a \neq \pm 1$:** matice je regulární, **právě jedno řešení**. Cramerem: $x_1 = x_2 = \frac{1}{a + 1}$, $x_3 = \frac{2a + 1}{a + 1}$.
+> - **$a = 1$:** první dvě rovnice splývají v $x_1 + x_2 = 1$; hodnost matice i rozšířené matice je $2$, řešení je **nekonečně mnoho**: $(x_1; x_2; x_3) = (-1; 2; 0) + t(1; -1; 1)$, $t \in \mathbb{R}$.
+> - **$a = -1$:** $-x_1 + x_2 = 1$ a $x_1 - x_2 = 1$ sečtením dají $0 = 2$, hodnost matice $2$, rozšířené $3$: podle Frobeniovy věty **řešení nemá**.
+
+> [!priklad|27]- Najdi všechna $X \in \mathbb{R}^{2 \times 2}$ s $XA = B$ a s $XC = D$, kde $A = \begin{pmatrix} 2 & 1 \\ 5 & 3 \end{pmatrix}$, $B = \begin{pmatrix} 1 & 4 \\ 0 & -2 \end{pmatrix}$, $C = \begin{pmatrix} 1 & 3 \\ 2 & 6 \end{pmatrix}$, $D = \begin{pmatrix} 3 & 9 \\ -1 & -3 \end{pmatrix}$.
+> $\det A = 1 \neq 0$, $A$ je regulární, $A^{-1} = \begin{pmatrix} 3 & -1 \\ -5 & 2 \end{pmatrix}$ a jediné řešení je **$X = BA^{-1} = \begin{pmatrix} -17 & 7 \\ 10 & -4 \end{pmatrix}$**.
+> $\det C = 0$, $C$ je singulární, inverzi nelze použít. Pro $X = \begin{pmatrix} s & t \\ u & w \end{pmatrix}$ dá $XC = D$ rovnice $s + 2t = 3$ (a $3s + 6t = 9$, totéž) a $u + 2w = -1$. Všechna řešení: **$X = \begin{pmatrix} 3 - 2t & t \\ -1 - 2w & w \end{pmatrix}$, $t, w \in \mathbb{R}$**.
+
+> [!priklad|28]- Rozhodni o platnosti výroku: Je-li $A \in \mathbb{R}^{2 \times 2}$ a $A \cdot \operatorname{adj}(A) = O$, pak $A = O$.
+> **Neplatí.** Vždy $A \cdot \operatorname{adj}(A) = (\det A)E$, takže rovnost $= O$ znamená jen $\det A = 0$. Protipříklad $A = \begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmatrix}$: $\operatorname{adj}(A) = \begin{pmatrix} 1 & -1 \\ -1 & 1 \end{pmatrix}$ a $A \cdot \operatorname{adj}(A) = O$, ale $A \neq O$.
+
 ---
 ← [[LAG 14 – Permutace a determinant|11. 11. 2026 Permutace a determinant]] · [[LAG 16 – Vlastní čísla, charakteristický polynom a diagonalizace|18. 11. 2026 Vlastní čísla, charakteristický polynom a diagonalizace]] →

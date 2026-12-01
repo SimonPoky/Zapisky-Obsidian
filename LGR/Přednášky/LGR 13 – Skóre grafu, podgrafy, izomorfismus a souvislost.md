@@ -278,6 +278,9 @@ Teď se po daném grafu „chodí“. Procházka je posloupnost, ne graf.
 > [!lidsky] Lidsky
 > Procházka po grafu, při které smíš chodit jen po hranách a cokoli opakovat: vracet se, kroužit, jít po stejné hraně znovu. Délka je počet kroků (prošlých hran, i opakovaných).
 
+> [!example] Příklad
+> V trojúhelníku $C_3$ s vrcholy $1, 2, 3$ je $1 - 2 - 1 - 3$ sled délky $3$ (hranu $\{1, 2\}$ prošel dvakrát), $1 - 2 - 3 - 1$ uzavřený sled délky $3$ a samotný vrchol $2$ triviální sled délky $0$. Posloupnost $1 - 3 - 3$ sled není: smyčka $\{3, 3\}$ v obyčejném grafu neexistuje.
+
 > [!definice] Tah, cesta, kružnice v grafu · handout 8, slajd 18
 > - *Tah* je sled, ve kterém se **neopakují hrany**. *Uzavřený tah* je uzavřený sled bez opakování hran.
 > - *Cesta* je tah, ve kterém se **neopakují vrcholy** (s jedinou výjimkou: smí být $v_0 = v_k$).

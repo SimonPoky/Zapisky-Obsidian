@@ -456,10 +456,11 @@ $$
 > [!karta|18]- Kolikrát se při skládání odvození tautologie s $n$ proměnnými použije TND?
 > Každý vnitřní uzel stromu rozboru případů je jedno TND: $1 + 2 + \dots + 2^{n-1} = $ **$2^n - 1$** (pro $n = 3$ sedm).
 
-> [!karta|17]- Jak se z odvození $L_u \vdash \varphi$ pro dvě proměnné $x, y$ složí odvození $\vdash \varphi$?
-> $x \vee \neg x$ (TND); v boxu $x$: $y \vee \neg y$ (TND), box $y$ s odvozením z $\{x, y\}$, box $\neg y$ s odvozením z $\{x, \neg y\}$, **$\vee$e** dá $\varphi$. Stejně v boxu $\neg x$. Nakonec **$\vee$e** přes $x \vee \neg x$ dá $\varphi$ bez předpokladů.
 
 ### Příklady na procvičení
+
+> [!priklad|17]- Jak se z odvození $L_u \vdash \varphi$ pro dvě proměnné $x, y$ složí odvození $\vdash \varphi$?
+> $x \vee \neg x$ (TND); v boxu $x$: $y \vee \neg y$ (TND), box $y$ s odvozením z $\{x, y\}$, box $\neg y$ s odvozením z $\{x, \neg y\}$, **$\vee$e** dá $\varphi$. Stejně v boxu $\neg x$. Nakonec **$\vee$e** přes $x \vee \neg x$ dá $\varphi$ bez předpokladů.
 
 > [!priklad|19]- Odvoď ze základních pravidel $\varphi \vdash \neg\neg\varphi$ (pravidlo ¬¬i).
 > $$
