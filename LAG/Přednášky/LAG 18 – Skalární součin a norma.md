@@ -393,4 +393,4 @@ Každý pojem umí vyrobit ten další, opačně to obecně nejde (pozn. 12.11\*
 > Symetrie a linearita platí pro každé $c$. $\langle(0; 1)\vert(0; 1)\rangle = c$ musí být kladné a pro $c > 0$ je $x_1^2 + cx_2^2 > 0$ při $\vec{x} \neq \vec{0}$: **právě pro $c > 0$**.
 
 ---
-← [[LAG 17 – Kritérium diagonalizovatelnosti, aplikace a Jordanův tvar|25. 11. 2026 Kritérium diagonalizovatelnosti, aplikace a Jordanův tvar]]
+← [[LAG 17 – Kritérium diagonalizovatelnosti, aplikace a Jordanův tvar|25. 11. 2026 Kritérium diagonalizovatelnosti, aplikace a Jordanův tvar]] · [[LAG 19 – Ortogonální báze, ortogonální projekce a Gramův–Schmidtův proces|2. 12. 2026 Ortogonální báze, ortogonální projekce a Gramův–Schmidtův proces]] →

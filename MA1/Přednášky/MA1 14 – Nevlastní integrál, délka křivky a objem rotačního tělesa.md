@@ -2,7 +2,7 @@
 predmet: MA1
 prednaska: 14
 datum: 2026-11-11
-zdroj: "Handout 7B (Nevlastní integrál), slajdy 2–15; handout 8A (Geometrie a určitý integrál), slajdy 3–10"
+zdroj: "Handout 7B (Nevlastní integrál), slajdy 2–15; handout 8A (Geometrie a určitý integrál), slajdy 3–17"
 tags: [prednaska, MA1]
 ---
 
@@ -10,9 +10,9 @@ tags: [prednaska, MA1]
 
 *Přednáška 14 · středa 11. 11. 2026* · [[MA1 – Matematická analýza 1|MA1]] · [Handout 7B (PDF) ↗](https://math.fel.cvut.cz/en/people/velebil/files/b0b01ma1/ma1_handout07b.pdf) · [Handout 8A (PDF) ↗](https://math.fel.cvut.cz/en/people/velebil/files/b0b01ma1/ma1_handout08a.pdf)
 
-Témata: `∫ₐᵇ f = lim ∫ₐˣ f` · `nevlastní integrál` · `integrál do ±∞` · `konečně mnoho nespojitostí` · `konverguje a diverguje` · `signum nemá primitivní funkci` · `Darbouxova vlastnost` · `obecná věta o určitém integrálu` · `plocha mezi grafy` · `délka křivky` · `objem rotačního tělesa`
+Témata: `∫ₐᵇ f = lim ∫ₐˣ f` · `nevlastní integrál` · `integrál do ±∞` · `konečně mnoho nespojitostí` · `konverguje a diverguje` · `signum nemá primitivní funkci` · `Darbouxova vlastnost` · `obecná věta o určitém integrálu` · `plocha mezi grafy` · `délka křivky` · `objem rotačního tělesa` · `plášť rotačního tělesa` · `V ≤ ½ · max f · S` · `Torricelliho trumpeta`
 
-Dosud jsme integrovali jen funkce spojité na uzavřeném intervalu $[a; b]$. Dnes se integrál rozšíří limitou: na funkce, které na kraji intervalu „utíkají“ (třeba do nekonečna), na neomezené intervaly a na funkce s konečně mnoha skoky. Druhá část ukazuje, jak z integrálu dostat geometrii: *obecná věta o určitém integrálu* převede požadavky „aditivita + omezenost“ na vzorec pro plochu mezi grafy, délku křivky a objem rotačního tělesa.
+Dosud jsme integrovali jen funkce spojité na uzavřeném intervalu $[a; b]$. Dnes se integrál rozšíří limitou: na funkce, které na kraji intervalu „utíkají“ (třeba do nekonečna), na neomezené intervaly a na funkce s konečně mnoha skoky. Druhá část ukazuje, jak z integrálu dostat geometrii: *obecná věta o určitém integrálu* převede požadavky „aditivita + omezenost“ na vzorec pro plochu mezi grafy, délku křivky, objem a plášť rotačního tělesa.
 
 ## §0 Přehled na jedné stránce
 
@@ -29,6 +29,8 @@ Dosud jsme integrovali jen funkce spojité na uzavřeném intervalu $[a; b]$. Dn
 | obsah plochy mezi grafy | $f \geq g$: $\int_a^b (f - g)$ | $x + 2$ a $x^2$: $\frac{9}{2}$ |
 | délka křivky | $L = \int_a^b \sqrt{1 + (f'(t))^2}\,\mathrm{d}t$ | $\frac{2}{3}x^{3/2}$ na $[0; 3]$: $\frac{14}{3}$ |
 | objem rotačního tělesa | $V = \int_a^b \pi (f(t))^2\,\mathrm{d}t$ | koule: $\frac{4}{3}\pi r^3$ |
+| [[obsah pláště rotačního tělesa]] | $S = \int_a^b 2\pi f(t)\sqrt{1 + (f'(t))^2}\,\mathrm{d}t$ | kužel: $\pi r\sqrt{r^2 + h^2}$ |
+| [[nerovnost mezi objemem a pláštěm]] | $V \leq \frac{1}{2} \cdot \max f \cdot S$; konečný plášť ⇒ konečný objem | trumpeta: $V = \pi$, $S = +\infty$ |
 
 ## §1 Integrál jako limita: omezený interval (handout 7B)
 
@@ -297,8 +299,68 @@ Objem tělesa, které vznikne rotací grafu nezáporné $f$ nad $[u; v]$ kolem o
 > [!pozor] $\pi f^2$, ne $\pi f$
 > Řez tělesem je kruh, takže se integruje jeho obsah $\pi f(t)^2$. $\int \pi f$ nemá ani rozměr objemu (délka krát délka). Kontrola na válci $f = r$ na $[0; h]$: $\int_0^h \pi r^2 = \pi r^2 h$.
 
-> [!navic] Torricelliho trumpeta (slajd 17)
-> Stejnou úvahou (slajdy 11–13) vyjde obsah pláště $S = \int_a^b 2\pi f\sqrt{1 + (f')^2}$. Pro $f(t) = \frac{1}{t}$ na $[1; +\infty)$ je objem nevlastní integrál $\int_1^{+\infty}\frac{\pi}{t^2}\,\mathrm{d}t = \pi$, ale plášť $S \geq \int_1^{+\infty}\frac{2\pi}{t}\,\mathrm{d}t = +\infty$. Těleso s konečným objemem a nekonečným povrchem: nevlastní integrál z §2 v praxi.
+## §8 Plášť rotačního tělesa (slajdy 11–17)
+
+Teď chceme obsah **pláště** (boční plochy) tělesa z §7, bez podstav. Požadavky na $\overset{v}{\underset{u}{S}}(f)$ pro $u \leq v$ z $[a; b]$ (slajdy 11–12): aditivita $\overset{v}{\underset{a}{S}}(f) = \overset{u}{\underset{a}{S}}(f) + \overset{v}{\underset{u}{S}}(f)$ a omezenost
+$$
+(v - u) \cdot 2\pi \cdot \min_{[u; v]} f \cdot \min_{[u; v]} \sqrt{1 + (f')^2} \;\leq\; \overset{v}{\underset{u}{S}}(f) \;\leq\; (v - u) \cdot 2\pi \cdot \max_{[u; v]} f \cdot \max_{[u; v]} \sqrt{1 + (f')^2}.
+$$
+Kousek pláště je „pruh“: obvod kruhu $2\pi f$ krát šikmá délka kousku grafu $(v - u)\sqrt{1 + (f')^2}$ z §6.
+
+> [!definice] Definice · handout 8A, slajd 12 (obsah pláště rotačního tělesa)
+> Ať $f \geq 0$ má na $[a; b]$ spojitou derivaci $f'$. Obsah pláště tělesa vzniklého rotací grafu $f$ od $a$ do $b$ kolem osy $x$ je ([[obecná věta o určitém integrálu]] s $g = f$, $h = \sqrt{1 + (f')^2}$, $g \star h = 2\pi \cdot g \cdot h$, $A = B = \min$, $C = D = \max$)
+> $$
+> \mathbf{S(f) = \int_a^b 2\pi\,f(t)\sqrt{1 + (f'(t))^2}\,\mathrm{d}t}.
+> $$
+
+^def-plast-rotacniho-telesa
+
+> [!lidsky] Lidsky
+> Plášť rozřežeš kolmo na osu na tenké prstýnky. Prstýnek v bodě $t$ má obvod $2\pi f(t)$ a šířku rovnou délce kousku grafu, $\sqrt{1 + (f')^2}\,\mathrm{d}t$. Integrál prstýnky sečte. Oproti objemu tu je $f$ (obvod), ne $f^2$, a navíc šikmost grafu.
+
+> [!example] Příklad
+> - Kužel (slajd 13): $f(x) = \frac{r}{h}x$ na $[0; h]$, $f' = \frac{r}{h}$, $S = 2\pi\frac{r}{h}\sqrt{1 + \frac{r^2}{h^2}}\int_0^h t\,\mathrm{d}t = \pi r\sqrt{r^2 + h^2}$. Pro $r = 3$, $h = 4$: $S = 15\pi$.
+> - Koule: $f(x) = \sqrt{r^2 - x^2}$ na $[-r; r]$ dá $f\sqrt{1 + (f')^2} = r$, takže $S = 2\pi \cdot r \cdot 2r = 4\pi r^2$.
+> - Nepříklad: bez šikmosti, $\int_0^h 2\pi\frac{r}{h}t\,\mathrm{d}t = \pi r h$, by u kužele vyšlo málo ($\pi r h < \pi r\sqrt{r^2 + h^2}$).
+
+> [!navic] Rotační elipsoid (slajd 14)
+> Pro elipsu $\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$, $0 < b \leq a$, rotující kolem osy $x$ ($f(x) = b\sqrt{1 - \frac{x^2}{a^2}}$) vyjde $S = 2\pi b^2 + 2\pi ab\frac{\arcsin e}{e}$ pro $b < a$ a $S = 4\pi a^2$ pro $b = a$, kde $e = \frac{\sqrt{a^2 - b^2}}{a}$ je excentricita.
+
+> [!veta] Věta · handout 8A, slajdy 15–16 (nerovnost mezi objemem a pláštěm)
+> ==Ať $f \geq 0$ má na $[a; b]$ spojitou derivaci $f'$.== Pak
+> $$
+> \mathbf{V(f) \leq \tfrac{1}{2} \cdot \max_{[a; b]} f \cdot S(f)}.
+> $$
+> Totéž platí na $[a; +\infty)$ pro **omezenou** $f$ se spojitou $f'$, kde $V$ a $S$ jsou nevlastní integrály: **je-li plášť konečný, je konečný i objem**.
+>
+> > [!note]- Důkaz
+> > $M = \max_{[a; b]} f$ existuje ([[věta o extrémech]]), takže $f(t) \leq M$. Pak
+> > $$
+> > V(f) = \int_a^b f(t) \cdot \pi f(t)\,\mathrm{d}t \leq \int_a^b \frac{M}{2} \cdot 2\pi f(t)\,\mathrm{d}t \leq \frac{M}{2}\int_a^b 2\pi f(t)\sqrt{1 + (f'(t))^2}\,\mathrm{d}t = \frac{M}{2} \cdot S(f),
+> > $$
+> > protože $\sqrt{1 + (f')^2} \geq 1$. Na $[a; +\infty)$ stejně s $M = \sup f$ a limitou $b \to +\infty$.
+
+^veta-objem-plast
+
+> [!lidsky] Lidsky
+> Objem je „plášť krát tloušťka“: těleso nemůže být tlustší než $\max f$, a do objemu se tak vejde nejvýš polovina $\max f$ krát plášť. Proto konečně velký „obal“ nemůže obalit nekonečný objem. Opačně to neplatí: konečný objem klidně může mít nekonečný plášť.
+
+> [!example] Příklad
+> $\sqrt{x}$ na $[0; 2]$: $V = \pi\int_0^2 t\,\mathrm{d}t = 2\pi \approx 6{,}28$, $S = \frac{13\pi}{3}$ (viz kartičky) a $\frac{1}{2}\cdot\sqrt{2}\cdot\frac{13\pi}{3} = \frac{13\sqrt{2}\,\pi}{6} \approx 9{,}63$. Opravdu $6{,}28 \leq 9{,}63$.
+
+> [!example] Torricelliho trumpeta (Gabrielův roh, slajd 17)
+> $f(t) = \frac{1}{t}$ na $[1; +\infty)$:
+> $$
+> V = \int_1^{+\infty}\frac{\pi}{t^2}\,\mathrm{d}t = \lim_{x \to +\infty}\left[-\frac{\pi}{t}\right]_1^x = \pi, \qquad S = \int_1^{+\infty}\frac{2\pi}{t}\underbrace{\sqrt{1 + \frac{1}{t^4}}}_{\geq 1}\,\mathrm{d}t \geq \lim_{x \to +\infty}\left[2\pi\ln t\right]_1^x = +\infty.
+> $$
+> **Konečný objem, nekonečný plášť.** Obrácená implikace k větě tedy neplatí. ([[nevlastní integrál|Nevlastní integrály]] z §2 v praxi.)
+
+> [!obrazek] Plášť kužele a Torricelliho trumpeta
+> ![[ma114-plast.png]]
+> *Vlevo modře přímka $\frac{r}{h}x$ tvořící kužel, oranžové kružnice jsou řezy, zelený pruh je kousek pláště: obvod $2\pi f$ krát šikmá délka. Vpravo modře $\pm\frac{1}{t}$ na $[1; 8]$, oranžové řezy se zmenšují: objem $\pi$, plášť $+\infty$.*
+
+> [!pozor] Plášť není „objem bez kvadrátu“
+> Ve vzorci pro plášť je navíc $\sqrt{1 + (f')^2}$. Kdo ho vynechá, počítá plášť, jako by graf byl vodorovný, a u každé šikmé stěny vyjde málo (u kužele $\pi rh$ místo $\pi r\sqrt{r^2 + h^2}$).
 
 ## Kartičky
 
@@ -337,6 +399,15 @@ Objem tělesa, které vznikne rotací grafu nezáporné $f$ nad $[u; v]$ kolem o
 > [!karta|11]- Proč je objem rotačního tělesa $\int_a^b \pi f^2$, a ne $\int_a^b \pi f$?
 > Řez tělesem kolmo na osu je **kruh s poloměrem $f(t)$** a obsahem $\pi f(t)^2$. Kousek tělesa nad $[u; v]$ leží mezi válci $\pi(\min f)^2(v - u)$ a $\pi(\max f)^2(v - u)$; obecná věta s $g \star h = g \cdot h^2$ dá $\int \pi f^2$. ($\pi f$ nemá ani jednotku objemu.)
 
+> [!karta|23]- Jak z požadavků aditivita a omezenost vyjde vzorec pro obsah pláště rotačního tělesa?
+> Kousek pláště nad $[u; v]$ je pruh: obvod $2\pi f$ krát šikmá délka $(v - u)\sqrt{1 + (f')^2}$, odhadnutý zdola minimy a shora maximy. **Obecná věta** s $g = f$, $h = \sqrt{1 + (f')^2}$ dá **$S = \int_a^b 2\pi f\sqrt{1 + (f')^2}$**.
+
+> [!karta|24]- Dokaž, že $V(f) \leq \frac{1}{2} \cdot \max f \cdot S(f)$ pro $f \geq 0$ se spojitou $f'$ na $[a; b]$.
+> S $M = \max f$: $V = \int_a^b f \cdot \pi f \leq \int_a^b \frac{M}{2} \cdot 2\pi f \leq \frac{M}{2}\int_a^b 2\pi f\sqrt{1 + (f')^2} = \frac{M}{2}\,S$, protože **$f \leq M$** a **$\sqrt{1 + (f')^2} \geq 1$**.
+
+> [!karta|25]- Má-li rotační těleso na $[a; +\infty)$ konečný plášť, má konečný objem? A naopak?
+> **Ano** (pro omezenou $f$): $V \leq \frac{1}{2}\sup f \cdot S$. **Naopak ne:** Torricelliho trumpeta $f = \frac{1}{t}$ na $[1; +\infty)$ má **$V = \pi$, ale $S = +\infty$**.
+
 ### Příklady na procvičení
 
 > [!priklad|12]- Spočítej $\int_0^1 \frac{\mathrm{d}t}{\sqrt{t}}$, nebo rozhodni, že diverguje.
@@ -360,6 +431,12 @@ Objem tělesa, které vznikne rotací grafu nezáporné $f$ nad $[u; v]$ kolem o
 > [!priklad|18]- Odvoď vzorcem pro objem rotačního tělesa objem kužele s poloměrem podstavy $r$ a výškou $h$.
 > Rotace přímky $f(x) = \frac{r}{h}x$ na $[0; h]$: $V = \pi\frac{r^2}{h^2}\int_0^h t^2\,\mathrm{d}t = \pi\frac{r^2}{h^2}\cdot\frac{h^3}{3} =$ **$\frac{1}{3}\pi r^2 h$**.
 
+> [!priklad|26]- Spočítej obsah pláště kužele s poloměrem podstavy $3$ a výškou $4$ vzorcem pro plášť rotačního tělesa.
+> $f(x) = \frac{3}{4}x$ na $[0; 4]$, $\sqrt{1 + (f')^2} = \frac{5}{4}$: $S = 2\pi\int_0^4 \frac{3}{4}t \cdot \frac{5}{4}\,\mathrm{d}t = 2\pi \cdot \frac{15}{16} \cdot 8 = $ **$15\pi$** ($= \pi r\sqrt{r^2 + h^2} = \pi \cdot 3 \cdot 5$).
+
+> [!priklad|27]- Odvoď vzorcem pro plášť povrch koule o poloměru $r$.
+> $f(x) = \sqrt{r^2 - x^2}$, $f' = \frac{-x}{\sqrt{r^2 - x^2}}$, $1 + (f')^2 = \frac{r^2}{r^2 - x^2}$, takže $f\sqrt{1 + (f')^2} = r$. $S = \int_{-r}^{r} 2\pi r\,\mathrm{d}x = $ **$4\pi r^2$**.
+
 ### Typové příklady na semestrální test
 
 *Stejný typ úloh jako v ukázce k 2. semestrálnímu testu (J. Velebil, 7.–11. 12. 2026, témata 06A–08A). Odpovídej celou větou a každé tvrzení zdůvodni; obrázek není argument.*
@@ -376,5 +453,14 @@ Objem tělesa, které vznikne rotací grafu nezáporné $f$ nad $[u; v]$ kolem o
 > [!priklad|22]- Dokažte nebo vyvraťte: Ať $f$ je definovaná na $[0; 2]$, $f(0) = 0$, $f(2) = 4$ a $f$ nenabývá hodnoty 1. Potom $f$ nemá na $[0; 2]$ primitivní funkci.
 > **Tvrzení platí.** Kdyby $F$ byla primitivní k $f$ na $[0; 2]$, měla by $f$ podle **Darbouxovy věty** Darbouxovu vlastnost: každé $r$ mezi $f(0) = 0$ a $f(2) = 4$, tedy i $r = 1$, by nabývala. To je spor s předpokladem.
 
+
+> [!priklad|28]- Spočítejte obsah pláště tělesa, které vznikne rotací grafu $f(x) = \sqrt{x}$ na $[0; 2]$ kolem osy $x$.
+> $f' = \frac{1}{2\sqrt{x}}$, $f\sqrt{1 + (f')^2} = \sqrt{x}\sqrt{1 + \frac{1}{4x}} = \sqrt{x + \frac{1}{4}}$. Tedy $S = 2\pi\int_0^2\sqrt{t + \frac{1}{4}}\,\mathrm{d}t = 2\pi\left[\frac{2}{3}\left(t + \frac{1}{4}\right)^{3/2}\right]_0^2 = \frac{4\pi}{3}\left(\frac{27}{8} - \frac{1}{8}\right) = $ **$\frac{13\pi}{3}$**.
+
+> [!priklad|29]- Dokažte nebo vyvraťte: Ať $f \geq 0$ je spojitá se spojitou derivací na $[1; +\infty)$ a těleso vzniklé rotací grafu $f$ kolem osy $x$ má konečný objem. Potom má i konečný plášť.
+> **Tvrzení neplatí.** Protipříklad $f(t) = \frac{1}{t}$: $V = \int_1^{+\infty}\frac{\pi}{t^2} = \pi$, ale $S = \int_1^{+\infty}\frac{2\pi}{t}\sqrt{1 + t^{-4}} \geq \int_1^{+\infty}\frac{2\pi}{t} = +\infty$.
+
+> [!priklad|30]- Spočítejte obsah pláště tělesa, které vznikne rotací grafu $f(x) = x^3$ na $[0; 1]$ kolem osy $x$.
+> $S = 2\pi\int_0^1 t^3\sqrt{1 + 9t^4}\,\mathrm{d}t$, substituce $u = 1 + 9t^4$, $\mathrm{d}u = 36t^3\,\mathrm{d}t$: $S = \frac{2\pi}{36}\int_1^{10}\sqrt{u}\,\mathrm{d}u = \frac{\pi}{18} \cdot \frac{2}{3}\left(10\sqrt{10} - 1\right) = $ **$\frac{\pi}{27}\left(10\sqrt{10} - 1\right) \approx 3{,}56$**.
 ---
 ← [[MA1 13 – Racionální funkce a typické integrály|5. 11. 2026 Racionální funkce a typické integrály]] · [[MA1 15 – Momenty, střední hodnota, sinus, kosinus a logaritmus|18. 11. 2026 Momenty, střední hodnota, sinus, kosinus a logaritmus]] →

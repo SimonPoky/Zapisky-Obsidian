@@ -480,4 +480,4 @@ Teď se po daném grafu „chodí“. Procházka je posloupnost, ne graf.
 > **$C_6$** a **dva disjunktní trojúhelníky** ($C_3$ vedle $C_3$, hrany $12, 23, 31, 45, 56, 64$). Oba jsou 2-regulární na 6 vrcholech. $C_6$ je souvislý, druhý graf má 2 komponenty souvislosti; izomorfismus zachovává souvislost, takže **izomorfní nejsou**.
 
 ---
-← [[LGR 12 – Unifikace, rezoluce v predikátové logice a první grafy|12. 11. 2026 Unifikace, rezoluce v predikátové logice a první grafy]]
+← [[LGR 12 – Unifikace, rezoluce v predikátové logice a první grafy|12. 11. 2026 Unifikace, rezoluce v predikátové logice a první grafy]] · [[LGR 14 – Doplněk grafu, vzdálenost a stromy|26. 11. 2026 Doplněk grafu, vzdálenost a stromy]] →

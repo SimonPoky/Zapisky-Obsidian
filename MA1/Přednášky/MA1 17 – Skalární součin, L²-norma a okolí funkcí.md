@@ -274,4 +274,4 @@ Limita $\lim_{n \to +\infty} a_n = L$ v $\mathbb{R}$ potřebovala [[okolí]] $(L
 > $f$ klesá z $2$ do $0$, **$\lVert f \rVert_\infty = 2$**. $\lVert f \rVert_2^2 = \int_0^{1/4} (2 - 8t)^2\,\mathrm{d}t = \left[-\frac{(2 - 8t)^3}{24}\right]_0^{1/4} = \frac{8}{24} = \frac{1}{3}$, **$\lVert f \rVert_2 = \frac{1}{\sqrt{3}}$**.
 
 ---
-← [[MA1 16 – Konvoluční filtry a prostory spojitých funkcí|19. 11. 2026 Konvoluční filtry a prostory spojitých funkcí]]
+← [[MA1 16 – Konvoluční filtry a prostory spojitých funkcí|19. 11. 2026 Konvoluční filtry a prostory spojitých funkcí]] · [[MA1 18 – Vztah norem, nejlepší aproximace a Sobolevova norma|26. 11. 2026 Vztah norem, nejlepší aproximace a Sobolevova norma]] →

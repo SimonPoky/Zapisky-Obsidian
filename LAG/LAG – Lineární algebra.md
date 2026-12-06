@@ -10,7 +10,7 @@ tags: [predmet, LAG]
 
 [Poznámky k přednáškám (PDF) ↗](https://math.fel.cvut.cz/cz/lide/gromadan/LA26/notes.pdf) · [Stránka přednášky ↗](https://math.fel.cvut.cz/cz/lide/gromadan/lag26p.html) · [Sbírka příkladů (Velebil) ↗](https://math.fel.cvut.cz/en/people/velebil/files/lag_2026_podzim/lag_sbirka_2026_01_21.pdf)
 
-**Kartičky:** 461 povinných + 164 příkladů · [otevřít aplikaci ↗](https://claude.ai/artifact/3CKfKeuwtwrWiz3FSfSh5B) · [[Archiv přednášek#Kartičky|jak to funguje]]
+**Kartičky:** 493 povinných + 171 příkladů · [otevřít aplikaci ↗](https://claude.ai/artifact/3CKfKeuwtwrWiz3FSfSh5B) · [[Archiv přednášek#Kartičky|jak to funguje]]
 
 ## Přednášky
 
@@ -32,6 +32,7 @@ tags: [predmet, LAG]
 - **18. 11. 2026** [[LAG 16 – Vlastní čísla, charakteristický polynom a diagonalizace|Vlastní čísla, charakteristický polynom a diagonalizace]] · motivace mocninami Fibonacciho matice, vlastní číslo a vlastní vektor, λ = 0 ⟺ singulární, det(A − λE) = 0, vlastní podprostor, geometrická násobnost, kořen a násobnost kořene, charakteristický polynom, algebraická násobnost, eliminace mění vlastní čísla, podobné matice, diagonalizovatelný operátor, báze z vlastních vektorů, A = TDT⁻¹, otočení o 90° nad ℂ
 - **25. 11. 2026** [[LAG 17 – Kritérium diagonalizovatelnosti, aplikace a Jordanův tvar|Kritérium diagonalizovatelnosti, aplikace a Jordanův tvar]] · vlastní vektory k různým vlastním číslům jsou LN, n různých vlastních čísel ⇒ diagonalizovatelná, geometrická ≤ algebraická násobnost, kritérium diagonalizovatelnosti, odmocnina z matice, symetrická a pozitivně semidefinitní matice, nilpotentní a komutující matice, soustavy y' = Ay, kmity, Jordanova buňka, Jordanův kanonický tvar (stačí existence)
 - **27. 11. 2026** [[LAG 18 – Skalární součin a norma|Skalární součin a norma]] · délka, vzdálenost a úhel v ℝ², střední kvadratická odchylka, skalární součin ♥ a norma, bilinearita, standardní, vážený a integrální skalární součin, Cauchyho–Schwarzova nerovnost, úhel vektorů ♥, vlastnosti normy (trojúhelníková nerovnost, rovnoběžníková rovnost), polarizační identita, metrika, normy ‖·‖₁ a ‖·‖∞, konvergence podle normy
+- **2. 12. 2026** [[LAG 19 – Ortogonální báze, ortogonální projekce a Gramův–Schmidtův proces|Ortogonální báze, ortogonální projekce a Gramův–Schmidtův proces]] · standardní součin jako xᵀy, lineární forma, kolmé vektory ♥, ortogonální a ortonormální posloupnost ♥, Pythagorova věta, kolmé nenulové vektory jsou LN, ortogonální a ortonormální báze, ⟨x∣y⟩ = [x]ᵀ[y] v ONB, souřadnice v OGB, diskrétní Fourierův rozklad, ortogonální doplněk ♥, ortogonální projekce ♥, projekce = nejlepší aproximace, vzorec pro projekci, Gramův–Schmidtův proces, linearita projekce
 
 ## Zápočtové testy
 
@@ -40,7 +41,7 @@ tags: [predmet, LAG]
 - **Zápočet:** nejvýš 3 absence na cvičení a 2 úspěšné testy, z každého aspoň **10 z 20 b.** Body z testů se přičítají ke zkouškové písemce. Neúspěšný test jde opakovat na hromadném termínu na konci semestru.
 - **Každý test:** 1 početní příklad (**10 b.**) + 1 teoretický příklad (**5 b.**) + 1 definice (**5 b.**). Každé tvrzení je potřeba řádně zdůvodnit.
 - **1. test: pondělí 16. 11. 2026** (8. cvičení, proběhl) · [ukázka početních příkladů ↗](https://math.fel.cvut.cz/en/people/rondojak/linearni-algebra/LAG_Ukazka%20pocetnich%20prikladu%201.pdf) · [ukázka teoretických příkladů ↗](https://math.fel.cvut.cz/en/people/rondojak/linearni-algebra/LAG_Ukazka%20teoretickych%20prikladu%201.pdf) · [seznam definic ↗](https://math.fel.cvut.cz/en/people/rondojak/linearni-algebra/LAG_Definice%201.pdf)
-- **2. test:** nejspíš 12. cvičení (podle rozvrhu pondělí 14. 12. 2026; přesné datum na stránce cvičení zatím není) · [ukázka početních příkladů ↗](https://math.fel.cvut.cz/en/people/rondojak/linearni-algebra/LAG_Ukazka%20pocetnich%20prikladu%202.pdf) · [ukázka teoretických příkladů ↗](https://math.fel.cvut.cz/en/people/rondojak/linearni-algebra/LAG_Ukazka%20teoretickych%20prikladu%202.pdf) · [seznam definic ↗](https://math.fel.cvut.cz/en/people/rondojak/linearni-algebra/LAG_Definice%202.pdf) (vyšly 19. 11. 2026). Látka: determinanty, adjungovaná a inverzní matice, soustavy rovnic (i s parametrem), maticové rovnice, znaménko permutace; vlastní čísla v ukázce nejsou.
+- **2. test:** pondělí 7. 12. 2026 na cvičení (oznámeno e-mailem z KOS na týden 7.–11. 12.) · [ukázka početních příkladů ↗](https://math.fel.cvut.cz/en/people/rondojak/linearni-algebra/LAG_Ukazka%20pocetnich%20prikladu%202.pdf) · [ukázka teoretických příkladů ↗](https://math.fel.cvut.cz/en/people/rondojak/linearni-algebra/LAG_Ukazka%20teoretickych%20prikladu%202.pdf) · [seznam definic ↗](https://math.fel.cvut.cz/en/people/rondojak/linearni-algebra/LAG_Definice%202.pdf) (vyšly 19. 11. 2026). Látka: determinanty, adjungovaná a inverzní matice, soustavy rovnic (i s parametrem), maticové rovnice, znaménko permutace; vlastní čísla v ukázce nejsou.
 
 ### Definice na 1. test
 
@@ -152,6 +153,7 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[generující posloupnost]] · Vektory, ze kterých jde poskládat úplně všechno: L = span{x₁, …, xₙ}.
 - [[geometrická násobnost]] · Dimenze vlastního podprostoru: kolik nezávislých vlastních vektorů k λ existuje.
 - [[geometrický význam determinantu]] · |det A| je obsah (ve 3D objem) útvaru ze sloupců A, tedy kolikrát zobrazení x⃗ ↦ Ax⃗ zvětší každý obsah.
+- [[Gramův–Schmidtův ortogonalizační proces]] · Z libovolné báze udělá kolmou odečítáním průmětů do obalu předchozích vektorů.
 - [[grupa]] · Množina s operací: asociativita, neutrální prvek, inverze. (ℤ, +) ano, (ℤ, ·) ne.
 - [[grupa zbytkových tříd]] · (ℤₙ, +), počítání na ciferníku: v ℤ₁₂ je [9] + [5] = [2].
 - [[hlavní sloupec]] · Sloupec stupňovité matice s pivotem; hlavní sloupce tvoří bázi obrazu.
@@ -181,6 +183,7 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[kritérium diagonalizovatelnosti]] · Diagonalizovatelná ⟺ n vlastních čísel s násobnostmi a geometrická = algebraická násobnost u každého.
 - [[kritérium linearity]] · Lineární právě když A(αx + y) = αAx + Ay: místo dvou podmínek stačí jedna.
 - [[Kroneckerovo delta]] · δᵢⱼ = 1 pro i = j, jinak 0; v součtu vybere jediný člen.
+- [[lineární forma]] · Lineární zobrazení z prostoru do čísel, třeba y ↦ 2y₁ − y₂ + 3y₃.
 - [[lineární kombinace]] · Recept „vezmi α₁ krát první vektor, α₂ krát druhý… a všechno sečti“. Čísla αᵢ jsou dávky jednotlivých ingrediencí.
 - [[lineární nezávislost]] · Nula jde z vektorů namíchat jen triviálně, žádný vektor není navíc. Např. ((1; 0), (0; 1)).
 - [[lineární obal]] · Všechno, co se dá z vektorů M namíchat: span{x} je přímka, span{x, y} rovina. Nejmenší podprostor obsahující M.
@@ -218,6 +221,13 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[opačný vektor]] · Vektor, který daný vektor „vynuluje“. U šipek je to stejná šipka opačným směrem.
 - [[operace po složkách]] · Každá pozice se počítá zvlášť: první s první, druhá s druhou. (1; 2) + (3; 4) = (4; 6).
 - [[operátor derivace]] · Derivace jako lineární operátor na polynomech, xᵏ ↦ k·xᵏ⁻¹.
+- [[ortogonální báze]] · Báze z navzájem kolmých vektorů; v dimenzi n stačí n kolmých nenulových vektorů.
+- [[ortogonální doplněk]] · Všechny vektory kolmé na každý prvek množiny M; vždy podprostor.
+- [[ortogonální posloupnost]] · Každé dva různé vektory posloupnosti jsou na sebe kolmé; nulový vektor smí obsahovat.
+- [[ortogonální projekce]] · Kolmý průmět: v ∈ V, pro který je x − v kolmé na celé V.
+- [[ortogonální vektory]] · Kolmé vektory: jejich skalární součin je nula.
+- [[ortonormální báze]] · Báze z kolmých vektorů délky 1, třeba kanonická báze.
+- [[ortonormální posloupnost]] · Ortogonální posloupnost, ve které má každý vektor délku 1: ⟨xᵢ∣xⱼ⟩ = δᵢⱼ.
 - [[parametrický tvar řešení]] · Každá neznámá jako výraz v parametrech: x = 3 + t − 2s, y = t, z = s.
 - [[permutace]] · Bijekce {1, …, n} → {1, …, n}, přeházení pořadí; všechny tvoří grupu Sₙ s n! prvky.
 - [[pivot]] · První nenulové číslo nenulového řádku stupňovité matice; počet pivotů = hodnost.
@@ -231,8 +241,10 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[prostor funkcí]] · Funkce je vektor, jehož „pozice“ nejsou 1, …, n, ale prvky množiny A. Hodnota f(t) je složka na pozici t.
 - [[prostor polynomů stupně nejvýše n]] · Polynomy se stupněm nejvýše n; podprostor 𝔽[x] dimenze n + 1.
 - [[průnik podprostorů]] · Vektory ležící v obou podprostorech; vždy obsahuje 0.
+- [[Pythagorova věta]] · Pro kolmé vektory je ‖x + y‖² = ‖x‖² + ‖y‖².
 - [[regulární matice]] · Čtvercová matice, pro kterou je x ↦ Ax izomorfismus; má inverzi.
 - [[regulární operátor]] · Lineární operátor V → V, který je bijekcí.
+- [[reprezentace lineární formy skalárním součinem]] · Každá lineární forma na ℝⁿ je skalární součin s vektorem svých koeficientů (Rieszova věta).
 - [[rozšířená matice soustavy]] · Soustava zapsaná jen čísly: koeficienty u neznámých v tabulce, pravé strany za svislou čarou. Neznámé se nepíšou, poznají se podle sloupce.
 - [[rozvoj determinantu]] · Determinant spočítáš z libovolného jednoho řádku nebo sloupce: každý jeho prvek vynásob jeho algebraickým doplňkem a sečti.
 - [[Sarrusovo pravidlo]] · Pomůcka pro determinant 3 × 3: opiš pod matici první dva řádky, tři součiny „dolů doprava“ přičti, tři „dolů doleva“ odečti.
@@ -284,7 +296,9 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[věta o jádru a obrazu]] · ker A ≤ V a im A ≤ W jsou vždy podprostory.
 - [[věta o jednoznačnosti vyjádření]] · LN právě když se každý vektor dá vyjádřit nejvýš jedním způsobem.
 - [[věta o linearitě inverzního zobrazení]] · Inverze izomorfismu je zase lineární.
+- [[věta o linearitě ortogonální projekce]] · Projekce do konečněrozměrného podprostoru vždy existuje a je lineární zobrazení.
 - [[věta o linearitě souřadnic]] · Souřadnice součtu jsou součet souřadnic, souřadnice násobku násobek souřadnic.
+- [[věta o lineární nezávislosti ortogonální posloupnosti]] · Kolmé nenulové vektory jsou vždy lineárně nezávislé.
 - [[věta o lineární nezávislosti vlastních vektorů]] · Vlastní vektory k navzájem různým vlastním číslům tvoří LN posloupnost.
 - [[věta o lineárním obalu]] · span M je vždy podprostor, a to nejmenší podprostor obsahující M.
 - [[věta o lineárním prostoru lineárních zobrazení]] · Součet i násobek lineárních zobrazení je lineární; Lin(V, W) je lineární prostor.
@@ -303,14 +317,17 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[věta o podprostoru]] · Podprostor je sám lineární prostor, stačí ověřit neprázdnost a dvě uzavřenosti.
 - [[věta o převodu na horní stupňovitý tvar]] · Každou matici jde prohazováním řádků a přičítáním násobků převést na stupňovitý tvar.
 - [[věta o přidání vektoru k LN posloupnosti]] · K LN posloupnosti jde přidat v se zachováním LN, právě když v neleží v jejím obalu.
+- [[věta o projekci jako nejlepší aproximaci]] · Ortogonální projekce je jediný nejbližší bod podprostoru.
 - [[věta o prostotě a jádru]] · Lineární zobrazení je prosté, právě když ker A = {0}.
 - [[věta o prostotě homomorfismu]] · Homomorfismus je prostý, právě když se na e zobrazí jen e.
 - [[věta o průniku podprostorů]] · Průnik dvou podprostorů je podprostor.
 - [[věta o řádkových úpravách a regulární matici]] · A jde upravit na B, právě když B = TA pro regulární T.
 - [[věta o regularitě a determinantu]] · Čtvercová matice je regulární, právě když má nenulový determinant.
+- [[věta o skalárním součinu v ortonormální bázi]] · V ortonormální bázi se každý skalární součin počítá jako standardní ze souřadnic.
 - [[věta o součtu obalů]] · span M + span N = span(M ∪ N): generátory součtu se sjednotí.
 - [[věta o součtu podprostorů]] · Součet dvou podprostorů je podprostor (sjednocení obecně ne).
 - [[věta o souřadnicích obrazu]] · [Ax]^𝒴 = [A]^(𝒳→𝒴)·[x]^𝒳: zobrazení se počítá násobením souřadnic maticí.
+- [[věta o souřadnicích v ortogonální bázi]] · Souřadnice v ortogonální bázi: αᵢ = ⟨xᵢ∣v⟩/‖xᵢ‖², bez řešení soustavy.
 - [[věta o struktuře vzoru]] · A⁻¹{b} = {xₚ} + ker A: jedno řešení plus cokoli z jádra.
 - [[věta o transformaci souřadnic]] · [v]^𝒴 = [id]^(𝒳→𝒴)[v]^𝒳: přepočet souřadnic násobením maticí přechodu.
 - [[věta o vlastních číslech a charakteristickém polynomu]] · λ je vlastní číslo, právě když det(A − λE) = 0, tedy když je kořenem charakteristického polynomu.
@@ -329,6 +346,7 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[vytýkání skaláru ze součinu]] · (αA)B = α(AB) = A(αB): číslo se smí vytknout před součin.
 - [[vzor množiny]] · f⁻¹(N) = {x | f(x) ∈ N}: odkud se dá dostat do N; existuje vždy, i bez inverze.
 - [[vzorec pro inverzní matici 2 × 2]] · Na hlavní diagonále prohoď a a d, na vedlejší změň znaménka b a c a všechno vyděl determinantem.
+- [[vzorec pro ortogonální projekci]] · Projekce do V je součet průmětů na vektory ortogonální báze V.
 - [[zachování hodnosti při řádkových úpravách]] · Řádkové úpravy mění obraz matice, ale ne jeho dimenzi: rank TA = rank A.
 - [[zbytková třída]] · [i] = {i + kn | k ∈ ℤ}: všechna čísla se stejným zbytkem po dělení n.
 - [[zlatý řez]] · Číslo φ₊ = (1 + √5)/2 ≈ 1,618, jediné kladné číslo, jehož druhá mocnina je o 1 větší než ono samo.
