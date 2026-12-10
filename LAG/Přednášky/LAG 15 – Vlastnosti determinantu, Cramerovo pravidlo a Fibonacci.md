@@ -120,7 +120,7 @@ kde druhá matice má na místech $k$ i $l$ tentýž sloupec $\vec{a}_k$. Stač�
 > [!example] Příklad
 > $\det\begin{pmatrix} 3 & 1 \\ 1 & 2 \end{pmatrix} = 6 - 1 = 5 \neq 0$, matice je regulární. $\det\begin{pmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 9 \end{pmatrix} = 0$, matice je [[singulární matice|singulární]]: třetí sloupec je $2 \cdot$ druhý $-$ první.
 
-### Výpočet determinantu $4 \times 4$ (úloha 10.13 a 10.17)
+### Výpočet determinantu $4 \times 4$ (postup jako v úlohách 10.13 a 10.17)
 
 U větší matice se vyplatí kombinovat obě metody: **rozvíjet podle řádku nebo sloupce s nejvíce nulami**, a když žádný takový není, nuly si nejdřív **vyrobit řádkovými úpravami**.
 
@@ -157,7 +157,7 @@ U větší matice se vyplatí kombinovat obě metody: **rozvíjet podle řádku 
 > ==Buďte $A, B \in \mathbb{F}^{n \times n}$.== Potom **$\det(AB) = \det A \cdot \det B$**.
 >
 > > [!note]- Důkaz\*
-> > Pro [[matice elementární řádkové úpravy|matici elementární úpravy]] $T$ je $TB$ matice $B$ po té úpravě, takže $\det(TB) = \det T \cdot \det B$, kde $\det T$ je $-1$ (prohození), $\alpha$ (násobení) nebo $1$ (přičtení): stačí úpravu provést s $E$. Je-li $A$ regulární, je součinem matic elementárních úprav, $A = T_1 \cdots T_l$ (Gaussova–Jordanova eliminace $A^{-1}$ na $E$), a opakováním dostaneme $\det(AB) = \det T_1 \cdots \det T_l \cdot \det B = \det A \cdot \det B$. Je-li $A$ singulární, je singulární i $AB$ (jinak by $A = (AB)B^{-1}$ nebo $\operatorname{im}(AB) \subseteq \operatorname{im} A \neq \mathbb{F}^n$), takže obě strany jsou $0$.
+> > Pro [[matice elementární řádkové úpravy|matici elementární úpravy]] $T$ je $TB$ matice $B$ po té úpravě, takže $\det(TB) = \det T \cdot \det B$, kde $\det T$ je $-1$ (prohození), $\alpha$ (násobení) nebo $1$ (přičtení): stačí úpravu provést s $E$. Je-li $A$ regulární, je součinem matic elementárních úprav, $A = T_1 \cdots T_l$ (Gaussova–Jordanova eliminace $A^{-1}$ na $E$), a opakováním dostaneme $\det(AB) = \det T_1 \cdots \det T_l \cdot \det B = \det A \cdot \det B$. Je-li $A$ singulární (a $B$ libovolná, i singulární), je singulární i $AB$, protože $\operatorname{im}(AB) \subseteq \operatorname{im} A \neq \mathbb{F}^n$ (zobrazení $\vec{x} \mapsto AB\vec{x}$ není na), takže obě strany jsou $0$. Případ regulární $A$ a singulární $B$ pokrývá první část důkazu.
 
 ^veta-det-soucinu
 
@@ -527,7 +527,9 @@ protože $\varphi_\pm^2 = \varphi_\pm + 1$. Vektory s vlastností $A\vec{x} = \l
 
 > [!priklad|25]- Pro $A = \begin{pmatrix} 1 & 0 & 2 \\ 2 & 1 & 0 \\ 1 & 1 & 3 \end{pmatrix}$ najdi $\operatorname{adj}(A)$, $A \cdot \operatorname{adj}(A)$ a rozhodni, zda existuje $A^{-1}$.
 > Algebraické doplňky $D_{ij} = (-1)^{i+j}\det A_{ij}$, adjungovaná matice je jejich **transpozice**:
-> $$\operatorname{adj}(A) = \begin{pmatrix} 3 & 2 & -2 \\ -6 & 1 & 4 \\ 1 & -1 & 1 \end{pmatrix}.$$
+> $$
+> \operatorname{adj}(A) = \begin{pmatrix} 3 & 2 & -2 \\ -6 & 1 & 4 \\ 1 & -1 & 1 \end{pmatrix}.
+> $$
 > $\det A = 1 \cdot 3 - 0 + 2 \cdot 1 = 5$ (rozvoj podle 1. řádku), proto **$A \cdot \operatorname{adj}(A) = 5E_3$**. Protože $\det A \neq 0$, **$A^{-1}$ existuje** a $A^{-1} = \frac{1}{5}\operatorname{adj}(A)$.
 
 > [!priklad|26]- Řeš soustavu s parametrem $a \in \mathbb{R}$: $ax_1 + x_2 = 1$, $x_1 + ax_2 = 1$, $x_2 + x_3 = 2$.

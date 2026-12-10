@@ -147,7 +147,7 @@ Otázka „existuje (obyčejný) graf s daným skóre?“ se řeší větou, kte
 
 ### Obecné grafy: stačí sudý součet
 
-> [!definice] Obecný graf · handout 8, slajd 6
+> [!definice] Obecný graf · handout 8, slajdy 6–7
 > *Obecný graf* je trojice $G = (V, E, \varepsilon)$, kde $V$ je neprázdná konečná množina vrcholů, $E$ konečná množina hran a $\varepsilon$ přiřazuje každé hraně $e$ množinu $\{u, v\}$ jejích koncových vrcholů ($u = v$ je povoleno). Hrana s $\varepsilon(e) = \{u\}$ je *smyčka*, hrany se stejnými konci jsou *paralelní*. Graf bez paralelních hran je *prostý*; prostý bez smyček je obyčejný graf $(V, E)$.
 
 ^def-obecny-graf
@@ -404,9 +404,8 @@ Teď se po daném grafu „chodí“. Procházka je posloupnost, ne graf.
 > [!karta|08]- Proč je každá posloupnost se sudým součtem skóre nějakého obecného grafu (se smyčkami a paralelními hranami)?
 > Vrcholů lichého stupně je **sudý počet**: spáruj je hranami. Pak má každý vrchol zbývající stupeň sudý a doplní se **smyčkami** (každá přidá 2).
 
-> [!karta|09]- Jaký je rozdíl mezi faktorem a indukovaným podgrafem?
-> - **Faktor:** zůstanou **všechny vrcholy**, vyhazují se jen hrany.
-> - **Indukovaný podgraf:** vyhazují se jen vrcholy (s jejich hranami), mezi zbylými vrcholy zůstanou **všechny hrany**.
+> [!karta|09]- Uveď podgraf $K_4$ na $\{1, 2, 3, 4\}$, který není faktor ani indukovaný podgraf, a zdůvodni.
+> Např. **$G' = (\{1, 2, 3\}, \{12, 23\})$**. **Není faktor:** chybí vrchol 4 ($V' \neq V$). **Není indukovaný:** vrcholy 1 a 3 leží ve $V'$, hrana $13$ v $K_4$ je, ale v $E'$ chybí (indukovaný podgraf na $\{1, 2, 3\}$ je celý trojúhelník). Podgraf to je: $V' \subseteq V$, $E' \subseteq E$ a konce hran leží ve $V'$.
 
 > [!karta|10]- Proč mají izomorfní grafy stejné skóre?
 > Izomorfismus $f$ zachovává hrany oběma směry, takže sousedé $v$ přejdou přesně na sousedy $f(v)$. Proto **$d(v) = d(f(v))$** pro každý vrchol a $f$ jen přeuspořádá stupně.
@@ -414,10 +413,10 @@ Teď se po daném grafu „chodí“. Procházka je posloupnost, ne graf.
 > [!karta|11]- Plyne ze stejného skóre, že jsou grafy izomorfní? Uveď protipříklad.
 > **Ne.** Skóre $(3, 2, 2, 2, 1)$ má trojúhelník s ocáskem délky 2 i čtverec s přívěskem. První má trojúhelník a druhý kružnici délky 4, takže **izomorfní nejsou**.
 
-> [!karta|12]- Čím se liší sled, tah a cesta?
-> - **Sled:** smí se opakovat vrcholy i hrany.
-> - **Tah:** neopakují se **hrany**.
-> - **Cesta:** neopakují se ani **vrcholy** (kromě případného $v_0 = v_k$).
+> [!karta|12]- Proč je každá cesta tah a každý tah sled, ale ne naopak? Uveď protipříklady v $K_4$ na $\{1, 2, 3, 4\}$.
+> Podmínky se jen **přidávají**: tah je sled bez opakování hran, cesta je tah navíc bez opakování vrcholů. Protipříklady:
+> - $1 - 2 - 1$ je **sled, ale ne tah** (hrana $12$ dvakrát),
+> - $1 - 2 - 3 - 1 - 4$ je **tah, ale ne cesta** (hrany $12, 23, 31, 14$ různé, vrchol 1 se opakuje a nejde o $v_0 = v_k$).
 
 > [!karta|13]- Proč má kružnice v obyčejném grafu aspoň 3 hrany a proč triviální sled není kružnice?
 > Kružnice je uzavřená cesta s **aspoň jednou hranou**, takže triviální sled (žádná hrana) jí není. Délka 1 by byla smyčka. Délka 2 by byla $v_0 - v_1 - v_0$ po **téže hraně** (paralelní nejsou), to není tah.
@@ -430,13 +429,13 @@ Teď se po daném grafu „chodí“. Procházka je posloupnost, ne graf.
 
 ### Příklady na procvičení
 
-> [!priklad|16]- Je $(3, 3, 3, 1)$ skóre obyčejného grafu?
-> Součet 10 je sudý, parita nerozhodne. Věta o skóre: $(3, 3, 3, 1) \to (2, 2, 0) \to (1, -1)$, vyšlo záporné číslo.
+> [!priklad|16]- Je $(4, 4, 2, 1, 1)$ skóre obyčejného grafu?
+> Součet 12 je sudý a $d_1 = 4 = n - 1$, parita ani velikost nerozhodnou. Věta o skóre: $(4, 4, 2, 1, 1) \to (3, 1, 0, 0) \to (0, -1, -1)$, vyšlo záporné číslo.
 >
-> **Ne, není.**
+> **Ne, není.** (Přímo: oba vrcholy stupně 4 by byly spojené se všemi ostatními, takže vrchol stupně 1 by měl aspoň 2 sousedy.)
 
-> [!priklad|17]- Je $(5, 3, 3, 2, 1)$ skóre obyčejného grafu?
-> **Ne.** Graf má $n = 5$ vrcholů, takže vrchol má nejvýš 4 sousedy, ale $d_1 = 5$. (Součet 14 je přitom sudý.)
+> [!priklad|17]- Je $(6, 4, 3, 3, 2, 2)$ skóre obyčejného grafu?
+> **Ne.** Graf má $n = 6$ vrcholů, takže vrchol má nejvýš $5$ sousedů (bez smyček a paralelních hran), ale $d_1 = 6$. Součet 20 je přitom sudý, takže parita sama nestačí.
 
 > [!priklad|18]- Je $(3, 3, 2, 2, 2, 2)$ skóre obyčejného grafu? Pokud ano, sestroj graf.
 > $(3, 3, 2, 2, 2, 2) \to (2, 1, 1, 2, 2) \sim (2, 2, 2, 1, 1) \to (1, 1, 1, 1) \to (0, 1, 1) \sim (1, 1, 0) \to (0, 0)$. **Ano.**

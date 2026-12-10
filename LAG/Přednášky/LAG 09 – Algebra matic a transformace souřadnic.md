@@ -179,6 +179,10 @@ Hledat souřadnice vektoru v nekanonické bázi znamená řešit soustavu. Pro j
 > [!example] Příklad
 > V $\mathbb{R}^2$ je $\mathcal{X} = ((2; 1), (1; 1))$. Pak $[\mathrm{id}]^{\mathcal{X} \to \mathcal{E}} = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$ (sloupce jsou vektory báze). Pro opačný směr vyjádříme $\vec{e}_1 = (2; 1) - (1; 1)$ a $\vec{e}_2 = -(2; 1) + 2(1; 1)$, takže $[\mathrm{id}]^{\mathcal{E} \to \mathcal{X}} = \begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix}$. Nepříklad: $\begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$ **není** $[\mathrm{id}]^{\mathcal{E} \to \mathcal{X}}$, i když obsahuje „vektory báze“; směr šipky rozhoduje.
 
+> [!obrazek] Co stojí ve sloupcích matice přechodu
+> ![[lag09-sloupce-prechodu.png]]
+> *Báze $\mathcal{X} = ((2; 1), (1; 1))$ z příkladu: modrý $\vec{x}_1$, oranžový $\vec{x}_2$. Vlevo směr $\mathcal{X} \to \mathcal{E}$: sloupce jsou přímo $\vec{x}_1$ a $\vec{x}_2$. Vpravo směr $\mathcal{E} \to \mathcal{X}$: zelený $\vec{e}_1$ poskládáme jako $\vec{x}_1 - \vec{x}_2$, červený $\vec{e}_2$ jako $-\vec{x}_1 + 2\vec{x}_2$ (čárkované kroky), takže sloupce jsou $(1; -1)$ a $(-1; 2)$.*
+
 > [!veta] Pozorování (transformace souřadnic) · pozn. 6.27
 > ==Buď $V$ lineární prostor nad $\mathbb{F}$ konečné dimenze, $\mathcal{X}$ a $\mathcal{Y}$ jeho báze a $\vec{v} \in V$.== Potom
 >
@@ -220,6 +224,10 @@ Matice stejného rozměru umíme sčítat a násobit číslem, tvoří [[lineár
 
 > [!example] Příklad
 > $A(x; y) = (x + y;\ 2y)$ a $B(x; y) = (y;\ x - y)$ na $\mathbb{R}^2$. Pak $(A + B)(x; y) = (x + 2y;\ x + y)$, $(3A)(x; y) = (3x + 3y;\ 6y)$ a třeba $(A + B)(1; 2) = (5; 3) = (3; 4) + (2; -1) = A(1; 2) + B(1; 2)$.
+
+> [!obrazek] Součet zobrazení bod po bodu
+> ![[lag09-soucet-zobrazeni.png]]
+> *Tmavě šedý vektor $\vec{v} = (1; 2)$, modrý jeho obraz $A\vec{v} = (3; 4)$, oranžový $B\vec{v} = (2; -1)$. Zelený $(A + B)\vec{v} = (5; 3)$ je úhlopříčka rovnoběžníku, který oba obrazy napnou (čárkované strany): součet zobrazení se počítá sečtením výsledků.*
 
 > [!veta] Věta 6.29 a 6.30 (Lin(V, W) je lineární prostor)
 > ==Buďte $V$, $W$ lineární prostory nad $\mathbb{F}$.== Potom

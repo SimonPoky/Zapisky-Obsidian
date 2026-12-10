@@ -190,7 +190,7 @@ Podle [[srovnávací test|srovnávacího testu]] (část 2) diverguje $\sum_{n=1
 > Dosavadní testy (srovnávací, v limitním tvaru, integrální) potřebovaly „soupeře“: druhou řadu nebo funkci, se kterou se zadaná řada porovná, a toho soupeře musíš uhodnout. Intrinsický test se dívá jen na samotné členy, třeba na podíl dvou sousedních.
 
 > [!example] Příklad
-> Intrinsické jsou [[nutná podmínka konvergence řady|nutná podmínka konvergence]] (počítá $\lim a_n$), podílový test (§6, počítá $\lim\frac{a_{n+1}}{a_n}$) a odmocninový test (§7, počítá $\lim\sqrt[n]{a_n}$). Srovnávací test intrinsický **není**: k $\frac{3}{2^n + 1}$ musíš sám vymyslet majorantu $\frac{3}{2^n}$.
+> Intrinsické jsou podílový test (§6, počítá $\lim\frac{a_{n+1}}{a_n}$) a odmocninový test (§7, počítá $\lim\sqrt[n]{a_n}$), právě tyto dva uvádí handout 11A na slajdu 3. Jen z $a_n$ pracuje i [[nutná podmínka konvergence řady|nutná podmínka konvergence]] (počítá $\lim a_n$), ta ale umí rozhodnout jen o divergenci, nikdy o konvergenci, a proto se mezi testy konvergence neřadí. Srovnávací test intrinsický **není**: k $\frac{3}{2^n + 1}$ musíš sám vymyslet majorantu $\frac{3}{2^n}$.
 
 Oba dnešní intrinsické testy jsou „schované srovnání s [[geometrická řada|geometrickou řadou]]“ a dokazujeme jen jejich limitní varianty (slajd 3).
 
@@ -310,7 +310,13 @@ Oba dnešní intrinsické testy jsou „schované srovnání s [[geometrická ř
 > **Faktoriály a $c^n$** → podílový (zkrácení). **Celý člen na $n$-tou** → odmocninový. **Podíl polynomů a odmocnin** → limitní srovnání s **p-řadou**. Předtím vždy nutná podmínka.
 
 > [!karta|14]- Které z testů srovnávací, v limitním tvaru, integrální, podílový a odmocninový jsou intrinsické?
-> **Podílový a odmocninový** (rozhodují jen z $a_n$). Srovnávací, v limitním tvaru a integrální **potřebují druhou řadu nebo funkci**, kterou musíš sám najít.
+> **Podílový a odmocninový** (rozhodují jen z $a_n$). Srovnávací, v limitním tvaru a integrální **potřebují druhou řadu nebo funkci**, kterou musíš sám najít. (Nutná podmínka také počítá jen s $a_n$, ale umí rozhodnout jen o divergenci, takže ji mezi intrinsické testy konvergence neřadíme.)
+
+> [!karta|22]- Vyslovte přesně integrální test.
+> Ať je $f$ **kladná, spojitá a nerostoucí na $[1; +\infty)$**. Potom nevlastní integrál $\int_1^{+\infty} f(t)\,\mathrm{d}t$ konverguje, **právě když** konverguje řada $\sum_{n=1}^{+\infty} f(n)$.
+
+> [!karta|23]- Dokažte nebo vyvraťte: je-li $a_n > 0$ a $\frac{a_{n+1}}{a_n} < 1$ pro všechna $n$, pak $\sum a_n$ konverguje.
+> **Tvrzení neplatí.** Protipříklad $a_n = \frac{1}{n + 1}$, $n \ge 0$ (harmonická řada $\sum_{n=1}^{+\infty}\frac{1}{n}$): $a_n > 0$ a $\frac{a_{n+1}}{a_n} = \frac{n + 1}{n + 2} < 1$ pro všechna $n$, ale řada **diverguje** (p-řada s $p = 1$). Podílový test potřebuje **limitu** podílu $A < 1$; tady $\frac{n + 1}{n + 2} \to 1$, podíly jsou menší než $1$, ale ne „menší než nějaké $q < 1$“.
 
 ### Příklady na procvičení
 

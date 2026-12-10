@@ -41,7 +41,7 @@ Na $C([a; b])$ už máme [[sup-norma|sup-normu]] $\lVert f \rVert_\infty = \max_
 
 ## §2 Skalární součin a norma z něj (slajd 17)
 
-> [!definice] Definice · připomenutí z lineární algebry, handout 9B, slajd 17
+> [!definice] Definice · připomenutí z lineární algebry (handout 9B, slajd 17 připomíná jen řetězec skalární součin ⇒ norma ⇒ vzdálenost, samotnou definici neuvádí)
 > Buď $L$ lineární prostor nad $\mathbb{R}$. **Skalární součin** na $L$ je zobrazení $\langle - \mid - \rangle : L \times L \to \mathbb{R}$, které pro všechna $\vec{x}, \vec{y} \in L$ splňuje
 > 1. $\langle \vec{x} \mid \vec{y} \rangle = \langle \vec{y} \mid \vec{x} \rangle$ (symetrie),
 > 2. zobrazení $\langle \vec{x} \mid - \rangle : L \to \mathbb{R}$ je lineární, tj. $\left\langle \vec{x} \;\middle|\; \sum_{i=1}^k r_i\vec{y}_i \right\rangle = \sum_{i=1}^k r_i\langle \vec{x} \mid \vec{y}_i \rangle$,
@@ -249,6 +249,15 @@ Limita $\lim_{n \to +\infty} a_n = L$ v $\mathbb{R}$ potřebovala [[okolí]] $(L
 
 > [!karta|11]- Proč může být $g$ blízko $f$ v $L^2$-normě, ale daleko v sup-normě?
 > $L^2$ měří **plochu** $\int (f - g)^2$, sup-norma **nejhorší bod**. Úzká vysoká špička má velké $\lVert f - g \rVert_\infty$, ale malou plochu. Příklad: $f_n(t) = n - n^3t$ na $[0; \frac{1}{n^2}]$, jinde $0$, má $\lVert f_n \rVert_\infty = n$, ale $\lVert f_n \rVert_2 = \sqrt{\frac{1}{3}}$.
+
+> [!karta|19]- Vyslovte přesně definici skalárního součinu na reálném lineárním prostoru.
+> Buď $L$ lineární prostor nad $\mathbb{R}$. Skalární součin na $L$ je zobrazení $\langle - \mid - \rangle : L \times L \to \mathbb{R}$ takové, že pro všechna $\vec{x}, \vec{y}, \vec{y}_1, \dots, \vec{y}_k \in L$ a $r_1, \dots, r_k \in \mathbb{R}$ platí:
+> 1. **symetrie** $\langle \vec{x} \mid \vec{y} \rangle = \langle \vec{y} \mid \vec{x} \rangle$,
+> 2. **linearita** ve druhém argumentu: $\left\langle \vec{x} \;\middle|\; \sum_{i=1}^k r_i\vec{y}_i \right\rangle = \sum_{i=1}^k r_i\langle \vec{x} \mid \vec{y}_i \rangle$,
+> 3. **pozitivní definitnost**: $\langle \vec{x} \mid \vec{x} \rangle \geq 0$ a $\langle \vec{x} \mid \vec{x} \rangle = 0 \iff \vec{x} = \vec{0}$.
+
+> [!karta|20]- Dokažte nebo vyvraťte: $\langle f \mid g \rangle = \int_a^b f'g'$ je skalární součin na $C^1([a; b])$.
+> **Tvrzení neplatí.** Symetrie a linearita sice platí (z linearity derivace a integrálu), ale selže **pozitivní definitnost**: pro konstantu $c \neq 0$, třeba $c(t) = 1$, je $c' = 0$, takže $\langle c \mid c \rangle = \int_a^b 0^2 = 0$, ačkoli $c$ **není nulová funkce**.
 
 ### Příklady na procvičení
 

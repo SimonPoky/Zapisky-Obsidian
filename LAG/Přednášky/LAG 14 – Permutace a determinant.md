@@ -419,7 +419,9 @@ Pro $2 \times 2$ jsou ve vzorci $ad - bc$ dva součiny, každý bere z každého
 
 > [!priklad|21]- Spočti $\det A$ pro $A = \begin{pmatrix} 2 & 1 & 0 & 3 \\ 1 & -1 & 2 & 0 \\ 0 & 3 & 1 & -2 \\ 4 & 0 & 1 & 1 \end{pmatrix}$ a rozhodni, zda je $A$ regulární.
 > Prohoď 1. a 2. řádek (determinant změní znaménko), pak od 2. řádku odečti dvojnásobek 1. a od 4. čtyřnásobek 1.:
-> $$\det A = -\begin{vmatrix} 1 & -1 & 2 & 0 \\ 0 & 3 & -4 & 3 \\ 0 & 3 & 1 & -2 \\ 0 & 4 & -7 & 1 \end{vmatrix} = -\begin{vmatrix} 3 & -4 & 3 \\ 3 & 1 & -2 \\ 4 & -7 & 1 \end{vmatrix}.$$
+> $$
+> \det A = -\begin{vmatrix} 1 & -1 & 2 & 0 \\ 0 & 3 & -4 & 3 \\ 0 & 3 & 1 & -2 \\ 0 & 4 & -7 & 1 \end{vmatrix} = -\begin{vmatrix} 3 & -4 & 3 \\ 3 & 1 & -2 \\ 4 & -7 & 1 \end{vmatrix}.
+> $$
 > Rozvoj podle 1. řádku: $3(1 - 14) + 4(3 + 8) + 3(-21 - 4) = -39 + 44 - 75 = -70$. Tedy **$\det A = 70 \neq 0$**, a proto je **$A$ regulární**.
 
 > [!priklad|22]- Rozhodni o platnosti výroků: (a) Je-li $\pi \in S_n$ lichá, je $\pi \circ \pi \circ \pi$ lichá. (b) $\pi$ a $\pi^{-1}$ mají vždy stejné znaménko.

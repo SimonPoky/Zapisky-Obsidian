@@ -47,6 +47,10 @@ Jak hledat: **(1)** ekvivalentní úpravy, **(2)** tabulka pravdivostních hodno
 > [!pozor] Častá chyba: minterm vs. maxterm
 > **Min**term je konjunkce ($\wedge$), **max**term disjunkce ($\vee$). Pomůcka: minterm je pravdivý v co **nejméně** řádcích tabulky (úplný minterm v jediném), maxterm v co **nejvíce** (úplný maxterm ve všech kromě jednoho).
 
+> [!obrazek] Úplný minterm a úplný maxterm v mapě všech 8 ohodnocení
+> ![[lgr03-minterm-maxterm.png]]
+> *Každé políčko je jedno ohodnocení: řádek dává hodnotu $a$, sloupec hodnoty $bc$ (oranžově). Vlevo minterm $a \wedge \neg b \wedge c$: jediné zelené políčko s 1 je $a = 1, b = 0, c = 1$. Vpravo maxterm $a \vee \neg b \vee c$: jediné červené políčko s 0 je $a = 0, b = 1, c = 0$. Šedá políčka mají opačnou hodnotu.*
+
 ## §2 DNF a CNF
 
 > [!definice] Normální formy · slajd 13
@@ -146,6 +150,10 @@ Postup (slajdy 17–18):
 
 > [!navic] Kterou metodu kdy
 > Pro $n$ proměnných má tabulka $2^n$ řádků (pro $n = 5$ už 32), takže tabulka se hodí do 3–4 proměnných. Úpravy bývají kratší a dají jednodušší tvar. DNF z tabulky má tolik mintermů, kolik je jedniček; když je jedniček víc než polovina, je CNF kratší.
+
+> [!obrazek] Formule z §3 v mapě: úplná DNF, úplná CNF a zjednodušení
+> ![[lgr03-mapa.png]]
+> *$\varphi = (a \Rightarrow c) \Rightarrow \big((a \Rightarrow b) \Rightarrow c\big)$ v mapě 8 ohodnocení (sloupce $bc$ v pořadí $00, 01, 11, 10$, sousední se liší v jedné proměnné). Zelená políčka s 1 nesou svůj minterm: úplná DNF má 6 mintermů. Červená políčka s 0 nesou maxterm: úplná CNF má jen 2, $(a \vee b \vee c) \wedge (a \vee \neg b \vee c)$, a slučováním přes $b$ dá $a \vee c$. Oranžový čárkovaný rámeček je řádek $a = 1$ (term $a$), modrý sloupce s $c = 1$ (term $c$); spolu pokryjí všechny jedničky, proto $\varphi \mathrel{\vert\!=\!\vert} a \vee c$.*
 
 ## Kartičky
 

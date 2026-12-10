@@ -238,7 +238,9 @@ Minule jsme po grafu začali chodit (sled, tah, cesta) a z toho vznikla souvislo
 
 | $n$ | 3 | 4 | 5 | 6 | 7 | 10 | 20 |
 |---|---|---|---|---|---|---|---|
-| $t_n$ | 1 | 2 | 3 | 6 | 11 | 106 | 832 065 |
+| $t_n$ | 1 | 2 | 3 | 6 | 11 | 106 | 823 065 |
+
+(V handoutu 10, slajd 8 je u $t_{20}$ překlep 832 065, správně je 823 065.)
 
 > [!obrazek] Všechny stromy na 5 vrcholech a les
 > ![[lgr14-stromy.png]]
@@ -327,23 +329,23 @@ Minule jsme po grafu začali chodit (sled, tah, cesta) a z toho vznikla souvislo
 > [!priklad|14]- Najdi doplněk $C_5 = (\{1, \dots, 5\}, \{12, 23, 34, 45, 51\})$. Je izomorfní s $C_5$?
 > Dvojic je 10, doplněk má zbylých 5 hran $13, 35, 52, 24, 41$, tedy kružnici $1 - 3 - 5 - 2 - 4 - 1$. **Ano, doplněk je zase $C_5$** (pentagram).
 
-> [!priklad|15]- V grafu $G = (\{1, \dots, 7\}, \{12, 13, 23, 24, 35, 46, 56, 67\})$ urči $\operatorname{dist}(1, 7)$ a $\operatorname{dist}(3, 4)$.
-> Vrstvy od 1: $\{2, 3\}$ (1), $\{4, 5\}$ (2), $\{6\}$ (3), $\{7\}$ (4). **$\operatorname{dist}(1, 7) = 4$.** $3 - 2 - 4$, přímá hrana 34 není: **$\operatorname{dist}(3, 4) = 2$.**
+> [!priklad|15]- V grafu $G = (\{1, \dots, 8\}, \{12, 15, 23, 26, 34, 37, 48, 56, 67, 78\})$ urči $\operatorname{dist}(1, 8)$ a $\operatorname{dist}(5, 4)$.
+> Vrstvy od 1: $\{2, 5\}$ (1), $\{3, 6\}$ (2), $\{4, 7\}$ (3), $\{8\}$ (4), nejkratší cesta např. $1 - 2 - 3 - 4 - 8$: **$\operatorname{dist}(1, 8) = 4$.** Vrstvy od 5: $\{1, 6\}$ (1), $\{2, 7\}$ (2), $\{3, 8\}$ (3), $\{4\}$ (4), např. $5 - 1 - 2 - 3 - 4$: **$\operatorname{dist}(5, 4) = 4$** (kratší cesta není, 4 v prvních třech vrstvách neleží).
 
 > [!priklad|16]- Kolik hran má strom s 10 vrcholy? A les s 12 vrcholy a 3 komponentami?
 > Strom: $10 - 1 = $ **9 hran**. Les: $12 - 3 = $ **9 hran**.
 
-> [!priklad|17]- Je $(3, 3, 1, 1, 1, 1)$ skóre stromu? A $(3, 2, 2, 1, 1)$?
-> $(3, 3, 1, 1, 1, 1)$: $n = 6$, součet $10 = 2 \cdot 5$, **ano** (vrcholy $a, b$ stupně 3 spojené hranou, každý se dvěma listy). $(3, 2, 2, 1, 1)$: $n = 5$, součet $9 \neq 8$, **ne**.
+> [!priklad|17]- Je $(3, 3, 2, 1, 1, 1, 1)$ skóre stromu? A $(4, 3, 1, 1, 1, 1)$?
+> $(3, 3, 2, 1, 1, 1, 1)$: $n = 7$, všechna čísla kladná, součet $12 = 2 \cdot 6$, **ano**: $a$ spoj s $b, c, \ell_1$; $b$ s $\ell_2, \ell_3$; $c$ s $\ell_4$ (6 hran, souvislý). $(4, 3, 1, 1, 1, 1)$: $n = 6$, součet $11 \neq 2 \cdot 5 = 10$, **ne**.
 
-> [!priklad|18]- Kolik koster má kružnice $C_6$? A úplný graf $K_4$?
-> $C_6$: kostra má 5 hran, vyhodí se libovolná z 6 hran, **6 koster**. $K_4$: každý strom na jeho 4 vrcholech je kostra, **$4^2 = 16$ koster**.
+> [!priklad|18]- Kolik koster má kružnice $C_8$? A úplný graf $K_5$?
+> $C_8$: 8 vrcholů a 8 hran, kostra má 7 hran, takže se vyhodí právě jedna hrana, a libovolná z 8 (zbytek je cesta přes všechny vrcholy): **8 koster**. $K_5$: každý strom na jeho 5 vrcholech je kostra, podle Cayleyho vzorce **$5^{5-2} = 125$ koster**.
 
 > [!priklad|19]- Nakresli všechny neizomorfní stromy na 5 vrcholech a urči jejich skóre.
-> **Tři:** cesta $P_4$ se skóre $(2, 2, 2, 1, 1)$, „vidlička“ (cesta se dvěma listy na konci) $(3, 2, 1, 1, 1)$ a hvězda $K_{1,4}$ $(4, 1, 1, 1, 1)$. Každý má $5 - 1 = 4$ hrany.
+> **Tři:** cesta $P_4$ se skóre $(2, 2, 2, 1, 1)$, „vidlička“, tj. cesta $P_3$ (4 vrcholy), ke které je ve vnitřním vrcholu přivěšený list, se skóre $(3, 2, 1, 1, 1)$, a hvězda $K_{1,4}$ $(4, 1, 1, 1, 1)$. Každý má $5 - 1 = 4$ hrany.
 
-> [!priklad|20]- Najdi kostru grafu $G = (\{1, \dots, 6\}, \{12, 13, 23, 24, 34, 35, 45, 46, 56\})$.
-> Kostra má $6 - 1 = 5$ hran. Například **$12, 13, 24, 35, 46$**: obsahuje všechny vrcholy, je souvislá (z 1 se dojde všude) a má $n - 1$ hran, takže je to strom.
+> [!priklad|20]- Najdi kostru grafu $G = (\{1, \dots, 7\}, \{12, 13, 23, 24, 35, 45, 46, 57, 67\})$.
+> Kostra má $7 - 1 = 6$ hran. Například **$12, 13, 24, 35, 46, 57$** (z 1 se jde do 2, 3; z 2 do 4; z 3 do 5; ze 4 do 6; z 5 do 7): obsahuje všech 7 vrcholů, je souvislá a má $n - 1$ hran, takže je to strom a faktor $G$.
 
 ### Typové příklady na semestrální test
 
@@ -356,7 +358,7 @@ Minule jsme po grafu začali chodit (sled, tah, cesta) a z toho vznikla souvislo
 > Vezmi **nejdelší cestu** $v_0 - \dots - v_k$. Vrchol $v_0$ má kromě $v_1$ dalšího souseda $w$ ($d(v_0) \geq 2$). Mimo cestu ležet nemůže (cesta by šla prodloužit), takže $w = v_i$, $i \geq 2$, a **$v_0 - v_1 - \dots - v_i - v_0$ je kružnice**.
 
 > [!priklad|23]- Dokažte, že strom, jehož největší stupeň vrcholu je $\Delta$, má aspoň $\Delta$ listů.
-> Ať $\ell$ je počet listů. Součet stupňů je $2(n - 1)$ (handshaking + Eulerův vzorec). Vrchol stupně $\Delta$ přispěje $\Delta$, listy $\ell$, zbylých $n - \ell - 1$ vrcholů aspoň 2 každý:
+> Pro $\Delta \leq 1$ je tvrzení triviální (strom $K_1$ má $\Delta = 0$, strom $K_2$ má $\Delta = 1$ a 2 listy). Ať $\Delta \geq 2$ a $\ell$ je počet listů. Součet stupňů je $2(n - 1)$ (handshaking + Eulerův vzorec). Vrchol stupně $\Delta$ přispěje $\Delta$ (pro $\Delta \geq 2$ to není list), listy $\ell$, zbylých $n - \ell - 1$ vrcholů nejsou listy, takže aspoň 2 každý:
 > $$
 > 2n - 2 \geq \Delta + \ell + 2(n - \ell - 1) \iff \ell \geq \Delta.
 > $$

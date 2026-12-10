@@ -220,14 +220,14 @@ Velebil píše $\overset{v}{\underset{u}{G}}$ pro hodnotu veličiny $G$ na kousk
 > [!example] Příklad
 > Pro $\star$ = součin, $g = 1$, $h = f$ a $A = B = \min$, $C = D = \max$ je to přesně axiomatika integrálu: $G = \int f$. Pro plochu mezi grafy $f \geq g$ je $\star = -$ a obsah nad $[u; v]$ leží mezi obdélníky s výškou $\min f - \max g$ a $\max f - \min g$, takže obsah je $\int_a^b (f - g)$.
 
-> [!veta] Důsledek obecné věty (handout 8A, slajd 4): obsah plochy mezi grafy
+> [!veta] Důsledek obecné věty o určitém integrálu: obsah plochy mezi grafy
 > ==Ať $f$, $g$ jsou spojité na $[a; b]$ a $f \geq g$ na $[a; b]$.== Potom obsah plochy mezi grafy $f$ a $g$ nad $[a; b]$ je
 >
 > $$
 > \mathbf{A(f, g) = \int_a^b (f - g)}.
 > $$
 >
-> (Obecná věta s $\star = -$, $A = \min$, $B = \max$, $C = \max$, $D = \min$.)
+> (Plyne z obecné věty s $\star = -$, $A = \min$, $B = \max$, $C = \max$, $D = \min$. Handout 8A na slajdu 4 uvádí jen obecnou větu; tento důsledek je její přímé použití.)
 
 ^veta-plocha-mezi-grafy
 
@@ -320,7 +320,7 @@ Kousek pláště je „pruh“: obvod kruhu $2\pi f$ krát šikmá délka kousku
 
 > [!example] Příklad
 > - Kužel (slajd 13): $f(x) = \frac{r}{h}x$ na $[0; h]$, $f' = \frac{r}{h}$, $S = 2\pi\frac{r}{h}\sqrt{1 + \frac{r^2}{h^2}}\int_0^h t\,\mathrm{d}t = \pi r\sqrt{r^2 + h^2}$. Pro $r = 3$, $h = 4$: $S = 15\pi$.
-> - Koule: $f(x) = \sqrt{r^2 - x^2}$ na $[-r; r]$ dá $f\sqrt{1 + (f')^2} = r$, takže $S = 2\pi \cdot r \cdot 2r = 4\pi r^2$.
+> - Koule: $f(x) = \sqrt{r^2 - x^2}$ na $[-r; r]$ dá $f\sqrt{1 + (f')^2} = r$, takže $S = 2\pi \cdot r \cdot 2r = 4\pi r^2$. Pozor: $f'(x) = \frac{-x}{\sqrt{r^2 - x^2}}$ v bodech $\pm r$ neexistuje, takže předpoklad definice (spojitá $f'$ na $[a; b]$) platí jen na $[-r + \varepsilon; r - \varepsilon]$. Integrál přes $[-r; r]$ je proto [[nevlastní integrál|nevlastní]] v obou krajích: na $[-r + \varepsilon; r - \varepsilon]$ vyjde $2\pi r(2r - 2\varepsilon)$ a pro $\varepsilon \to 0^+$ limita $4\pi r^2$. Integrand $r$ se ke krajům spojitě prodlužuje, takže limita dá totéž co dosazení.
 > - Nepříklad: bez šikmosti, $\int_0^h 2\pi\frac{r}{h}t\,\mathrm{d}t = \pi r h$, by u kužele vyšlo málo ($\pi r h < \pi r\sqrt{r^2 + h^2}$).
 
 > [!navic] Rotační elipsoid (slajd 14)
@@ -346,7 +346,11 @@ Kousek pláště je „pruh“: obvod kruhu $2\pi f$ krát šikmá délka kousku
 > Objem je „plášť krát tloušťka“: těleso nemůže být tlustší než $\max f$, a do objemu se tak vejde nejvýš polovina $\max f$ krát plášť. Proto konečně velký „obal“ nemůže obalit nekonečný objem. Opačně to neplatí: konečný objem klidně může mít nekonečný plášť.
 
 > [!example] Příklad
-> $\sqrt{x}$ na $[0; 2]$: $V = \pi\int_0^2 t\,\mathrm{d}t = 2\pi \approx 6{,}28$, $S = \frac{13\pi}{3}$ (viz kartičky) a $\frac{1}{2}\cdot\sqrt{2}\cdot\frac{13\pi}{3} = \frac{13\sqrt{2}\,\pi}{6} \approx 9{,}63$. Opravdu $6{,}28 \leq 9{,}63$.
+> $f(x) = \sqrt{x}$ na $[1; 4]$ (tady je $f'(x) = \frac{1}{2\sqrt{x}}$ spojitá, na $[0; \dots]$ by v nule nebyla). Objem: $V = \pi\int_1^4 t\,\mathrm{d}t = \pi \cdot \frac{16 - 1}{2} = \frac{15\pi}{2} \approx 23{,}56$. Plášť: $f\sqrt{1 + (f')^2} = \sqrt{x}\sqrt{1 + \frac{1}{4x}} = \sqrt{x + \frac{1}{4}}$, takže
+> $$
+> S = 2\pi\int_1^4\sqrt{t + \tfrac{1}{4}}\,\mathrm{d}t = \frac{4\pi}{3}\left[\left(t + \tfrac{1}{4}\right)^{3/2}\right]_1^4 = \frac{4\pi}{3}\cdot\frac{17\sqrt{17} - 5\sqrt{5}}{8} = \frac{\pi\left(17\sqrt{17} - 5\sqrt{5}\right)}{6} \approx 30{,}85.
+> $$
+> S $\max_{[1; 4]} f = \sqrt{4} = 2$ je pravá strana $\frac{1}{2} \cdot 2 \cdot S = S \approx 30{,}85$. Opravdu $23{,}56 \leq 30{,}85$.
 
 > [!example] Torricelliho trumpeta (Gabrielův roh, slajd 17)
 > $f(t) = \frac{1}{t}$ na $[1; +\infty)$:
@@ -408,6 +412,18 @@ Kousek pláště je „pruh“: obvod kruhu $2\pi f$ krát šikmá délka kousku
 > [!karta|25]- Má-li rotační těleso na $[a; +\infty)$ konečný plášť, má konečný objem? A naopak?
 > **Ano** (pro omezenou $f$): $V \leq \frac{1}{2}\sup f \cdot S$. **Naopak ne:** Torricelliho trumpeta $f = \frac{1}{t}$ na $[1; +\infty)$ má **$V = \pi$, ale $S = +\infty$**.
 
+> [!karta|20]- Dokažte nebo vyvraťte: Ať $f$ je spojitá na $[0; 1)$ a $\lim_{x \to 1^-} f(x) = +\infty$. Potom $\int_0^1 f = +\infty$.
+> **Tvrzení neplatí.** Protipříklad $f(t) = (1 - t)^{-1/3}$: je spojitá na $[0; 1)$ a jde k $+\infty$ pro $t \to 1^-$, ale $\int_0^x f = \left[-\frac{3}{2}(1 - t)^{2/3}\right]_0^x = \frac{3}{2} - \frac{3}{2}(1 - x)^{2/3} \to \frac{3}{2}$, tedy $\int_0^1 f = \frac{3}{2}$.
+
+> [!karta|21]- Dokažte nebo vyvraťte: Ať $f$ je spojitá na $[1; +\infty)$ a $\lim_{x \to +\infty} f(x) = 0$. Potom $\int_1^{+\infty} f$ konverguje.
+> **Tvrzení neplatí.** Protipříklad $f(t) = \frac{1}{t}$: je spojitá na $[1; +\infty)$ s limitou 0, ale $\int_1^x \frac{\mathrm{d}t}{t} = \ln x \to +\infty$, takže integrál diverguje.
+
+> [!karta|22]- Dokažte nebo vyvraťte: Ať $f$ je definovaná na $[0; 2]$, $f(0) = 0$, $f(2) = 4$ a $f$ nenabývá hodnoty 1. Potom $f$ nemá na $[0; 2]$ primitivní funkci.
+> **Tvrzení platí.** Kdyby $F$ byla primitivní k $f$ na $[0; 2]$, měla by $f$ podle **Darbouxovy věty** Darbouxovu vlastnost: každé $r$ mezi $f(0) = 0$ a $f(2) = 4$, tedy i $r = 1$, by nabývala. To je spor s předpokladem.
+
+> [!karta|29]- Dokažte nebo vyvraťte: Ať $f \geq 0$ je spojitá se spojitou derivací na $[1; +\infty)$ a těleso vzniklé rotací grafu $f$ kolem osy $x$ má konečný objem. Potom má i konečný plášť.
+> **Tvrzení neplatí.** Protipříklad $f(t) = \frac{1}{t}$: $V = \int_1^{+\infty}\frac{\pi}{t^2} = \pi$, ale $S = \int_1^{+\infty}\frac{2\pi}{t}\sqrt{1 + t^{-4}} \geq \int_1^{+\infty}\frac{2\pi}{t} = +\infty$.
+
 ### Příklady na procvičení
 
 > [!priklad|12]- Spočítej $\int_0^1 \frac{\mathrm{d}t}{\sqrt{t}}$, nebo rozhodni, že diverguje.
@@ -422,11 +438,11 @@ Kousek pláště je „pruh“: obvod kruhu $2\pi f$ krát šikmá délka kousku
 > [!priklad|15]- Spočítej $\int_0^2 f$ pro $f(t) = 1$ na $[0; 1)$ a $f(t) = t^2$ na $[1; 2]$.
 > $f$ má skok v 1, rozdělíme: $\lim_{b \to 1^-}\int_0^b 1\,\mathrm{d}t + \int_1^2 t^2\,\mathrm{d}t = 1 + \left[\frac{t^3}{3}\right]_1^2 = 1 + \frac{7}{3} =$ **$\frac{10}{3}$**.
 
-> [!priklad|16]- Spočítej objem tělesa, které vznikne rotací grafu $f(x) = \sqrt{x}$ na $[0; 4]$ kolem osy $x$.
-> $V = \pi\int_0^4 (\sqrt{t})^2\,\mathrm{d}t = \pi\left[\frac{t^2}{2}\right]_0^4 =$ **$8\pi \approx 25{,}13$**.
+> [!priklad|16]- Spočítej objem tělesa, které vznikne rotací grafu $f(x) = x^2$ na $[0; 2]$ kolem osy $x$.
+> $V = \pi\int_0^2 (t^2)^2\,\mathrm{d}t = \pi\int_0^2 t^4\,\mathrm{d}t = \pi\left[\frac{t^5}{5}\right]_0^2 =$ **$\frac{32\pi}{5} \approx 20{,}11$**.
 
-> [!priklad|17]- Spočítej délku grafu $f(x) = \frac{2}{3}x^{3/2}$ na $[0; 3]$.
-> $f'(x) = \sqrt{x}$, $L = \int_0^3 \sqrt{1 + t}\,\mathrm{d}t = \left[\frac{2}{3}(1 + t)^{3/2}\right]_0^3 = \frac{2}{3}(8 - 1) =$ **$\frac{14}{3}$**.
+> [!priklad|17]- Spočítej délku grafu $f(x) = \frac{1}{3}(x^2 + 2)^{3/2}$ na $[0; 1]$.
+> $f'(x) = \frac{1}{3}\cdot\frac{3}{2}(x^2 + 2)^{1/2}\cdot 2x = x\sqrt{x^2 + 2}$, takže $1 + (f'(x))^2 = 1 + x^4 + 2x^2 = (x^2 + 1)^2$ a $\sqrt{1 + (f')^2} = x^2 + 1$. Tedy $L = \int_0^1 (t^2 + 1)\,\mathrm{d}t = \left[\frac{t^3}{3} + t\right]_0^1 =$ **$\frac{4}{3}$**.
 
 > [!priklad|18]- Odvoď vzorcem pro objem rotačního tělesa objem kužele s poloměrem podstavy $r$ a výškou $h$.
 > Rotace přímky $f(x) = \frac{r}{h}x$ na $[0; h]$: $V = \pi\frac{r^2}{h^2}\int_0^h t^2\,\mathrm{d}t = \pi\frac{r^2}{h^2}\cdot\frac{h^3}{3} =$ **$\frac{1}{3}\pi r^2 h$**.
@@ -435,32 +451,20 @@ Kousek pláště je „pruh“: obvod kruhu $2\pi f$ krát šikmá délka kousku
 > $f(x) = \frac{3}{4}x$ na $[0; 4]$, $\sqrt{1 + (f')^2} = \frac{5}{4}$: $S = 2\pi\int_0^4 \frac{3}{4}t \cdot \frac{5}{4}\,\mathrm{d}t = 2\pi \cdot \frac{15}{16} \cdot 8 = $ **$15\pi$** ($= \pi r\sqrt{r^2 + h^2} = \pi \cdot 3 \cdot 5$).
 
 > [!priklad|27]- Odvoď vzorcem pro plášť povrch koule o poloměru $r$.
-> $f(x) = \sqrt{r^2 - x^2}$, $f' = \frac{-x}{\sqrt{r^2 - x^2}}$, $1 + (f')^2 = \frac{r^2}{r^2 - x^2}$, takže $f\sqrt{1 + (f')^2} = r$. $S = \int_{-r}^{r} 2\pi r\,\mathrm{d}x = $ **$4\pi r^2$**.
+> $f(x) = \sqrt{r^2 - x^2}$, $f' = \frac{-x}{\sqrt{r^2 - x^2}}$, $1 + (f')^2 = \frac{r^2}{r^2 - x^2}$, takže $f\sqrt{1 + (f')^2} = r$. $S = \int_{-r}^{r} 2\pi r\,\mathrm{d}x = $ **$4\pi r^2$**. (V bodech $\pm r$ derivace $f'$ neexistuje, takže integrál je přesně vzato nevlastní: na $[-r + \varepsilon; r - \varepsilon]$ vyjde $2\pi r(2r - 2\varepsilon) \to 4\pi r^2$ pro $\varepsilon \to 0^+$; integrand $r$ se ke krajům spojitě prodlužuje, proto limita dá totéž.)
 
 ### Typové příklady na semestrální test
 
 *Stejný typ úloh jako v ukázce k 2. semestrálnímu testu (J. Velebil, 7.–11. 12. 2026, témata 06A–08A). Odpovídej celou větou a každé tvrzení zdůvodni; obrázek není argument.*
 
-> [!priklad|19]- Nalezněte velikost plochy obrazce vymezeného grafy funkcí $x \mapsto x + 2$ a $x \mapsto x^2$.
-> Průsečíky: $x^2 = x + 2$, tedy $x = -1$ a $x = 2$. Na $[-1; 2]$ je $x + 2 \geq x^2$ (např. v 0: $2 \geq 0$, a mezi průsečíky se pořadí nemění). Obsah je $\int_{-1}^{2}(x + 2 - x^2)\,\mathrm{d}x = \left[\frac{x^2}{2} + 2x - \frac{x^3}{3}\right]_{-1}^{2} = \frac{10}{3} + \frac{7}{6} =$ **$\frac{9}{2}$**.
+> [!priklad|19]- Nalezněte velikost plochy obrazce vymezeného grafy funkcí $x \mapsto 2x + 3$ a $x \mapsto x^2$.
+> Průsečíky: $x^2 = 2x + 3$, tj. $x^2 - 2x - 3 = (x - 3)(x + 1) = 0$, tedy $x = -1$ a $x = 3$. Na $[-1; 3]$ je $2x + 3 \geq x^2$ (např. v 0: $3 \geq 0$, a mezi průsečíky se pořadí spojitých funkcí nemění). Obsah je $\int_{-1}^{3}(2x + 3 - x^2)\,\mathrm{d}x = \left[x^2 + 3x - \frac{x^3}{3}\right]_{-1}^{3} = 9 - \left(-\frac{5}{3}\right) =$ **$\frac{32}{3}$**.
 
-> [!priklad|20]- Dokažte nebo vyvraťte: Ať $f$ je spojitá na $[0; 1)$ a $\lim_{x \to 1^-} f(x) = +\infty$. Potom $\int_0^1 f = +\infty$.
-> **Tvrzení neplatí.** Protipříklad $f(t) = (1 - t)^{-1/3}$: je spojitá na $[0; 1)$ a jde k $+\infty$ pro $t \to 1^-$, ale $\int_0^x f = \left[-\frac{3}{2}(1 - t)^{2/3}\right]_0^x = \frac{3}{2} - \frac{3}{2}(1 - x)^{2/3} \to \frac{3}{2}$, tedy $\int_0^1 f = \frac{3}{2}$.
-
-> [!priklad|21]- Dokažte nebo vyvraťte: Ať $f$ je spojitá na $[1; +\infty)$ a $\lim_{x \to +\infty} f(x) = 0$. Potom $\int_1^{+\infty} f$ konverguje.
-> **Tvrzení neplatí.** Protipříklad $f(t) = \frac{1}{t}$: je spojitá na $[1; +\infty)$ s limitou 0, ale $\int_1^x \frac{\mathrm{d}t}{t} = \ln x \to +\infty$, takže integrál diverguje.
-
-> [!priklad|22]- Dokažte nebo vyvraťte: Ať $f$ je definovaná na $[0; 2]$, $f(0) = 0$, $f(2) = 4$ a $f$ nenabývá hodnoty 1. Potom $f$ nemá na $[0; 2]$ primitivní funkci.
-> **Tvrzení platí.** Kdyby $F$ byla primitivní k $f$ na $[0; 2]$, měla by $f$ podle **Darbouxovy věty** Darbouxovu vlastnost: každé $r$ mezi $f(0) = 0$ a $f(2) = 4$, tedy i $r = 1$, by nabývala. To je spor s předpokladem.
-
-
-> [!priklad|28]- Spočítejte obsah pláště tělesa, které vznikne rotací grafu $f(x) = \sqrt{x}$ na $[0; 2]$ kolem osy $x$.
-> $f' = \frac{1}{2\sqrt{x}}$, $f\sqrt{1 + (f')^2} = \sqrt{x}\sqrt{1 + \frac{1}{4x}} = \sqrt{x + \frac{1}{4}}$. Tedy $S = 2\pi\int_0^2\sqrt{t + \frac{1}{4}}\,\mathrm{d}t = 2\pi\left[\frac{2}{3}\left(t + \frac{1}{4}\right)^{3/2}\right]_0^2 = \frac{4\pi}{3}\left(\frac{27}{8} - \frac{1}{8}\right) = $ **$\frac{13\pi}{3}$**.
-
-> [!priklad|29]- Dokažte nebo vyvraťte: Ať $f \geq 0$ je spojitá se spojitou derivací na $[1; +\infty)$ a těleso vzniklé rotací grafu $f$ kolem osy $x$ má konečný objem. Potom má i konečný plášť.
-> **Tvrzení neplatí.** Protipříklad $f(t) = \frac{1}{t}$: $V = \int_1^{+\infty}\frac{\pi}{t^2} = \pi$, ale $S = \int_1^{+\infty}\frac{2\pi}{t}\sqrt{1 + t^{-4}} \geq \int_1^{+\infty}\frac{2\pi}{t} = +\infty$.
+> [!priklad|28]- Spočítejte obsah pláště tělesa, které vznikne rotací grafu $f(x) = \sqrt{x}$ na $[2; 6]$ kolem osy $x$.
+> $f'(x) = \frac{1}{2\sqrt{x}}$ je na $[2; 6]$ spojitá, vzorec pro plášť tedy platí. $f\sqrt{1 + (f')^2} = \sqrt{x}\sqrt{1 + \frac{1}{4x}} = \sqrt{x + \frac{1}{4}}$. Tedy $S = 2\pi\int_2^6\sqrt{t + \frac{1}{4}}\,\mathrm{d}t = 2\pi\left[\frac{2}{3}\left(t + \frac{1}{4}\right)^{3/2}\right]_2^6 = \frac{4\pi}{3}\left(\frac{125}{8} - \frac{27}{8}\right) = $ **$\frac{49\pi}{3} \approx 51{,}31$**.
 
 > [!priklad|30]- Spočítejte obsah pláště tělesa, které vznikne rotací grafu $f(x) = x^3$ na $[0; 1]$ kolem osy $x$.
 > $S = 2\pi\int_0^1 t^3\sqrt{1 + 9t^4}\,\mathrm{d}t$, substituce $u = 1 + 9t^4$, $\mathrm{d}u = 36t^3\,\mathrm{d}t$: $S = \frac{2\pi}{36}\int_1^{10}\sqrt{u}\,\mathrm{d}u = \frac{\pi}{18} \cdot \frac{2}{3}\left(10\sqrt{10} - 1\right) = $ **$\frac{\pi}{27}\left(10\sqrt{10} - 1\right) \approx 3{,}56$**.
+
 ---
 ← [[MA1 13 – Racionální funkce a typické integrály|5. 11. 2026 Racionální funkce a typické integrály]] · [[MA1 15 – Momenty, střední hodnota, sinus, kosinus a logaritmus|18. 11. 2026 Momenty, střední hodnota, sinus, kosinus a logaritmus]] →

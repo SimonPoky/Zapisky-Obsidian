@@ -89,7 +89,7 @@ $$
 > Řada $\sum(-1)^n$ má omezené částečné součty, a přesto diverguje: diverguje každá řada, která nekonverguje, tedy i ta, jejíž součty jen kmitají.
 
 > [!navic] Konvence
-> V obecných úvahách bereme $a_n$ definovanou pro všechna $n \ge 0$ a píšeme $\sum_{n=0}^{+\infty} a_n$. Na začátku nezáleží: změna nebo vynechání konečně mnoha členů změní součet, ale ne to, jestli řada konverguje (všechny částečné součty od jistého $k$ se posunou o stejné číslo, viz [[limita posunuté posloupnosti]]).
+> V obecných úvahách bereme $a_n$ definovanou pro všechna $n \ge 0$ a píšeme $\sum_{n=0}^{+\infty} a_n$. Na začátku nezáleží: změna nebo vynechání konečně mnoha členů **může změnit součet, ale ne konvergenci** (všechny částečné součty od jistého $k$ se posunou o stejné číslo, které může být i $0$, viz [[limita posunuté posloupnosti]]).
 
 ## §3 Aritmetika řad
 
@@ -227,8 +227,8 @@ Používá se v **kontrapozici**: je-li $\lim a_n \ne 0$, tedy buď $\lim a_n$ n
 > [!karta|02]- Proč diverguje $\sum_{n=0}^{+\infty}(-1)^n$, i když jsou její částečné součty omezené?
 > $s_{2k} = 1$ a $s_{2k+1} = 0$, takže posloupnost $s_k$ má dvě různé „limity“ sudých a lichých členů a **limita neexistuje**. Divergence znamená „limita není reálné číslo“, tedy i **neexistence**, ne jen $\pm\infty$.
 
-> [!karta|03]- Dokaž: konverguje-li $\sum a_n$, pak $\sum(ra_n + sb_n) = rA + sB$ pro konvergentní $\sum b_n = B$.
-> Částečné součty: $rs_k + st_k = \sum_{n=0}^{k}(ra_n + sb_n)$ (**konečný součet jde rozdělit**). Podle **linearity limity** $\lim(rs_k + st_k) = rA + sB$.
+> [!karta|03]- Dokaž: je-li $\sum a_n = A$ a $\sum b_n = B$ ($A, B \in \mathbb{R}$), pak $\sum(r \cdot a_n + s \cdot b_n) = rA + sB$.
+> Označme částečné součty $A_k = \sum_{n=0}^{k} a_n \to A$ a $B_k = \sum_{n=0}^{k} b_n \to B$. Pak $\sum_{n=0}^{k}(ra_n + sb_n) = rA_k + sB_k$ (**konečný součet jde rozdělit**) a podle **linearity limity** $\lim_{k \to +\infty}(rA_k + sB_k) = rA + sB$.
 
 > [!karta|04]- Proč linearita řad vyžaduje, aby byl výraz $rA + sB$ definován?
 > Jinak by vyšel nesmysl: $\sum 1 = +\infty$, $\sum(-1) = -\infty$, ale $\sum(1 - 1) = 0$. **$(+\infty) + (-\infty)$ není definováno**, takže z linearity nic neplyne.
@@ -262,6 +262,14 @@ Používá se v **kontrapozici**: je-li $\lim a_n \ne 0$, tedy buď $\lim a_n$ n
 
 > [!karta|14]- Kdy je IIR filtr $y_k = bx_k + ay_{k-1}$ stabilní a proč?
 > Impulsní odezva je $y_k = a^{k-1}b$, tedy $\sum\vert y_k\vert = \vert b\vert\sum\vert a\vert^{k-1}$ je **geometrická řada**: pro $b \ne 0$ je konečná, **právě když $\vert a\vert < 1$**.
+
+> [!karta|22]- Vyslovte přesně srovnávací test se všemi předpoklady.
+> Ať $\sum_{n=0}^{+\infty} a_n$ a $\sum_{n=0}^{+\infty} b_n$ jsou **řady s nezápornými členy** a ať **$a_n \le b_n$ pro všechna $n$**. Potom:
+> 1. jestliže $\sum b_n$ **konverguje**, pak $\sum a_n$ **konverguje**;
+> 2. jestliže $\sum a_n$ **diverguje**, pak $\sum b_n$ **diverguje**.
+
+> [!karta|23]- Dokažte nebo vyvraťte: je-li $\lim a_n = 0$, pak $\sum a_n$ konverguje.
+> **Tvrzení neplatí.** Protipříklad $a_n = \frac{1}{\sqrt{n + 1} + \sqrt{n}}$, $n \ge 0$: jmenovatel jde k $+\infty$, takže $\lim a_n = 0$. Rozšířením $a_n = \frac{\sqrt{n + 1} - \sqrt{n}}{(n + 1) - n} = \sqrt{n + 1} - \sqrt{n}$, řada je **teleskopická** a $s_k = \sum_{n=0}^{k}(\sqrt{n + 1} - \sqrt{n}) = \sqrt{k + 1} \to +\infty$. Řada tedy **diverguje**. (Nutná podmínka je jen nutná, ne postačující.)
 
 ### Příklady na procvičení
 

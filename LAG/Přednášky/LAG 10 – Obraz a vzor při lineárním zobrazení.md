@@ -176,6 +176,10 @@ Tutéž úlohu jde zapsat třikrát: jako soustavu, jako hledání lineární ko
 > [!example] Příklad
 > Pro $A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}$ jsou sloupce $(1; 3)$, $(2; 4)$ LN (nejsou násobkem jeden druhého), tedy báze $\mathbb{R}^2$. Soustava má proto pro každou pravou stranu právě jedno řešení, třeba pro $(5; 6)$ je to $(x; y) = (-4; \tfrac{9}{2})$, a zobrazení je bijekce. Pro $A = \begin{pmatrix} 1 & -1 \\ 0 & 0 \end{pmatrix}$ z §2 sloupce LN nejsou ani negenerují $\mathbb{R}^2$: soustava má buď nekonečně mnoho řešení, nebo žádné.
 
+> [!obrazek] Pravá strana jako kombinace sloupců
+> ![[lag10-tri-pohledy.png]]
+> *Vlevo sloupce $(1; 3)$ (modrý) a $(2; 4)$ (oranžový) tvoří bázi: zelené $(5; 6)$ se z nich složí jediným způsobem, $-4 \cdot (1; 3) + \tfrac{9}{2} \cdot (2; 4)$ (čárkované kroky), takže soustava má právě jedno řešení $(-4; \tfrac{9}{2})$. Vpravo matice $\begin{pmatrix} 1 & -1 \\ 0 & 0 \end{pmatrix}$ z §2: oba sloupce leží na oranžové ose $x = \operatorname{im} A$, červený bod $(0; 1)$ z nich složit nejde a nemá vzor.*
+
 ## §4 Zobrazení obecně
 
 > [!definice] Připomenutí · pozn. 7.4 · zobrazení, definiční obor, cílová množina
@@ -209,6 +213,10 @@ Tutéž úlohu jde zapsat třikrát: jako soustavu, jako hledání lineární ko
 
 > [!example] Příklad
 > Pro $f(x) = x^2$ na $\mathbb{R}$: $f([-1; 2]) = [0; 4]$, $f^{-1}([1; 4]) = [-2; -1] \cup [1; 2]$, $f^{-1}(\{-1\}) = \emptyset$ a obor hodnot je $f(\mathbb{R}) = [0; +\infty)$. U matice z §2 je obor hodnot osa $x$ a vzor bodu $(-3; 0)$ přímka $x - y = -3$.
+
+> [!obrazek] Obraz a vzor množiny u $x^2$
+> ![[lag10-obraz-vzor-mnoziny.png]]
+> *Vlevo obraz: modrá množina $M = [-1; 2]$ na ose $x$ a její kus grafu; oranžově na ose $y$ obraz $f(M) = [0; 4]$. Vpravo vzor: oranžová množina $N = [1; 4]$ na ose $y$, zeleně všechna $x$, která do ní padnou, $f^{-1}(N) = [-2; -1] \cup [1; 2]$ (dva kusy). Červený bod $-1$ na ose $y$ graf nezasáhne, jeho vzor je $\emptyset$.*
 
 > [!pozor] $f^{-1}(N)$ existuje vždy
 > Vzor množiny je definovaný pro **každé** zobrazení, i když inverzní zobrazení neexistuje. $f^{-1}(\{4\}) = \{-2, 2\}$ pro $x^2$ je v pořádku; zápis $f^{-1}(4)$ (číslo místo množiny) by smysl neměl.

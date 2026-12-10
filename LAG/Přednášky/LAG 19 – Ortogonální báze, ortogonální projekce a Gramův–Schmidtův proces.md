@@ -130,7 +130,7 @@ Odtud geometrický pohled na lineární rovnice: rovnice $a_1x_1 + \dots + a_nx_
 > *Modrý $\vec{x}$ a oranžový $\vec{y}$ jsou kolmé, zelený součet $\vec{x} + \vec{y}$ je přepona: $4^2 + 3^2 = 5^2$.*
 
 > [!navic] Kosinová věta (cvičení 12.22)
-> Pro nenulové $\vec{x}, \vec{y}$ svírající úhel $\alpha$ platí $\Vert\vec{x} - \vec{y}\Vert^2 = \Vert\vec{x}\Vert^2 + \Vert\vec{y}\Vert^2 - 2\Vert\vec{x}\Vert\,\Vert\vec{y}\Vert\cos\alpha$, protože $\langle\vec{x}\vert\vec{y}\rangle = \Vert\vec{x}\Vert\,\Vert\vec{y}\Vert\cos\alpha$. (V poznámkách je verze s $\vec{x} + \vec{y}$ a $+$, kde $\alpha$ je úhel mezi stranami trojúhelníku.) Pro $\alpha = \frac{\pi}{2}$ vyjde Pythagorova věta.
+> Pro nenulové $\vec{x}, \vec{y}$ svírající úhel $\alpha$ platí $\Vert\vec{x} - \vec{y}\Vert^2 = \Vert\vec{x}\Vert^2 + \Vert\vec{y}\Vert^2 - 2\Vert\vec{x}\Vert\,\Vert\vec{y}\Vert\cos\alpha$, protože $\langle\vec{x}\vert\vec{y}\rangle = \Vert\vec{x}\Vert\,\Vert\vec{y}\Vert\cos\alpha$. V poznámkách (cv. 12.22) stojí $\Vert\vec{x} + \vec{y}\Vert^2$ s $-2\Vert\vec{x}\Vert\,\Vert\vec{y}\Vert\cos\alpha$; to platí jen pro vnitřní úhel trojúhelníku ($\pi$ − úhel mezi $\vec{x}$ a $\vec{y}$). Pro úhel $\alpha$ mezi $\vec{x}$ a $\vec{y}$ je $\Vert\vec{x} + \vec{y}\Vert^2 = \Vert\vec{x}\Vert^2 + \Vert\vec{y}\Vert^2 + 2\Vert\vec{x}\Vert\,\Vert\vec{y}\Vert\cos\alpha$. Pro $\alpha = \frac{\pi}{2}$ vyjde Pythagorova věta.
 
 ## §3 Ortogonální báze
 
@@ -456,4 +456,4 @@ Zbývá otázka, zda [[ortogonální báze]] vždy existuje. Odpověď dává ko
 > V OGB $\vec{x}_1 = (1; 1; 1; 1)$, $\vec{x}_2 = (1; 0; -1; 0)$, $\vec{x}_3 = (0; 1; 0; -1)$, $\vec{x}_4 = (1; -1; 1; -1)$: $a = \frac{4}{4} = 1$, $b = \frac{4}{2} = 2$, $c = 0$, $d = \frac{4}{4} = 1$. **$f(x) = 1 + 2\cos x + \cos 2x$**.
 
 ---
-← [[LAG 18 – Skalární součin a norma|27. 11. 2026 Skalární součin a norma]]
+← [[LAG 18 – Skalární součin a norma|27. 11. 2026 Skalární součin a norma]] · [[LAG 20 – Gramova matice, pozitivně definitní matice a metoda nejmenších čtverců|4. 12. 2026 Gramova matice, pozitivně definitní matice a metoda nejmenších čtverců]] →

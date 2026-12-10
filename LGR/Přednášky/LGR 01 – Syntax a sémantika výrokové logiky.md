@@ -180,6 +180,10 @@ $$
 > [!lidsky] Lidsky
 > Stačí říct, které proměnné jsou pravdivé, a hodnota každé formule se dopočítá stromem odspodu nahoru. Jeden řádek tabulky = jedno ohodnocení $\bar{u}$. Každá proměnná má 2 možnosti, takže pro 3 proměnné je $2 \cdot 2 \cdot 2 = 8$ řádků, pro 10 proměnných už $1024$.
 
+> [!obrazek] Hodnota formule $(\neg b \Rightarrow a) \vee c$ stromem zdola nahoru
+> ![[lgr01-vyhodnoceni.png]]
+> *Modře spojky, oranžově proměnné (listy), u každého vrcholu jeho hodnota: zeleně 1, červeně 0. Vlevo ohodnocení $a = b = c = 0$: $\neg b = 1$, ale $\neg b \Rightarrow a$ je $1 \Rightarrow 0 = 0$ a celá formule vyjde 0. Vpravo stačí změnit jen $u(a)$ na 1 a hodnota se změní až nahoru.*
+
 ## §7 Splnitelná formule, tautologie, kontradikce
 
 > [!definice] Definice · slajd 14
@@ -207,6 +211,10 @@ $$
 > | 1 | 1 | 1 | 0 | 1 | 1 |
 >
 > $\varphi$ je pravdivá v 7 z 8 ohodnocení (87,5 %): je **splnitelná**, ale **není tautologie** (protipříklad $a = b = c = 0$). Ve skutečnosti $\varphi$ znamená totéž co $a \vee b \vee c$.
+
+> [!obrazek] Tabulka jako rozhodovací strom
+> ![[lgr01-rozhodovaci-strom.png]]
+> *Oranžové vrcholy se větví podle hodnoty proměnné ($a$, pak $b$, pak $c$), každá cesta dolů je jedno ohodnocení a každý list jeden řádek tabulky, celkem $2^3 = 8$. Zelené listy jsou ohodnocení, kde je $\varphi$ pravdivá (7), červený jediný protipříklad $000$: formule je splnitelná, ale není tautologie.*
 
 > [!navic] Vztahy mezi třemi pojmy
 > - Každá tautologie je splnitelná, obráceně ne.

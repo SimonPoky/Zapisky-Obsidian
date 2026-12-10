@@ -129,7 +129,7 @@ Minule jsme skončili kostrou: každý souvislý graf má strom, který obsahuje
 > Kuchař musí jednak skončit (nevařit donekonečna), jednak když skončí, musí na talíři být to, co sis objednal. Každá polovina zvlášť nestačí: algoritmus, který se nikdy nezastaví, je parciálně korektní „zadarmo“.
 
 > [!example] Příklad
-> Obecný algoritmus na minimální kostru: terminace, protože po $n - 1$ krocích je jedna komponenta; parciální korektnost, protože pak $L$ jsou hrany minimální kostry. Naopak „dokud graf není strom, odeber libovolnou hranu“ zastaví, ale parciálně korektní není: může odebrat [[most]] a výsledek nebude kostra.
+> Obecný algoritmus na minimální kostru: terminace, protože po $n - 1$ krocích je jedna komponenta; parciální korektnost, protože pak $L$ jsou hrany minimální kostry. Naopak „dokud má graf víc než $n - 1$ hran, odeber libovolnou hranu“ zastaví (variant = počet hran, každým krokem klesne o 1), ale parciálně korektní není: může odebrat [[most]], takže výsledek s $n - 1$ hranami nemusí být [[kostra grafu|kostra]].
 
 > [!definice] Definice · handout 9, slajd 5
 > - **Variant** je veličina, která se během algoritmu mění a jejíž jistá hodnota zaručí, že algoritmus skončí (slouží k důkazu terminace).
@@ -480,11 +480,13 @@ Graf $G = (V, E)$ má $n$ vrcholů $V = \{1, \dots, n\}$ a $m$ hran. Na volbě d
 >
 > **$\{13, 23, 24, 45, 56\}$, cena 13**, stejná kostra jako u Kruskala (je jediná).
 
-> [!priklad|19]- Graf má hrany $12, 23, 13, 34$. Napiš jeho matici sousednosti $A$ a z $A^2$, $A^3$ urči: stupeň vrcholu 3, počet sledů délky 2 z 1 do 4 a počet uzavřených sledů délky 3 z vrcholu 1.
-> $A = \begin{pmatrix} 0 & 1 & 1 & 0 \\ 1 & 0 & 1 & 0 \\ 1 & 1 & 0 & 1 \\ 0 & 0 & 1 & 0 \end{pmatrix}$, $(A^2)_{3,3} = $ **3 = $d(3)$**, $(A^2)_{1,4} = $ **1** (sled $1 - 3 - 4$), $(A^3)_{1,1} = $ **2** (trojúhelník oběma směry).
+> [!priklad|19]- Graf má hrany $12, 23, 34, 41, 13$. Napiš jeho matici sousednosti $A$ a z $A^2$, $A^3$ urči: stupeň vrcholu 1, počet sledů délky 2 z 2 do 4 a počet uzavřených sledů délky 3 z vrcholu 1.
+> $A = \begin{pmatrix} 0 & 1 & 1 & 1 \\ 1 & 0 & 1 & 0 \\ 1 & 1 & 0 & 1 \\ 1 & 0 & 1 & 0 \end{pmatrix}$, $A^2 = \begin{pmatrix} 3 & 1 & 2 & 1 \\ 1 & 2 & 1 & 2 \\ 2 & 1 & 3 & 1 \\ 1 & 2 & 1 & 2 \end{pmatrix}$, $(A^3)_{1,1} = 4$.
+>
+> **$d(1) = (A^2)_{1,1} = 3$**, **$(A^2)_{2,4} = 2$** (sledy $2 - 1 - 4$ a $2 - 3 - 4$), **$(A^3)_{1,1} = 4$** (trojúhelníky $1 2 3$ a $1 3 4$, každý oběma směry).
 
-> [!priklad|20]- Napiš matici incidence grafu s hranami $e_1 = 12$, $e_2 = 23$, $e_3 = 13$, $e_4 = 34$ a z její hodnosti nad $\mathbb{Z}_2$ urči počet komponent.
-> $B = \begin{pmatrix} 1 & 0 & 1 & 0 \\ 1 & 1 & 0 & 0 \\ 0 & 1 & 1 & 1 \\ 0 & 0 & 0 & 1 \end{pmatrix}$. Sloupce $e_1 + e_2 + e_3 = \mathbf{0}$ (kružnice), $e_1, e_2, e_4$ jsou nezávislé, $\operatorname{hod} B = 3 = n - p$ ⇒ **$p = 1$, graf je souvislý**.
+> [!priklad|20]- Napiš matici incidence grafu na vrcholech $1, \dots, 5$ s hranami $e_1 = 12$, $e_2 = 34$, $e_3 = 45$, $e_4 = 35$ a z její hodnosti nad $\mathbb{Z}_2$ urči počet komponent.
+> $B = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 1 \\ 0 & 1 & 1 & 0 \\ 0 & 0 & 1 & 1 \end{pmatrix}$. Sloupce $e_2 + e_3 + e_4 = \mathbf{0}$ (kružnice $3 - 4 - 5$), $e_1, e_2, e_3$ jsou nezávislé (každý má jedničku v řádku, kde ostatní dva mají nulu: řádky 1, 3, 5), $\operatorname{hod} B = 3 = n - p = 5 - p$ ⇒ **$p = 2$ komponenty** ($\{1, 2\}$ a $\{3, 4, 5\}$).
 
 > [!priklad|21]- Dá se v Královci projít každý z mostů právě jednou (s návratem i bez návratu)? Graf má stupně pevnin $5, 3, 3, 3$.
 > Všechny čtyři stupně jsou **liché**. Uzavřený tah by potřeboval 0 lichých vrcholů, otevřený právě 2. **Nejde ani jedno.** Pokrýt mosty jde nejméně **2 tahy** ($4 / 2$).
@@ -495,8 +497,8 @@ Graf $G = (V, E)$ má $n$ vrcholů $V = \{1, \dots, n\}$ a $m$ hran. Na volbě d
 > [!priklad|23]- Je $K_5$ eulerovský graf? A $K_4$? Pokud ne, kolika tahy se dá pokrýt?
 > $K_5$: všechny stupně **4**, souvislý ⇒ **eulerovský**. $K_4$: všechny 4 stupně jsou **3** (liché) ⇒ není eulerovský ani nemá otevřený eulerovský tah; pokryje se **2 hranově disjunktními tahy**.
 
-> [!priklad|24]- Dokaž z definice, že $f(n) = 3n^2 + 5n \log_2 n$ je $O(n^2)$.
-> Pro $n \geq 1$ je $\log_2 n \leq n$, takže $\lvert f(n) \rvert \leq 3n^2 + 5n^2 = 8n^2$. **Stačí $c = 8$, $x_0 = 1$.**
+> [!priklad|24]- Dokaž z definice, že $f(n) = 2n^3 + 7n^2 \log_2 n + 4$ je $O(n^3)$.
+> Pro $n \geq 1$ je $\log_2 n \leq n$ a $4 \leq 4n^3$, takže $\lvert f(n) \rvert = f(n) \leq 2n^3 + 7n^3 + 4n^3 = 13n^3$. **Stačí $c = 13$, $x_0 = 1$.**
 
 ### Typové příklady na semestrální test
 
@@ -511,8 +513,8 @@ Graf $G = (V, E)$ má $n$ vrcholů $V = \{1, \dots, n\}$ a $m$ hran. Na volbě d
 >
 > **Pořadí $23, 12, 34, 45$, cena 10**, stejná kostra jako Kruskal.
 
-> [!priklad|27]- Graf má hrany $12, 23, 31, 25, 56, 64, 42$. Rozhodněte, zda je eulerovský, a pokud ano, najděte algoritmem z přednášky uzavřený eulerovský tah se startem ve vrcholu 1.
-> Stupně $2, 4, 2, 2, 2, 2$, všechny sudé, graf je souvislý ⇒ **eulerovský**. Tah z 1: $1 - 2 - 3 - 1$ (neprodloužitelný, uzavřený). První vrchol tahu s nepoužitou hranou je 2: $F = 2 - 5 - 6 - 4 - 2$. Vložením **$T = 1 - 2 - 5 - 6 - 4 - 2 - 3 - 1$** (všech 7 hran).
+> [!priklad|27]- Graf má hrany $12, 23, 31, 34, 45, 53, 36, 67, 73$. Rozhodněte, zda je eulerovský, a pokud ano, najděte algoritmem z přednášky uzavřený eulerovský tah se startem ve vrcholu 1.
+> Stupně $d(1) = 2$, $d(2) = 2$, $d(3) = 6$, $d(4) = d(5) = d(6) = d(7) = 2$, všechny sudé, graf je souvislý (vše visí na vrcholu 3) ⇒ **eulerovský**. Tah z 1: např. $1 - 2 - 3 - 1$ (neprodloužitelný, uzavřený). Kontrola: z 1 a 2 nic nevede, ze 3 trčí nepoužitá $34$: $F = 3 - 4 - 5 - 3 - 6 - 7 - 3$ (po návratu do 3 se tah ještě prodlouží po hranách $36$, $67$, $73$). Vložením na místo 3: **$T = 1 - 2 - 3 - 4 - 5 - 3 - 6 - 7 - 3 - 1$** (všech 9 hran).
 
 > [!priklad|28]- Kolika nejméně hranově disjunktními tahy lze pokrýt graf krychle $Q_3$ (8 vrcholů, každý stupně 3, souvislý)? Zdůvodněte, proč to nejde méně.
 > Lichých vrcholů je $8 = 2k$, podle věty stačí **$k = 4$ tahy**. Méně ne: vrchol lichého stupně musí být začátkem nebo koncem nějakého tahu (jinak by se jeho hrany v tazích párovaly a stupeň by byl sudý). Každý tah má **nejvýš 2** konce, 3 tahy pokryjí nejvýš 6 lichých vrcholů.

@@ -273,6 +273,14 @@ $L^2$-normy poloh jsou skoro stejné ($0{,}447$ a $0{,}451$) a $\lVert f - g \rV
 > [!karta|12]- Proč se v projekci na trigonometrické polynomy dělí $\langle \cos kt \mid \cos kt \rangle$?
 > Báze $1, \cos kt, \sin kt$ je jen **ortogonální**, ne ortonormální: $\langle \cos kt \mid \cos kt \rangle = \pi$, $\langle 1 \mid 1 \rangle = 2\pi$. Projekce na kolmý vektor $u$ je **$\frac{\langle f \mid u \rangle}{\langle u \mid u \rangle}\,u$**; pro jednotkové $u$ by dělení odpadlo.
 
+> [!karta|21]- Vyslovte přesně Čebyševovu větu o ekvioscilaci.
+> Ať $f \in C([a; b])$ a $W_n$ je lineární podprostor $C([a; b])$ tvořený polynomiálními funkcemi stupně nejvýše $n$. Pro $f^* \in W_n$ jsou **ekvivalentní**:
+> 1. $f^*$ **minimalizuje** $\lVert f - f^* \rVert_\infty$ (mezi funkcemi z $W_n$),
+> 2. v $[a; b]$ existuje aspoň **$n + 2$ bodů** $t_0 < t_1 < \dots < t_{n+1}$ takových, že $f(t_k) - f^*(t_k) = (-1)^k \cdot \sigma \cdot \lVert f - f^* \rVert_\infty$ pro všechna $k = 0, \dots, n + 1$, kde **$\sigma \in \{-1, 1\}$ je pevné**.
+
+> [!karta|22]- Dokažte nebo vyvraťte: existuje $c > 0$ takové, že $\lVert f \rVert_\infty \leq c\lVert f \rVert_2$ pro všechna $f \in C([0; 1])$.
+> **Tvrzení neplatí** (vyvrátíme úzkými špičkami). Pro $n \in \mathbb{N}$ ať $g_n(t) = 1 - nt$ na $[0; \frac{1}{n}]$ a $g_n(t) = 0$ na $(\frac{1}{n}; 1]$; $g_n$ je spojitá. Pak $\lVert g_n \rVert_\infty = g_n(0) = 1$ a $\lVert g_n \rVert_2^2 = \int_0^{1/n}(1 - nt)^2\,\mathrm{d}t = \frac{1}{3n}$, tedy $\lVert g_n \rVert_2 = \frac{1}{\sqrt{3n}}$. Kdyby takové $c$ existovalo, platilo by $1 \leq \frac{c}{\sqrt{3n}}$, tj. $n \leq \frac{c^2}{3}$, pro **všechna** $n$, což neplatí. Platí jen opačný odhad $\lVert f \rVert_2 \leq \sqrt{b - a}\,\lVert f \rVert_\infty$.
+
 ### Příklady na procvičení
 
 > [!priklad|13]- Ověř odhad $\lVert f \rVert_2 \leq \sqrt{b - a}\,\lVert f \rVert_\infty$ pro $f(t) = t$ na $[0; 4]$.

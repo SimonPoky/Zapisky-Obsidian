@@ -71,6 +71,10 @@ Vyřešit soustavu tedy znamená tři rovnocenné věci: najít [[vzor množiny|
 > [!example] Příklad
 > $x + 2y = 3$, $2x + 4y = 5$: $\operatorname{rank}\begin{pmatrix} 1 & 2 \\ 2 & 4 \end{pmatrix} = 1$, ale $\operatorname{rank}\left(\begin{array}{cc|c} 1 & 2 & 3 \\ 2 & 4 & 5 \end{array}\right) = 2$, protože $(3; 5)$ není násobkem $(1; 2)$: **řešení neexistuje** (dvě rovnoběžné přímky). Se stejnou levou stranou a $\vec{b} = (3; 6)$ je $\operatorname{rank}(A \mid \vec{b}) = 1$, řešení existují a tvoří přímku, $\dim S_0 = 2 - 1 = 1$.
 
+> [!obrazek] Frobeniova věta ve dvou dimenzích
+> ![[lag12-resitelnost.png]]
+> *Vlevo rovnice jako přímky (modrá první, oranžová druhá), vpravo modrý a oranžový sloupec $A$ a pravá strana $\vec{b}$; zeleně $\operatorname{im} A$. Nahoře soustava z §1: sloupce generují celou rovinu, přímky se protnou v zeleném bodě $(1; 2)$ a $\vec{b} = 1 \cdot (1; 3) + 2 \cdot (2; -1)$. Uprostřed příklad výše: sloupce leží na jedné přímce, červené $\vec{b} = (3; 5)$ mimo ni, přidáním $\vec{b}$ hodnost vyskočí a přímky jsou rovnoběžné. Dole $\vec{b} = (3; 6)$ leží v $\operatorname{im} A$, hodnost nevyskočí a obě rovnice popisují tutéž přímku (čárkovaně).*
+
 > [!pozor] $n$ je počet neznámých, ne rovnic
 > V bodě 1 se odečítá hodnost od **počtu sloupců** matice soustavy (neznámých), ne od počtu řádků. Jedna rovnice o třech neznámých má $\dim S_0 = 3 - 1 = 2$, ne $1 - 1 = 0$.
 

@@ -142,6 +142,14 @@ $$
 
 ^def-tent-filtr
 
+> [!lidsky] Lidsky
+> Trojúhelníková „stříška“ nad $(-1; 1)$ s vrcholem výšky $1$ v nule a plochou $1$. Při vyhlazení dostane bod $x$ největší váhu a vzdálenější body lineárně menší.
+
+> [!example] Příklad
+> - Hodnoty: $\mathrm{tent}(0{,}25) = 0{,}75$, $\mathrm{tent}(-0{,}8) = 0{,}2$, $\mathrm{tent}(1{,}5) = 0$.
+> - Vyhlazení paraboly $f(s) = s^2$: $(\mathrm{tent} \star f)(x) = \int_{-1}^{1}(1 - \lvert t \rvert)(x - t)^2\,\mathrm{d}t = x^2 + \int_{-1}^{1}(1 - \lvert t \rvert)\,t^2\,\mathrm{d}t = x^2 + \frac{1}{6}$ (lichý člen $-2xt$ vypadne). Stříška parabolu jen zvedne o $\frac{1}{6}$, třeba v $x = 1$ dá $\frac{7}{6}$ místo $1$.
+> - Nepříklad: $1 - x^2$ na $(-1; 1)$ má také vrchol $1$ a nulu v $\pm 1$, ale plochu $\frac{4}{3} \neq 1$ a není to tent.
+
 > [!veta] Tvrzení (tent jako konvoluce) · handout 9A, slajd 10
 > $\mathrm{tent} = \mathrm{box}_{1/2} \star \mathrm{box}_{1/2}$, a proto
 > $$
