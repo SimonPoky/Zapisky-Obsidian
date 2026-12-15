@@ -10,7 +10,7 @@ tags: [predmet, LAG]
 
 [Poznámky k přednáškám (PDF) ↗](https://math.fel.cvut.cz/cz/lide/gromadan/LA26/notes.pdf) · [Stránka přednášky ↗](https://math.fel.cvut.cz/cz/lide/gromadan/lag26p.html) · [Sbírka příkladů (Velebil) ↗](https://math.fel.cvut.cz/en/people/velebil/files/lag_2026_podzim/lag_sbirka_2026_01_21.pdf)
 
-**Kartičky:** 550 povinných + 186 příkladů · [otevřít aplikaci ↗](https://claude.ai/artifact/3CKfKeuwtwrWiz3FSfSh5B) · [[Archiv přednášek#Kartičky|jak to funguje]]
+**Kartičky:** 575 povinných + 193 příkladů · [otevřít aplikaci ↗](https://claude.ai/artifact/3CKfKeuwtwrWiz3FSfSh5B) · [[Archiv přednášek#Kartičky|jak to funguje]]
 
 ## Přednášky
 
@@ -35,6 +35,7 @@ tags: [predmet, LAG]
 - **2. 12. 2026** [[LAG 19 – Ortogonální báze, ortogonální projekce a Gramův–Schmidtův proces|Ortogonální báze, ortogonální projekce a Gramův–Schmidtův proces]] · standardní součin jako xᵀy, lineární forma, kolmé vektory ♥, ortogonální a ortonormální posloupnost ♥, Pythagorova věta, kolmé nenulové vektory jsou LN, ortogonální a ortonormální báze, ⟨x∣y⟩ = [x]ᵀ[y] v ONB, souřadnice v OGB, diskrétní Fourierův rozklad, ortogonální doplněk ♥, ortogonální projekce ♥, projekce = nejlepší aproximace, vzorec pro projekci, Gramův–Schmidtův proces, linearita projekce
 - **4. 12. 2026** [[LAG 20 – Gramova matice, pozitivně definitní matice a metoda nejmenších čtverců|Gramova matice, pozitivně definitní matice a metoda nejmenších čtverců]] · symetrická matice ♥, pozitivně definitní matice ♥, ⟨x∣y⟩ = xᵀAy, A = TᵀT, spektrální kritérium, Sylvesterovo kritérium, Gramova matice, G = AᵀA, projekce pomocí Gramovy matice, Gram a LN, matice ortogonální projekce, metoda nejmenších čtverců, normální rovnice
 - **9. 12. 2026** [[LAG 21 – QR rozklad, lineární regrese, ortogonální a symetrické matice|QR rozklad, lineární regrese, ortogonální a symetrické matice]] · projekce přes AG⁻¹Aᵀ a přes ONB, P² = P = Pᵀ, matice s ortonormálními sloupci, QR rozklad, nejmenší čtverce přes Rx = Qᵀb, interpolační polynom, lineární regrese, linearizace logaritmem (kapacita kondenzátoru), ortogonální matice, AᵀA = E ⟺ A⁻¹ = Aᵀ, det = ±1, ortogonální grupa, symetrická ⟺ ⟨x∣Ay⟩ = ⟨Ax∣y⟩, kolmost vlastních vektorů, spektrální věta, ortogonální diagonalizace A = UDUᵀ
+- **11. 12. 2026** [[LAG 22 – Spektrální rozklad a singulární rozklad|Spektrální rozklad a singulární rozklad]] · A = UDUᵀ geometricky (otoč, natáhni, otoč zpět), D = UᵀAU, xᵀy a xyᵀ, vnější součin a hodnost 1, AB jako součet vnějších součinů, projekce uuᵀ, spektrální rozklad Σ λᵢPᵢ, Aᵏ = Σ λᵢᵏPᵢ, obdélníková diagonální matice, singulární rozklad A = UΣVᵀ, singulární hodnoty a vektory, dyadický rozvoj, SVD zkosení a matice 2 × 3
 
 ## Zápočtové testy
 
@@ -148,6 +149,7 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[dimenze]] · Počet prvků báze, tedy počet nezávislých směrů: přímka 1, rovina 2, 𝔽ⁿ má n, všechny polynomy ∞.
 - [[distributivita skládání a sčítání]] · (A + B)C = AC + BC a A(C + D) = AC + AD, pořadí činitelů zůstává.
 - [[dobře definovaná operace]] · Operace nevyvede z množiny ven: součet dvou polynomů stupně ≤ n je zase polynom stupně ≤ n.
+- [[dyadický rozvoj]] · A = Σ σᵢuᵢvᵢᵀ, singulární rozklad jako součet r matic hodnosti 1.
 - [[elementární řádkové úpravy]] · Prohodit řádky, vynásobit řádek nenulovým číslem, přičíst násobek jiného řádku; množinu řešení nemění.
 - [[epimorfismus]] · Lineární zobrazení, které je na: im A = W.
 - [[eukleidovské vektory]] · Šipky vycházející z jednoho pevného bodu. Sčítají se rovnoběžníkem, násobí se natažením.
@@ -210,6 +212,7 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[matice ortogonální projekce]] · Ortogonální projekce na podprostor ℝⁿ je lineární zobrazení a jeho matici sestavíš z báze podprostoru: P = A(AᵀA)⁻¹Aᵀ.
 - [[matice otočení]] · Sloupce (cos α; sin α) a (−sin α; cos α): kam se otočí e₁ a e₂.
 - [[matice přechodu]] · [id]^(𝒳→𝒴): ve sloupcích vektory báze 𝒳 zapsané v bázi 𝒴; překládá souřadnice.
+- [[matice projekce na přímku]] · Pro ‖u‖ = 1 je uuᵀ projekce na span{u}: x ↦ ⟨u∣x⟩u.
 - [[matice s ortonormálními sloupci]] · QᵀQ = E; pro obdélníkovou Q je QQᵀ jen projekce na im Q.
 - [[matice soustavy]] · Soustava jako Ax = b: A koeficienty, x neznámé, b sloupec pravých stran.
 - [[matice zobrazení v kanonické bázi]] · Matice (Ae₁ ⋯ Aeₙ): sloupce jsou obrazy jednotkových vektorů, Ax je pak matice krát x.
@@ -226,6 +229,7 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[nulové zobrazení]] · Každý vektor pošle do nuly; lineární.
 - [[nulový polynom]] · Polynom, který má všechny koeficienty nulové. Je to nulový vektor prostoru polynomů a jeho stupeň je dohodou −∞.
 - [[nulový vektor]] · Vektor, který nic nezmění, když ho přičteš. Obdoba nuly u čísel; v každém prostoru je právě jeden (věta 1.8).
+- [[obdélníková diagonální matice]] · Matice m × n s nulami mimo diagonálu z levého horního rohu, diag_{m×n}(σ₁, …, σᵣ).
 - [[obor hodnot]] · Všechny opravdu nabyté hodnoty f(A); u lineárního zobrazení im A.
 - [[obraz lineárního zobrazení]] · im A = {Ax | x ∈ V} ≤ W; u matice obal sloupců.
 - [[obraz množiny]] · f(M) = {f(x) | x ∈ M}: kam se dostanou body z M.
@@ -266,7 +270,10 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[rozšířená matice soustavy]] · Soustava zapsaná jen čísly: koeficienty u neznámých v tabulce, pravé strany za svislou čarou. Neznámé se nepíšou, poznají se podle sloupce.
 - [[rozvoj determinantu]] · Determinant spočítáš z libovolného jednoho řádku nebo sloupce: každý jeho prvek vynásob jeho algebraickým doplňkem a sečti.
 - [[Sarrusovo pravidlo]] · Pomůcka pro determinant 3 × 3: opiš pod matici první dva řádky, tři součiny „dolů doprava“ přičti, tři „dolů doleva“ odečti.
+- [[singulární hodnota]] · σᵢ = √λᵢ(AᵀA) > 0, o kolik matice natahuje v hlavních kolmých směrech.
 - [[singulární matice]] · Čtvercová matice, která není regulární: zobrazení x ↦ Ax slepí dva různé vektory, takže nemá inverzi a soustava Ax = b nemá jediné řešení.
+- [[singulární rozklad]] · Každá matice je A = UΣVᵀ: otočení, natažení podél os a další otočení.
+- [[singulární vektory]] · Pravé vᵢ (vstupní ONB) a levé uᵢ (výstupní ONB) s Avᵢ = σᵢuᵢ.
 - [[skalár]] · Obyčejné číslo z tělesa 𝔽, kterým vektory natahuješ, zkracuješ nebo otáčíš.
 - [[skalární násobek lineárního zobrazení]] · (αA)x = α(Ax): nejdřív zobraz, pak vynásob.
 - [[sloupcové vektory]] · Sloupce n čísel. Nejběžnější lineární prostor; skoro všechno se do něj nakonec převede.
@@ -274,12 +281,14 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[součet lineárních zobrazení]] · (A + B)x = Ax + Bx: sčítá se bod po bodu.
 - [[součet podprostorů]] · Všechny součty v + w; nejmenší podprostor obsahující V i W, obdoba sjednocení.
 - [[součin matic]] · Řádek krát sloupec; j-tý sloupec AB je A krát j-tý sloupec B. Obecně AB ≠ BA.
+- [[součin matic jako součet vnějších součinů]] · AB = Σ aₖbₖᵀ: sloupce A krát řádky B, po vrstvách.
 - [[součin matice a vektoru]] · Lineární kombinace sloupců matice s koeficienty ze složek vektoru.
 - [[součtová norma]] · ‖x‖₁ = součet absolutních hodnot složek; norma, ale ne ze skalárního součinu.
 - [[souřadnice]] · Čísla α₁, …, αₙ v jediném zápisu v = α₁x₁ + … + αₙxₙ pomocí báze: kolik kroků kterým směrem.
 - [[souřadnicový izomorfismus]] · v ↦ [v]^𝒳 je izomorfismus V → 𝔽ⁿ, takže dim V = n ⇒ V ≅ 𝔽ⁿ.
 - [[souřadnicový vektor]] · Souřadnice vektoru v bázi 𝒳 pod sebou ve sloupci: [v]^𝒳 ∈ 𝔽ⁿ.
 - [[spektrální kritérium]] · Symetrická matice je pozitivně definitní, právě když má všechna vlastní čísla kladná.
+- [[spektrální rozklad]] · Symetrická A = Σ λᵢuᵢuᵢᵀ, vážený součet projekcí na kolmé vlastní směry.
 - [[spektrální věta pro symetrické matice]] · Symetrická matice má ortonormální bázi z vlastních vektorů a reálná vlastní čísla.
 - [[standardní skalární součin]] · x₁y₁ + ⋯ + xₙyₙ; ℝⁿ s ním je eukleidovský prostor.
 - [[Steinitzova věta]] · LN posloupnost nemá víc prvků než generující posloupnost.
@@ -369,6 +378,7 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[vlastní číslo]] · Číslo λ, kterým operátor nějaký nenulový vektor jen vynásobí: Ax = λx.
 - [[vlastní podprostor]] · Všechny vektory, které operátor natáhne stejným číslem λ, i s nulovým vektorem.
 - [[vlastní vektor]] · Nenulový vektor, který operátor neotočí, jen natáhne nebo zkrátí: Ax = λx.
+- [[vnější součin]] · Sloupec krát řádek: xyᵀ = (xᵢyⱼ), matice hodnosti 1.
 - [[výpočet inverzní matice eliminací]] · (A | E) ~ (E | A⁻¹), obecně (A | B) ~ (E | A⁻¹B); nulový řádek vlevo = inverze neexistuje.
 - [[vytýkání skaláru ze součinu]] · (αA)B = α(AB) = A(αB): číslo se smí vytknout před součin.
 - [[vzor množiny]] · f⁻¹(N) = {x | f(x) ∈ N}: odkud se dá dostat do N; existuje vždy, i bez inverze.

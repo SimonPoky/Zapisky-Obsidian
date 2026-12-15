@@ -312,8 +312,8 @@ Oba dnešní intrinsické testy jsou „schované srovnání s [[geometrická ř
 > [!karta|14]- Které z testů srovnávací, v limitním tvaru, integrální, podílový a odmocninový jsou intrinsické?
 > **Podílový a odmocninový** (rozhodují jen z $a_n$). Srovnávací, v limitním tvaru a integrální **potřebují druhou řadu nebo funkci**, kterou musíš sám najít. (Nutná podmínka také počítá jen s $a_n$, ale umí rozhodnout jen o divergenci, takže ji mezi intrinsické testy konvergence neřadíme.)
 
-> [!karta|22]- Vyslovte přesně integrální test.
-> Ať je $f$ **kladná, spojitá a nerostoucí na $[1; +\infty)$**. Potom nevlastní integrál $\int_1^{+\infty} f(t)\,\mathrm{d}t$ konverguje, **právě když** konverguje řada $\sum_{n=1}^{+\infty} f(n)$.
+> [!karta|22]- Proč integrální test potřebuje nerostoucí $f$? Uveď protipříklad pro kladnou spojitou funkci.
+> Monotonie zajišťuje, že $f(n)$ odhaduje $f$ na celém intervalu $[n; n + 1]$ (shora i zdola sousedními hodnotami). Bez ní: **$f(t) = \sin^2(\pi t) + \frac{1}{t^2}$** je kladná a spojitá, $\sum f(n) = \sum \frac{1}{n^2}$ **konverguje**, ale $\int_1^{+\infty} f = +\infty$, protože $\sin^2(\pi t)$ má na každém intervalu délky 1 integrál $\frac{1}{2}$. Hodnoty v celých číslech o integrálu nic neřeknou.
 
 > [!karta|23]- Dokažte nebo vyvraťte: je-li $a_n > 0$ a $\frac{a_{n+1}}{a_n} < 1$ pro všechna $n$, pak $\sum a_n$ konverguje.
 > **Tvrzení neplatí.** Protipříklad $a_n = \frac{1}{n + 1}$, $n \ge 0$ (harmonická řada $\sum_{n=1}^{+\infty}\frac{1}{n}$): $a_n > 0$ a $\frac{a_{n+1}}{a_n} = \frac{n + 1}{n + 2} < 1$ pro všechna $n$, ale řada **diverguje** (p-řada s $p = 1$). Podílový test potřebuje **limitu** podílu $A < 1$; tady $\frac{n + 1}{n + 2} \to 1$, podíly jsou menší než $1$, ale ne „menší než nějaké $q < 1$“.
@@ -342,4 +342,4 @@ Oba dnešní intrinsické testy jsou „schované srovnání s [[geometrická ř
 > Odmocninový test: $\sqrt[n]{a_n} = \frac{n}{2n + 1} \to \frac{1}{2} < 1$. **Konverguje** (numericky $\approx 1{,}650$).
 
 ---
-← [[MA1 19 – Nekonečné řady, nutná podmínka a srovnávací test|2. 12. 2026 Nekonečné řady, nutná podmínka a srovnávací test]]
+← [[MA1 19 – Nekonečné řady, nutná podmínka a srovnávací test|2. 12. 2026 Nekonečné řady, nutná podmínka a srovnávací test]] · [[MA1 21 – Kondenzační a Leibnizův test, absolutní konvergence a mocninné řady|9. 12. 2026 Kondenzační a Leibnizův test, absolutní konvergence a mocninné řady]] →

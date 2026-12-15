@@ -66,7 +66,7 @@ Kontrola: $\vec{b} - \vec{v} = \frac{1}{3}(1; -1; 1)$ je kolmý na $\vec{x}_1$ (
 
 Matice $P$ má dvě vlastnosti, které ji prozrazují: $P^{\mathsf{T}} = P$ a $P^2 = P$. Platí to i naopak.
 
-> [!veta] Tvrzení · cvičení 13.15
+> [!veta] Věta · věta 12.58
 > ==Matice $P \in \mathbb{R}^{n \times n}$ (standardní skalární součin)== je **maticí ortogonální projekce na nějaký podprostor $V \le \mathbb{R}^n$, právě když $P^2 = P = P^{\mathsf{T}}$**. Ten podprostor je pak $V = \operatorname{im}P$.
 > > [!note]- Důkaz
 > > $(\Rightarrow)$ Pro $P = A(A^{\mathsf{T}}A)^{-1}A^{\mathsf{T}}$: $P^{\mathsf{T}} = A((A^{\mathsf{T}}A)^{-1})^{\mathsf{T}}A^{\mathsf{T}} = A(A^{\mathsf{T}}A)^{-1}A^{\mathsf{T}} = P$, protože $A^{\mathsf{T}}A$ je symetrická, a $P^2 = A(A^{\mathsf{T}}A)^{-1}(A^{\mathsf{T}}A)(A^{\mathsf{T}}A)^{-1}A^{\mathsf{T}} = P$. (Pro $V = \{\vec{0}\}$ je $P = 0$ a platí to také.)
@@ -456,4 +456,4 @@ Z kapitoly 11: báze z vlastních vektorů jsou prima. Z kapitoly 12: ortonormá
 > $\lambda^2 - 7\lambda + 6 = 0$: $\lambda_1 = 6$, $\lambda_2 = 1$. Vlastní vektory $(2; 1)$ a $(1; -2)$, kolmé. **$U = \frac{1}{\sqrt{5}}\begin{pmatrix} 2 & 1 \\ 1 & -2 \end{pmatrix}$, $D = \operatorname{diag}(6, 1)$, $A = UDU^{\mathsf{T}}$.** Obě vlastní čísla kladná, $A$ je i pozitivně definitní.
 
 ---
-← [[LAG 20 – Gramova matice, pozitivně definitní matice a metoda nejmenších čtverců|4. 12. 2026 Gramova matice, pozitivně definitní matice a metoda nejmenších čtverců]]
+← [[LAG 20 – Gramova matice, pozitivně definitní matice a metoda nejmenších čtverců|4. 12. 2026 Gramova matice, pozitivně definitní matice a metoda nejmenších čtverců]] · [[LAG 22 – Spektrální rozklad a singulární rozklad|11. 12. 2026 Spektrální rozklad a singulární rozklad]] →

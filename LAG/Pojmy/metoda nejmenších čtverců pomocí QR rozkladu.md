@@ -3,7 +3,7 @@ aliases: ["Rx = Qᵀb", "nejmenší čtverce přes QR"]
 tags: [pojem, LAG]
 predmet: LAG
 prednaska: 21
-zdroj: "věta 12.59 + QR"
+zdroj: "věta 12.61 + QR"
 ---
 
 # metoda nejmenších čtverců pomocí QR rozkladu
@@ -15,4 +15,4 @@ zdroj: "věta 12.59 + QR"
 
 **Formálně:** A ∈ ℝᵐˣⁿ s LN sloupci, A = QR její QR rozklad, b ∈ ℝᵐ ⇒ přibližné řešení Ax = b metodou nejmenších čtverců je jediné řešení soustavy Rx = Qᵀb (z AᵀAx = Aᵀb: RᵀQᵀQRx = RᵀQᵀb, QᵀQ = E, Rᵀ regulární)
 
-**Definice:** [[LAG 21 – QR rozklad, lineární regrese, ortogonální a symetrické matice#^veta-mnc-qr|přednáška 21, 9. 12. 2026]] · normální rovnice: věta 12.59
+**Definice:** [[LAG 21 – QR rozklad, lineární regrese, ortogonální a symetrické matice#^veta-mnc-qr|přednáška 21, 9. 12. 2026]] · normální rovnice: věta 12.61

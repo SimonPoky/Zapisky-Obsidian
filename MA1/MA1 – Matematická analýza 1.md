@@ -10,7 +10,7 @@ tags: [predmet, MA1]
 
 [Handouty ke všem přednáškám (PDF) ↗](https://math.fel.cvut.cz/en/people/velebil/files/b0b01ma1/ma1_handout_all.pdf) · [Stránka předmětu ↗](https://math.fel.cvut.cz/en/people/velebil/teaching/b0b01ma1.html) · [Požadavky ↗](https://math.fel.cvut.cz/en/people/velebil/teaching/b0b01ma1_pozadavky.html) · [Ukázka zkoušky ↗](https://math.fel.cvut.cz/en/people/velebil/files/b0b01ma1/ma1_ukazka_2026.pdf) · [Ukázka testu 1 ↗](https://math.fel.cvut.cz/en/people/velebil/files/b0b01ma1/ma1_pisemka01_ukazka_2026.pdf) · [Ukázka testu 2 ↗](https://math.fel.cvut.cz/en/people/velebil/files/b0b01ma1/ma1_pisemka02_ukazka_2026.pdf)
 
-**Kartičky:** 512 povinných + 172 příkladů · [otevřít aplikaci ↗](https://claude.ai/artifact/3CKfKeuwtwrWiz3FSfSh5B) · [[Archiv přednášek#Kartičky|jak to funguje]]
+**Kartičky:** 538 povinných + 182 příkladů · [otevřít aplikaci ↗](https://claude.ai/artifact/3CKfKeuwtwrWiz3FSfSh5B) · [[Archiv přednášek#Kartičky|jak to funguje]]
 
 ## Přednášky
 
@@ -34,6 +34,7 @@ tags: [predmet, MA1]
 - **26. 11. 2026** [[MA1 18 – Vztah norem, nejlepší aproximace a Sobolevova norma|Vztah norem, nejlepší aproximace a Sobolevova norma]] · ‖f‖₂ ≤ √(b − a) · ‖f‖∞, nejlepší aproximace, chybová funkce, ortogonální projekce, Legendrovy polynomy, trendy dronu, trigonometrický polynom, Fourierovy koeficienty, Čebyševova věta o ekvioscilaci, Remezův algoritmus, Sobolevova norma
 - **2. 12. 2026** [[MA1 19 – Nekonečné řady, nutná podmínka a srovnávací test|Nekonečné řady, nutná podmínka a srovnávací test]] · IIR filtr a impulsní odezva, částečný součet, konvergence a divergence, Σ 1/2ⁿ, Σ 1, Σ (−1)ⁿ, linearita řad, geometrická a teleskopická řada, nutná podmínka konvergence, řady s nezápornými členy, srovnávací test
 - **3. 12. 2026** [[MA1 20 – Srovnání v limitě, integrální test, p-řady, podílový a odmocninový test|Srovnání v limitě, integrální test, p-řady, podílový a odmocninový test]] · Σ 1/√n, srovnávací test v limitním tvaru, integrální test, p-řady, harmonická řada, „stupeň“ zlomku, intrinsické testy, d'Alembertův podílový test, (n!)²4ⁿ/(2n)!, Cauchyův odmocninový test
+- **9. 12. 2026** [[MA1 21 – Kondenzační a Leibnizův test, absolutní konvergence a mocninné řady|Kondenzační a Leibnizův test, absolutní konvergence a mocninné řady]] · 0,999… = 1, Cauchyho kondenzační test, 1/(n ln n), alternující řada, Leibnizův test, odhad chyby, absolutní a neabsolutní konvergence, ∑ sin n/n², záměna pořadí limit, eˣ = ∑ xⁿ/n!, mocninná řada, poloměr konvergence, R = 1/L, krajní body
 
 ## Slovníček pojmů
 
@@ -41,13 +42,17 @@ tags: [predmet, MA1]
 
 - [[Abelova–Ruffiniho věta]] · Pro kořeny polynomu stupně nejvýš 4 existuje vzorec z koeficientů a odmocnin, pro stupeň 5 a víc je dokázáno, že obecně neexistuje.
 - [[absolutní hodnota]] · Vzdálenost od nuly; |x − y| je vzdálenost dvou čísel. Platí trojúhelníková nerovnost.
+- [[absolutní konvergence]] · ∑ |aₙ| konverguje; řada pak konverguje i bez pomoci rušení znamének.
 - [[aditivita integrálu]] · Integrál se sčítá po kouscích: ∫ₐᵛ f = ∫ₐᵘ f + ∫ᵤᵛ f.
 - [[aditivní systém intervalů]] · Dva překrývající se dobré úseky se dají slepit v dobrý úsek.
+- [[alternující řada]] · Řada ∑ (−1)ⁿaₙ s aₙ ≥ 0, znaménka se pravidelně střídají.
 - [[Archimedova vlastnost]] · Krokem libovolné kladné délky dojdeš za libovolné číslo, proto inf{1/n} = 0.
 - [[B-spline filtr]] · Tent ⋆ tent, hladký zvon na [−2; 2].
 - [[box filtr]] · Obdélník s plochou 1, konvoluce s ním je klouzavý průměr.
 - [[Carathéodoryho trik]] · f′(p) existuje ⇔ f(x) − f(p) = f*(x)(x − p) se spojitou f*; pak f′(p) = f*(p).
 - [[částečný součet]] · sₖ = a₀ + ⋯ + aₖ, mezisoučet prvních členů řady.
+- [[Cauchyho kondenzační test]] · Pro nerostoucí aₙ ≥ 0: ∑ aₙ konverguje ⇔ konverguje ∑ 2ᵏa_{2ᵏ}.
+- [[Cauchyho–Hadamardův vzorec]] · Poloměr konvergence R = 1/L pro L = lim ⁿ√|aₙ|; pro L = 0 je R = +∞.
 - [[Cauchyova věta]] · Lagrange pro dvě funkce se společným t: (f(b) − f(a))g′(t) = (g(b) − g(a))f′(t).
 - [[Cauchyův odmocninový test]] · ⁿ√aₙ → C: C < 1 konverguje, C > 1 diverguje, C = 1 nerozhodne; na členy tvaru (…)ⁿ.
 - [[Čebyševova věta o ekvioscilaci]] · Nejlepší polynom stupně ≤ n v sup-normě má chybu, která střídavě dosáhne ±max v n + 2 bodech.
@@ -68,6 +73,7 @@ tags: [predmet, MA1]
 - [[derivace sinu a kosinu]] · (cos x)′ = −sin x a (sin x)′ = cos x, odvozené přes derivaci inverzní funkce.
 - [[derivace v bodě]] · Okamžitá rychlost změny: limita (f(p+h) − f(p))/h, směrnice tečny; musí být reálné číslo.
 - [[derivace vyššího řádu]] · Derivace derivace: f″ = (f′)′, obecně f⁽ᵏ⁾; „alespoň n derivací v p“ = existuje f⁽ⁿ⁾(p).
+- [[desetinný rozvoj]] · 0,a₁a₂… je součet řady ∑ aₙ/10ⁿ; proto 0,999… = 1.
 - [[dolní součet]] · Součet obdélníků pod grafem s výškou minima na každém kousku dělení.
 - [[doplnění na čtverec]] · Kvadratický výraz přepíšeš na (t + něco)² + konstanta.
 - [[dosazení mezí]] · [F]ₐᵇ = F(b) − F(a): dosaď horní mez, dosaď dolní, odečti.
@@ -75,6 +81,7 @@ tags: [predmet, MA1]
 - [[důsledek Rolleovy věty]] · Determinant D(x) se sloupci v a, x, b je na krajích nulový, takže D′(t) = 0; z něj plyne Lagrange i Cauchy.
 - [[Eulerovo číslo]] · Jediné číslo s ln e = 1; leží mezi 2 a 3.
 - [[existence určitého integrálu]] · Pro spojitou f se dolní a horní součty potkají: sup L = inf U = ∫ₐᵇ f.
+- [[exponenciální řada]] · eˣ = ∑ xⁿ/n!, konverguje absolutně pro každé x.
 - [[exponenciální rozdělení]] · Hustota λe^{−λx} pro x ≥ 0: doba čekání se střední hodnotou 1/λ.
 - [[formální zápis substituce]] · t = φ(z), dt = φ′(z) dz: mnemotechnika, kterou ospravedlní věta o substituci.
 - [[Fourierovy koeficienty]] · Amplitudy harmonických cos kt, sin kt v nejlepší L²-aproximaci signálu.
@@ -124,6 +131,7 @@ tags: [predmet, MA1]
 - [[L²-skalární součin]] · ⟨f ∣ g⟩ = ∫ₐᵇ fg: skalární součin funkcí, obdoba součtu součinů složek.
 - [[Lagrangeova věta]] · Někde uvnitř je tečna rovnoběžná se sečnou: (f(b) − f(a))/(b − a) = f′(t).
 - [[Legendrovy polynomy]] · 1, t, ½(3t² − 1), …: navzájem kolmé polynomy na [−1; 1].
+- [[Leibnizův test]] · Alternující řada s nerostoucími aₙ konverguje, právě když aₙ → 0.
 - [[lemma o konvexních funkcích]] · Konvexní f s derivací: tečna pod grafem, lokální minimum je globální, Jensen.
 - [[limita posloupnosti z limity funkce]] · má-li f(x) limitu pro x → +∞, má stejnou limitu i posloupnost f(n)
 - [[limita posunuté posloupnosti]] · vynecháním prvních N členů se limita nezmění
@@ -144,8 +152,10 @@ tags: [predmet, MA1]
 - [[metoda neurčitých koeficientů]] · Napíšeš tvar rozkladu s neznámými A, B, …, vynásobíš jmenovatelem a porovnáš koeficienty u stejných mocnin (nebo dosadíš kořeny jmenovatele).
 - [[metoda per partes]] · ∫ f′g = [fg]ₐᵇ − ∫ fg′: otočené pravidlo pro derivaci součinu.
 - [[minimum]] · Dolní odhad, který sám leží v množině. Každá neprázdná podmnožina ℕ ho má.
+- [[mocninná řada]] · ∑ aₙ(x − p)ⁿ, „polynom nekonečného stupně“ se středem p.
 - [[následník]] · Další číslo v řadě: succ(n) = n ∪ {n}, tedy n + 1.
 - [[násobnost kořene]] · Kolikrát lze z polynomu vytknout závorku (x − p).
+- [[neabsolutní konvergence]] · ∑ aₙ konverguje, ∑ |aₙ| ne; např. ∑ (−1)ⁿ/n.
 - [[nejlepší aproximace funkce]] · f* z podprostoru W s nejmenší vzdáleností ‖f − f*‖ v dané normě.
 - [[neklesající funkce]] · x₁ < x₂ ⇒ f(x₁) ≤ f(x₂); rovné úseky povolené. Nerostoucí obráceně, monotónní = jedno z toho.
 - [[neklesající posloupnost]] · Členy se nezmenšují; limita je vždy supremum (i +∞).
@@ -177,6 +187,7 @@ tags: [predmet, MA1]
 - [[per partes se zacyklením]] · U exponenciála krát sin/cos dají dvě per partes zase původní integrál I; vznikne rovnice I = (známé) − I a z ní se I vyjádří.
 - [[podmnožina]] · A ⊆ B: všechno z A je i v B. Prázdná množina je podmnožinou čehokoliv.
 - [[podposloupnost]] · Výběr nekonečně mnoha členů ve stejném pořadí; má stejnou limitu jako celá posloupnost.
+- [[poloměr konvergence]] · Uvnitř (p − R; p + R) mocninná řada konverguje absolutně, venku diverguje, krajní body zvlášť.
 - [[posloupnost]] · Funkce na nekonečné podmnožině ℕ, píše se aₙ. Pro limitu rozhoduje jen „ocas“.
 - [[potenční množina]] · Katalog všech výběrů z U; pro 3 prvky 2³ = 8 podmnožin.
 - [[pozitivní kužel]] · Kladná čísla ℝ⁺, ze kterých se vyrobí nerovnost: r < s ⇔ s − r ∈ ℝ⁺.
@@ -233,6 +244,7 @@ tags: [predmet, MA1]
 - [[trigonometrický polynom]] · a₀ + Σ (aₖ cos kt + bₖ sin kt): součet čistých tónů do frekvence n.
 - [[určitý integrál]] · Číslo ∫ᵤᵛ f zavedené dvěma axiomy, aditivitou a omezeností; plocha se znaménkem.
 - [[uspořádaná množina]] · Množina s pravidlem „kdo je pod kým“: reflexivní, tranzitivní, antisymetrické.
+- [[věta o absolutní konvergenci]] · Z konvergence ∑ |aₙ| plyne konvergence ∑ aₙ, obráceně ne.
 - [[věta o aritmetice derivací]] · (rf + sg)′ = rf′ + sg′, (fg)′ = f′g + fg′, (f/g)′ = (f′g − fg′)/g².
 - [[věta o aritmetice limit]] · Limita součtu, součinu, podílu je součet, součin, podíl limit, pokud to v ℝ* dává smysl.
 - [[věta o aritmetice spojitých funkcí]] · Součet, součin, |f| i podíl (jmenovatel ≠ 0) spojitých funkcí jsou spojité.
@@ -274,7 +286,9 @@ tags: [predmet, MA1]
 - [[vyhlazení signálu]] · Klouzavý průměr přes okno kolem x.
 - [[vzdálenost dvou funkcí]] · ‖f − g‖, v sup-normě největší svislá mezera.
 - [[základní věta algebry]] · V komplexních číslech jde každý nekonstantní polynom rozložit na lineární závorky; polynom stupně n má přesně n kořenů, když se počítají s násobností.
+- [[základní věta o mocninných řadách]] · Existuje R: pro |x − p| < R absolutní konvergence, pro > R divergence, pro = R nevíme.
 - [[základní věta o Taylorově polynomu]] · Chyba Tₙ(f, p) jde k 0 rychleji než (x − p)ⁿ a derivace v p do řádu n se shodují s f.
+- [[záměna pořadí limit]] · Dvě limity obecně nejde prohodit: n/(n + m) dá 0, nebo 1 podle pořadí.
 
 ## Jak se předmět hodnotí
 

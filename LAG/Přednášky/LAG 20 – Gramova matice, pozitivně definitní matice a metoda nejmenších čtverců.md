@@ -2,7 +2,7 @@
 predmet: LAG
 prednaska: 20
 datum: 2026-12-04
-zdroj: "notes.pdf, kap. 12.4–12.5, pozn. 12.40–12.59"
+zdroj: "notes.pdf, kap. 12.4–12.5, pozn. 12.40–12.61"
 tags: [prednaska, LAG]
 ---
 
@@ -286,7 +286,7 @@ Je-li $(\vec{v}_1, \dots, \vec{v}_k)$ báze $V \le \mathbb{R}^n$ a součin stand
 
 Chceme změřit $n$ veličin $x_1, \dots, x_n$, které nejde měřit přímo; měříme jiné veličiny, které na nich závisí lineárně. Na jednoznačné řešení stačí $n$ rovnic, ale kvůli přesnosti měříme víckrát: vznikne soustava $A\vec{x} = \vec{b}$ s $m > n$ rovnicemi. Měření jsou zatížená chybou, takže soustava skoro jistě nemá žádné přesné řešení. Cíl proto zeslabíme: hledáme $\vec{x}$, pro které jsou levé strany co nejblíž pravým, tj. $\Vert A\vec{x} - \vec{b}\Vert$ je minimální ([[střední kvadratická odchylka]] je nejmenší).
 
-> [!definice] Definice · def. 12.58
+> [!definice] Definice · def. 12.60
 > Buďte $A \in \mathbb{R}^{m \times n}$, $\vec{b} \in \mathbb{R}^m$. Vektor $\vec{x} \in \mathbb{R}^n$ je **přibližné řešení soustavy $A\vec{x} = \vec{b}$ metodou nejmenších čtverců**, jestliže minimalizuje hodnotu $\Vert A\vec{x} - \vec{b}\Vert$, kde $\Vert\cdot\Vert$ je [[norma indukovaná skalárním součinem|norma]] ze standardního skalárního součinu v $\mathbb{R}^m$.
 
 ^def-mnc
@@ -299,7 +299,7 @@ Chceme změřit $n$ veličin $x_1, \dots, x_n$, které nejde měřit přímo; m�
 
 Vektory $A\vec{x}$ tvoří [[obraz lineárního zobrazení|obraz]] $\operatorname{im}A = \operatorname{span}\{\vec{a}_1, \dots, \vec{a}_n\}$ (sloupce $A$). Hledáme tedy bod $\operatorname{im}A$ nejbližší k $\vec{b}$, a to je podle [[věta o projekci jako nejlepší aproximaci|věty 12.33]] ortogonální projekce $\vec{b}$ do $\operatorname{im}A$. Spočítat ji umíme větou 12.53.
 
-> [!veta] Věta (normální rovnice) · věta 12.59
+> [!veta] Věta (normální rovnice) · věta 12.61
 > Buďte ==$A \in \mathbb{R}^{m \times n}$, $\vec{b} \in \mathbb{R}^m$==. Pak $\vec{x} \in \mathbb{R}^n$ je **přibližné řešení soustavy $A\vec{x} = \vec{b}$ metodou nejmenších čtverců, právě když je přesným řešením soustavy**
 > $$
 > A^{\mathsf{T}}A\vec{x} = A^{\mathsf{T}}\vec{b}.

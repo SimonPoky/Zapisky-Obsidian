@@ -3,7 +3,7 @@ aliases: ["P² = P = Pᵀ", "idempotentní symetrická matice"]
 tags: [pojem, LAG]
 predmet: LAG
 prednaska: 21
-zdroj: "cvičení 13.15"
+zdroj: "věta 12.58"
 ---
 
 # charakterizace matice ortogonální projekce
@@ -15,4 +15,4 @@ zdroj: "cvičení 13.15"
 
 **Formálně:** P ∈ ℝⁿˣⁿ, standardní skalární součin: P je matice ortogonální projekce na nějaký podprostor V ≤ ℝⁿ ⟺ P² = P = Pᵀ; pak V = im P
 
-**Definice:** [[LAG 21 – QR rozklad, lineární regrese, ortogonální a symetrické matice#^veta-charakterizace-projekce|přednáška 21, 9. 12. 2026]] · cvičení 13.15
+**Definice:** [[LAG 21 – QR rozklad, lineární regrese, ortogonální a symetrické matice#^veta-charakterizace-projekce|přednáška 21, 9. 12. 2026]] · věta 12.58

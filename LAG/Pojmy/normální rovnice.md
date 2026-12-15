@@ -3,7 +3,7 @@ aliases: ["normálních rovnic", "AᵀAx = Aᵀb"]
 tags: [pojem, LAG]
 predmet: LAG
 prednaska: 20
-zdroj: "věta 12.59"
+zdroj: "věta 12.61"
 ---
 
 # normální rovnice
@@ -15,4 +15,4 @@ zdroj: "věta 12.59"
 
 **Formálně:** A ∈ ℝᵐˣⁿ, b ∈ ℝᵐ ⇒ (x ∈ ℝⁿ je přibližné řešení Ax = b metodou nejmenších čtverců ⟺ AᵀAx = Aᵀb); řešení je jediné ⟺ sloupce A jsou LN
 
-**Definice:** [[LAG 20 – Gramova matice, pozitivně definitní matice a metoda nejmenších čtverců#^veta-normalni-rovnice|přednáška 20, 4. 12. 2026]] · věta 12.59
+**Definice:** [[LAG 20 – Gramova matice, pozitivně definitní matice a metoda nejmenších čtverců#^veta-normalni-rovnice|přednáška 20, 4. 12. 2026]] · věta 12.61

@@ -3,7 +3,7 @@ aliases: ["metoda nejmenších čtverců", "metodou nejmenších čtverců", "MN
 tags: [pojem, LAG]
 predmet: LAG
 prednaska: 20
-zdroj: "def. 12.58"
+zdroj: "def. 12.60"
 ---
 
 # přibližné řešení metodou nejmenších čtverců
@@ -15,4 +15,4 @@ zdroj: "def. 12.58"
 
 **Formálně:** Buďte A ∈ ℝᵐˣⁿ, b ∈ ℝᵐ. Vektor x ∈ ℝⁿ je přibližné řešení soustavy Ax = b metodou nejmenších čtverců, jestliže minimalizuje ‖Ax − b‖ (norma ze standardního skalárního součinu v ℝᵐ)
 
-**Definice:** [[LAG 20 – Gramova matice, pozitivně definitní matice a metoda nejmenších čtverců#^def-mnc|přednáška 20, 4. 12. 2026]] · def. 12.58
+**Definice:** [[LAG 20 – Gramova matice, pozitivně definitní matice a metoda nejmenších čtverců#^def-mnc|přednáška 20, 4. 12. 2026]] · def. 12.60

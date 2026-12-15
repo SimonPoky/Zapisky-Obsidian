@@ -418,12 +418,6 @@ Kousek pláště je „pruh“: obvod kruhu $2\pi f$ krát šikmá délka kousku
 > [!karta|21]- Dokažte nebo vyvraťte: Ať $f$ je spojitá na $[1; +\infty)$ a $\lim_{x \to +\infty} f(x) = 0$. Potom $\int_1^{+\infty} f$ konverguje.
 > **Tvrzení neplatí.** Protipříklad $f(t) = \frac{1}{t}$: je spojitá na $[1; +\infty)$ s limitou 0, ale $\int_1^x \frac{\mathrm{d}t}{t} = \ln x \to +\infty$, takže integrál diverguje.
 
-> [!karta|22]- Dokažte nebo vyvraťte: Ať $f$ je definovaná na $[0; 2]$, $f(0) = 0$, $f(2) = 4$ a $f$ nenabývá hodnoty 1. Potom $f$ nemá na $[0; 2]$ primitivní funkci.
-> **Tvrzení platí.** Kdyby $F$ byla primitivní k $f$ na $[0; 2]$, měla by $f$ podle **Darbouxovy věty** Darbouxovu vlastnost: každé $r$ mezi $f(0) = 0$ a $f(2) = 4$, tedy i $r = 1$, by nabývala. To je spor s předpokladem.
-
-> [!karta|29]- Dokažte nebo vyvraťte: Ať $f \geq 0$ je spojitá se spojitou derivací na $[1; +\infty)$ a těleso vzniklé rotací grafu $f$ kolem osy $x$ má konečný objem. Potom má i konečný plášť.
-> **Tvrzení neplatí.** Protipříklad $f(t) = \frac{1}{t}$: $V = \int_1^{+\infty}\frac{\pi}{t^2} = \pi$, ale $S = \int_1^{+\infty}\frac{2\pi}{t}\sqrt{1 + t^{-4}} \geq \int_1^{+\infty}\frac{2\pi}{t} = +\infty$.
-
 ### Příklady na procvičení
 
 > [!priklad|12]- Spočítej $\int_0^1 \frac{\mathrm{d}t}{\sqrt{t}}$, nebo rozhodni, že diverguje.
@@ -465,6 +459,12 @@ Kousek pláště je „pruh“: obvod kruhu $2\pi f$ krát šikmá délka kousku
 
 > [!priklad|30]- Spočítejte obsah pláště tělesa, které vznikne rotací grafu $f(x) = x^3$ na $[0; 1]$ kolem osy $x$.
 > $S = 2\pi\int_0^1 t^3\sqrt{1 + 9t^4}\,\mathrm{d}t$, substituce $u = 1 + 9t^4$, $\mathrm{d}u = 36t^3\,\mathrm{d}t$: $S = \frac{2\pi}{36}\int_1^{10}\sqrt{u}\,\mathrm{d}u = \frac{\pi}{18} \cdot \frac{2}{3}\left(10\sqrt{10} - 1\right) = $ **$\frac{\pi}{27}\left(10\sqrt{10} - 1\right) \approx 3{,}56$**.
+
+> [!priklad|22]- Dokažte nebo vyvraťte: Ať $f$ je definovaná na $[0; 2]$, $f(0) = 0$, $f(2) = 4$ a $f$ nenabývá hodnoty 1. Potom $f$ nemá na $[0; 2]$ primitivní funkci.
+> **Tvrzení platí.** Kdyby $F$ byla primitivní k $f$ na $[0; 2]$, měla by $f$ podle **Darbouxovy věty** Darbouxovu vlastnost: každé $r$ mezi $f(0) = 0$ a $f(2) = 4$, tedy i $r = 1$, by nabývala. To je spor s předpokladem.
+
+> [!priklad|29]- Dokažte nebo vyvraťte: Ať $f \geq 0$ je spojitá se spojitou derivací na $[1; +\infty)$ a těleso vzniklé rotací grafu $f$ kolem osy $x$ má konečný objem. Potom má i konečný plášť.
+> **Tvrzení neplatí.** Protipříklad $f(t) = \frac{1}{t}$: $V = \int_1^{+\infty}\frac{\pi}{t^2} = \pi$, ale $S = \int_1^{+\infty}\frac{2\pi}{t}\sqrt{1 + t^{-4}} \geq \int_1^{+\infty}\frac{2\pi}{t} = +\infty$.
 
 ---
 ← [[MA1 13 – Racionální funkce a typické integrály|5. 11. 2026 Racionální funkce a typické integrály]] · [[MA1 15 – Momenty, střední hodnota, sinus, kosinus a logaritmus|18. 11. 2026 Momenty, střední hodnota, sinus, kosinus a logaritmus]] →

@@ -13,13 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MA1/Přednášky/MA1 11 – Lemma o konvexních funkcích a axiomatický integrál.md",
+                "file": "MA1/Pojmy/Darbouxova věta.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "MA1 11 – Lemma o konvexních funkcích a axiomatický integrál"
+              "title": "Darbouxova věta"
             }
           }
         ]
@@ -56,7 +56,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "fundament",
+                "query": "primitivní funkce",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -191,12 +191,14 @@
       "bases:Create new base": false
     }
   },
-  "active": "d70f69f7743dabdf",
+  "active": "d93b205e3cd8f61d",
   "lastOpenFiles": [
+    "LGR/Přednášky/LGR 15 – Minimální kostra, reprezentace grafu a eulerovské grafy.md",
+    "LGR/Pojmy/Borůvkův–Kruskalův algoritmus.md",
+    "MA1/Přednášky/MA1 11 – Lemma o konvexních funkcích a axiomatický integrál.md",
     "MA1/Pojmy/fundamentální věta kalkulu.md",
     "MA1/Přednášky/MA1 12 – Linearita, per partes a substituce v integrálu.md",
     "MA1/Pojmy/dosazení mezí.md",
-    "LGR/Přednášky/LGR 15 – Minimální kostra, reprezentace grafu a eulerovské grafy.md",
     "LAG/Přednášky/LAG 19 – Ortogonální báze, ortogonální projekce a Gramův–Schmidtův proces.md",
     "LAG/Přednášky/LAG 13 – Inverzní matice eliminací, transpozice a grupy.md",
     "LAG/Pojmy/grupa.md",
@@ -217,8 +219,6 @@
     "MA1/Pojmy/první moment.md",
     "MA1/Pojmy/logaritmus součinu.md",
     "MA1/Pojmy/kosinus.md",
-    "MA1/Pojmy/hustota rozdělení pravděpodobnosti.md",
-    "MA1/Pojmy/funkce P(z).md",
     "MA1/Obrázky/ma115-vysec.png",
     "MA1/Obrázky/ma115-tezisko.png",
     "MA1/Obrázky/ma115-prumer.png",

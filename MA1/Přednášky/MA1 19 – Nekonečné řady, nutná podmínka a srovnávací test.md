@@ -263,10 +263,8 @@ Používá se v **kontrapozici**: je-li $\lim a_n \ne 0$, tedy buď $\lim a_n$ n
 > [!karta|14]- Kdy je IIR filtr $y_k = bx_k + ay_{k-1}$ stabilní a proč?
 > Impulsní odezva je $y_k = a^{k-1}b$, tedy $\sum\vert y_k\vert = \vert b\vert\sum\vert a\vert^{k-1}$ je **geometrická řada**: pro $b \ne 0$ je konečná, **právě když $\vert a\vert < 1$**.
 
-> [!karta|22]- Vyslovte přesně srovnávací test se všemi předpoklady.
-> Ať $\sum_{n=0}^{+\infty} a_n$ a $\sum_{n=0}^{+\infty} b_n$ jsou **řady s nezápornými členy** a ať **$a_n \le b_n$ pro všechna $n$**. Potom:
-> 1. jestliže $\sum b_n$ **konverguje**, pak $\sum a_n$ **konverguje**;
-> 2. jestliže $\sum a_n$ **diverguje**, pak $\sum b_n$ **diverguje**.
+> [!karta|22]- Proč srovnávací test vyžaduje řady s nezápornými členy? Uveď protipříklad, kde $a_n \le b_n$ a $\sum b_n$ konverguje, ale $\sum a_n$ ne.
+> Bez nezápornosti nerovnost $a_n \le b_n$ omezuje $a_n$ jen **shora**, ne zdola. Protipříklad: **$a_n = -1$, $b_n = \frac{1}{n^2}$**: $a_n \le b_n$, $\sum b_n$ konverguje, ale $\sum a_n = -\infty$ **diverguje**. U nezáporných členů jsou částečné součty $\sum a_n$ neklesající a shora omezené součtem $\sum b_n$, proto konvergují.
 
 > [!karta|23]- Dokažte nebo vyvraťte: je-li $\lim a_n = 0$, pak $\sum a_n$ konverguje.
 > **Tvrzení neplatí.** Protipříklad $a_n = \frac{1}{\sqrt{n + 1} + \sqrt{n}}$, $n \ge 0$: jmenovatel jde k $+\infty$, takže $\lim a_n = 0$. Rozšířením $a_n = \frac{\sqrt{n + 1} - \sqrt{n}}{(n + 1) - n} = \sqrt{n + 1} - \sqrt{n}$, řada je **teleskopická** a $s_k = \sum_{n=0}^{k}(\sqrt{n + 1} - \sqrt{n}) = \sqrt{k + 1} \to +\infty$. Řada tedy **diverguje**. (Nutná podmínka je jen nutná, ne postačující.)
