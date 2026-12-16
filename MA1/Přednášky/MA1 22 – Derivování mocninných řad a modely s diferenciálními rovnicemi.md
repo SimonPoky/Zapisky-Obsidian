@@ -331,4 +331,4 @@ Intenzitu vztahu Romea k Julii v čase $t$ označíme $R(t)$, Julie k Romeovi $J
 > $\dot y = -2\sin 2t$, $\ddot y = -4\cos 2t = -4y$, $y(0) = 1$, $\dot y(0) = 0$. **Je to řešení.** Pro $m = 1$, $k = 4$ bez tlumení a buzení závaží **kmitá navždy s amplitudou $1$ a periodou $\pi$**.
 
 ---
-← [[MA1 21 – Kondenzační a Leibnizův test, absolutní konvergence a mocninné řady|9. 12. 2026 Kondenzační a Leibnizův test, absolutní konvergence a mocninné řady]]
+← [[MA1 21 – Kondenzační a Leibnizův test, absolutní konvergence a mocninné řady|9. 12. 2026 Kondenzační a Leibnizův test, absolutní konvergence a mocninné řady]] · [[MA1 23 – Lineární diferenciální rovnice 1. řádu a variace konstant|16. 12. 2026 Lineární diferenciální rovnice 1. řádu a variace konstant]] →

@@ -10,7 +10,7 @@ tags: [predmet, MA1]
 
 [Handouty ke všem přednáškám (PDF) ↗](https://math.fel.cvut.cz/en/people/velebil/files/b0b01ma1/ma1_handout_all.pdf) · [Stránka předmětu ↗](https://math.fel.cvut.cz/en/people/velebil/teaching/b0b01ma1.html) · [Požadavky ↗](https://math.fel.cvut.cz/en/people/velebil/teaching/b0b01ma1_pozadavky.html) · [Ukázka zkoušky ↗](https://math.fel.cvut.cz/en/people/velebil/files/b0b01ma1/ma1_ukazka_2026.pdf) · [Ukázka testu 1 ↗](https://math.fel.cvut.cz/en/people/velebil/files/b0b01ma1/ma1_pisemka01_ukazka_2026.pdf) · [Ukázka testu 2 ↗](https://math.fel.cvut.cz/en/people/velebil/files/b0b01ma1/ma1_pisemka02_ukazka_2026.pdf)
 
-**Kartičky:** 558 povinných + 190 příkladů · [otevřít aplikaci ↗](https://claude.ai/artifact/3CKfKeuwtwrWiz3FSfSh5B) · [[Archiv přednášek#Kartičky|jak to funguje]]
+**Kartičky:** 579 povinných + 198 příkladů · [otevřít aplikaci ↗](https://claude.ai/artifact/3CKfKeuwtwrWiz3FSfSh5B) · [[Archiv přednášek#Kartičky|jak to funguje]]
 
 ## Přednášky
 
@@ -36,6 +36,7 @@ tags: [predmet, MA1]
 - **3. 12. 2026** [[MA1 20 – Srovnání v limitě, integrální test, p-řady, podílový a odmocninový test|Srovnání v limitě, integrální test, p-řady, podílový a odmocninový test]] · Σ 1/√n, srovnávací test v limitním tvaru, integrální test, p-řady, harmonická řada, „stupeň“ zlomku, intrinsické testy, d'Alembertův podílový test, (n!)²4ⁿ/(2n)!, Cauchyův odmocninový test
 - **9. 12. 2026** [[MA1 21 – Kondenzační a Leibnizův test, absolutní konvergence a mocninné řady|Kondenzační a Leibnizův test, absolutní konvergence a mocninné řady]] · 0,999… = 1, Cauchyho kondenzační test, 1/(n ln n), alternující řada, Leibnizův test, odhad chyby, absolutní a neabsolutní konvergence, ∑ sin n/n², záměna pořadí limit, eˣ = ∑ xⁿ/n!, mocninná řada, poloměr konvergence, R = 1/L, krajní body
 - **10. 12. 2026** [[MA1 22 – Derivování mocninných řad a modely s diferenciálními rovnicemi|Derivování mocninných řad a modely s diferenciálními rovnicemi]] · derivování a integrování mocninných řad, f″ + f = 0 řadou, řada pro cos x, diferenciální rovnice, model prokrastinace, panic point, Newtonův zákon ochlazování, káva na 58 °C, závaží na pružině, Alice a Bob, Romeo a Julie maticově
+- **16. 12. 2026** [[MA1 23 – Lineární diferenciální rovnice 1. řádu a variace konstant|Lineární diferenciální rovnice 1. řádu a variace konstant]] · ẋ = ax + b, počáteční podmínka, jednoznačnost pro ẋ = ax, vzorec s ∫ e^(a(t−s))b(s) ds, D(x) = b a p + ker D, partikulární řešení, variace konstant, Tiletamin a poločas, padák a terminální rychlost, rovnice řádu n, ẋ = Ax + b
 
 ## Slovníček pojmů
 
@@ -81,6 +82,7 @@ tags: [predmet, MA1]
 - [[dosazení mezí]] · [F]ₐᵇ = F(b) − F(a): dosaď horní mez, dosaď dolní, odečti.
 - [[důležitá limita sinu]] · lim sin h / h = sin′(0) = 1, spočítané bez l'Hospitala.
 - [[důsledek Rolleovy věty]] · Determinant D(x) se sloupci v a, x, b je na krajích nulový, takže D′(t) = 0; z něj plyne Lagrange i Cauchy.
+- [[eliminační konstanta]] · k v Ċ = −kC: koncentrace klesá exponenciálně, k = ln 2 / T½ (rozměr 1/čas).
 - [[Eulerovo číslo]] · Jediné číslo s ln e = 1; leží mezi 2 a 3.
 - [[existence určitého integrálu]] · Pro spojitou f se dolní a horní součty potkají: sup L = inf U = ∫ₐᵇ f.
 - [[exponenciální řada]] · eˣ = ∑ xⁿ/n!, konverguje absolutně pro každé x.
@@ -143,6 +145,8 @@ tags: [predmet, MA1]
 - [[linearita řad]] · ∑ (raₙ + sbₙ) = rA + sB, pokud nevznikne ∞ − ∞.
 - [[linearita určitého integrálu]] · ∫(rf + sg) = r∫f + s∫g; na součin funkcí neplatí.
 - [[lineární aproximace]] · Tečna jako náhrada funkce: f(x) ≈ f(p) + f′(p)(x − p), chyba je zanedbatelná vůči x − p.
+- [[lineární diferenciální rovnice 1. řádu]] · ẋ = a·x + b(t) s konstantním a a spojitou b; x(t₀) = c je počáteční podmínka.
+- [[lineární diferenciální rovnice řádu n]] · aₙx⁽ⁿ⁾ + … + a₀x = b s konstantními koeficienty; n počátečních podmínek, řešení p + ker D.
 - [[logaritmus součinu]] · ln(x₁x₂) = ln x₁ + ln x₂; dokáže se přes stejnou derivaci 1/x.
 - [[lokální extrém]] · Lokální minimum nebo lokální maximum: v blízkém okolí bodu je funkce nejníž nebo nejvýš.
 - [[lokální extrém ze změny monotonie]] · Z klesání do růstu je dno, z růstu do klesání vrchol; bez změny znaménka f′ extrém není.
@@ -191,6 +195,7 @@ tags: [predmet, MA1]
 - [[p-řada]] · ∑ 1/nᵖ, měřítko pro srovnávání řad.
 - [[panic point]] · Čas, kdy práce W dosáhne kapacity V_max; t_panic = T₁ + α − (T₁ − T₀ + α)e^(−V_max/K).
 - [[parciální zlomek]] · Nejjednodušší kostka racionálních funkcí: ve jmenovateli mocnina jednoho ireducibilního polynomu, v čitateli konstanta (u lineárního) nebo lineární výraz (u kvadratického).
+- [[partikulární řešení]] · Jedno libovolné konkrétní řešení D(x) = b; ostatní se od něj liší o prvky jádra.
 - [[per partes se zacyklením]] · U exponenciála krát sin/cos dají dvě per partes zase původní integrál I; vznikne rovnice I = (známé) − I a z ní se I vyjádří.
 - [[podmnožina]] · A ⊆ B: všechno z A je i v B. Prázdná množina je podmnožinou čehokoliv.
 - [[podposloupnost]] · Výběr nekonečně mnoha členů ve stejném pořadí; má stejnou limitu jako celá posloupnost.
@@ -198,6 +203,7 @@ tags: [predmet, MA1]
 - [[posloupnost]] · Funkce na nekonečné podmnožině ℕ, píše se aₙ. Pro limitu rozhoduje jen „ocas“.
 - [[potenční množina]] · Katalog všech výběrů z U; pro 3 prvky 2³ = 8 podmnožin.
 - [[pozitivní kužel]] · Kladná čísla ℝ⁺, ze kterých se vyrobí nerovnost: r < s ⇔ s − r ∈ ℝ⁺.
+- [[převod na soustavu 1. řádu]] · Rovnici řádu n zapíšeš jako ẋ = Ax + b pro stav (x, ẋ, …); vzorec řešení vypadá jako u 1. řádu.
 - [[primitivní funkce]] · G s G′ = f na [a; b]; „derivace pozpátku“, jsou jich nekonečně mnoho.
 - [[primitivní funkce s předepsanou hodnotou]] · S podmínkou G(x₀) = y₀ existuje právě jedna primitivní funkce.
 - [[primitivní funkce se liší o konstantu]] · Dvě primitivní funkce k téže f: F₁ = F₂ + c.
@@ -248,10 +254,12 @@ tags: [predmet, MA1]
 - [[tečna]] · Limitní poloha sečen v bodě [p; f(p)]: y = f(p) + f′(p)(x − p).
 - [[teleskopická řada]] · Členy bₙ − bₙ₊₁, vnitřní se zruší: sₖ = b₀ − bₖ₊₁.
 - [[tent filtr]] · Stříška 1 − |x| = box½ ⋆ box½.
+- [[terminální rychlost]] · Ustálená rychlost pádu s padákem: kv = mg, tedy v = gm/k.
 - [[těžiště]] · Bod, kde tyč s hustotou f podepřeš: moment lomeno celková hmotnost.
 - [[trigonometrický polynom]] · a₀ + Σ (aₖ cos kt + bₖ sin kt): součet čistých tónů do frekvence n.
 - [[určitý integrál]] · Číslo ∫ᵤᵛ f zavedené dvěma axiomy, aditivitou a omezeností; plocha se znaménkem.
 - [[uspořádaná množina]] · Množina s pravidlem „kdo je pod kým“: reflexivní, tranzitivní, antisymetrické.
+- [[variace konstant]] · V řešení e^(a(t−t₀))·c nahradíš c funkcí c(t); zbude ċ = e^(−a(t−t₀))b(t) k integraci.
 - [[věta o absolutní konvergenci]] · Z konvergence ∑ |aₙ| plyne konvergence ∑ aₙ, obráceně ne.
 - [[věta o aritmetice derivací]] · (rf + sg)′ = rf′ + sg′, (fg)′ = f′g + fg′, (f/g)′ = (f′g − fg′)/g².
 - [[věta o aritmetice limit]] · Limita součtu, součinu, podílu je součet, součin, podíl limit, pokud to v ℝ* dává smysl.
@@ -277,12 +285,15 @@ tags: [predmet, MA1]
 - [[věta o omezenosti funkce s vlastní limitou]] · Vlastní limita ⇒ funkce je ve směru omezená.
 - [[věta o omezenosti spojité funkce]] · BT: spojitá funkce na [a; b] je omezená.
 - [[věta o pevném bodě]] · Spojitá f: [a; b] → [a; b] má bod s f(t) = t.
+- [[věta o řešení lineární rovnice 1. řádu]] · u(t) = e^(a(t−t₀))c + ∫_{t₀}^t e^(a(t−s))b(s) ds je jediné řešení ẋ = ax + b, x(t₀) = c.
+- [[věta o řešení rovnice ẋ = ax]] · ẋ = ax, x(t₀) = c má jediné řešení e^(a(t−t₀))·c.
 - [[věta o rovnosti ve směru]] · Funkce, které se ve směru shodují, mají stejnou limitu.
 - [[věta o sevření]] · Funkce sevřená mezi dvěma se stejnou limitou L má limitu L taky (dva policajti).
 - [[věta o součinu nulové a omezené funkce]] · Nula krát omezená je nula.
 - [[věta o spojitosti funkce s derivací]] · Derivace v p ⇒ spojitost v p; obráceně ne (|x| v nule).
 - [[věta o spojitosti inverzní funkce]] · Spojitá f na [a; b] má inverzi ⇔ je ryze monotónní; inverze je pak spojitá.
 - [[věta o spojitosti složené funkce]] · f spojitá v p a g spojitá v f(p) ⇒ g ∘ f spojitá v p. Jednostranně neplatí.
+- [[věta o struktuře řešení lineární diferenciální rovnice]] · ẋ − ax = b je D(x) = b pro lineární D: řešení = partikulární + ker D, ker D = span(e^(a(t−t₀))).
 - [[věta o substituci]] · Limita f(φ(x)) je lim f, když φ míří do cíle a na kusu směru do něj nedopadne.
 - [[věta o substituci v určitém integrálu]] · ∫_{φ(a)}^{φ(b)} f(t) dt = ∫ₐᵇ f(φ(z))φ′(z) dz: otočená Chain Rule.
 - [[věta o sup-normě a skalárním součinu]] · Sup-norma nevzniká z žádného skalárního součinu: f = 1, g = t dá 5 ≠ 4.
