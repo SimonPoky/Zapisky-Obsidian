@@ -10,7 +10,7 @@ Studijní poznámky z přednášek (KyR, FEL ČVUT, ZS 2026/27), ověřené podl
 
 - [[LAG – Lineární algebra]] · 22 přednášek · 276 pojmů · 575 kartiček + 193 příkladů
 - [[LGR – Logika a grafy]] · 15 přednášek · 203 pojmů · 402 kartiček + 135 příkladů
-- [[MA1 – Matematická analýza 1]] · 21 přednášek · 249 pojmů · 538 kartiček + 182 příkladů
+- [[MA1 – Matematická analýza 1]] · 22 přednášek · 258 pojmů · 558 kartiček + 190 příkladů
 
 ## Jak číst poznámky
 

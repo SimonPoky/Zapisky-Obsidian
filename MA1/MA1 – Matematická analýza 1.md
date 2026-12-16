@@ -10,7 +10,7 @@ tags: [predmet, MA1]
 
 [Handouty ke všem přednáškám (PDF) ↗](https://math.fel.cvut.cz/en/people/velebil/files/b0b01ma1/ma1_handout_all.pdf) · [Stránka předmětu ↗](https://math.fel.cvut.cz/en/people/velebil/teaching/b0b01ma1.html) · [Požadavky ↗](https://math.fel.cvut.cz/en/people/velebil/teaching/b0b01ma1_pozadavky.html) · [Ukázka zkoušky ↗](https://math.fel.cvut.cz/en/people/velebil/files/b0b01ma1/ma1_ukazka_2026.pdf) · [Ukázka testu 1 ↗](https://math.fel.cvut.cz/en/people/velebil/files/b0b01ma1/ma1_pisemka01_ukazka_2026.pdf) · [Ukázka testu 2 ↗](https://math.fel.cvut.cz/en/people/velebil/files/b0b01ma1/ma1_pisemka02_ukazka_2026.pdf)
 
-**Kartičky:** 538 povinných + 182 příkladů · [otevřít aplikaci ↗](https://claude.ai/artifact/3CKfKeuwtwrWiz3FSfSh5B) · [[Archiv přednášek#Kartičky|jak to funguje]]
+**Kartičky:** 558 povinných + 190 příkladů · [otevřít aplikaci ↗](https://claude.ai/artifact/3CKfKeuwtwrWiz3FSfSh5B) · [[Archiv přednášek#Kartičky|jak to funguje]]
 
 ## Přednášky
 
@@ -35,6 +35,7 @@ tags: [predmet, MA1]
 - **2. 12. 2026** [[MA1 19 – Nekonečné řady, nutná podmínka a srovnávací test|Nekonečné řady, nutná podmínka a srovnávací test]] · IIR filtr a impulsní odezva, částečný součet, konvergence a divergence, Σ 1/2ⁿ, Σ 1, Σ (−1)ⁿ, linearita řad, geometrická a teleskopická řada, nutná podmínka konvergence, řady s nezápornými členy, srovnávací test
 - **3. 12. 2026** [[MA1 20 – Srovnání v limitě, integrální test, p-řady, podílový a odmocninový test|Srovnání v limitě, integrální test, p-řady, podílový a odmocninový test]] · Σ 1/√n, srovnávací test v limitním tvaru, integrální test, p-řady, harmonická řada, „stupeň“ zlomku, intrinsické testy, d'Alembertův podílový test, (n!)²4ⁿ/(2n)!, Cauchyův odmocninový test
 - **9. 12. 2026** [[MA1 21 – Kondenzační a Leibnizův test, absolutní konvergence a mocninné řady|Kondenzační a Leibnizův test, absolutní konvergence a mocninné řady]] · 0,999… = 1, Cauchyho kondenzační test, 1/(n ln n), alternující řada, Leibnizův test, odhad chyby, absolutní a neabsolutní konvergence, ∑ sin n/n², záměna pořadí limit, eˣ = ∑ xⁿ/n!, mocninná řada, poloměr konvergence, R = 1/L, krajní body
+- **10. 12. 2026** [[MA1 22 – Derivování mocninných řad a modely s diferenciálními rovnicemi|Derivování mocninných řad a modely s diferenciálními rovnicemi]] · derivování a integrování mocninných řad, f″ + f = 0 řadou, řada pro cos x, diferenciální rovnice, model prokrastinace, panic point, Newtonův zákon ochlazování, káva na 58 °C, závaží na pružině, Alice a Bob, Romeo a Julie maticově
 
 ## Slovníček pojmů
 
@@ -74,6 +75,7 @@ tags: [predmet, MA1]
 - [[derivace v bodě]] · Okamžitá rychlost změny: limita (f(p+h) − f(p))/h, směrnice tečny; musí být reálné číslo.
 - [[derivace vyššího řádu]] · Derivace derivace: f″ = (f′)′, obecně f⁽ᵏ⁾; „alespoň n derivací v p“ = existuje f⁽ⁿ⁾(p).
 - [[desetinný rozvoj]] · 0,a₁a₂… je součet řady ∑ aₙ/10ⁿ; proto 0,999… = 1.
+- [[diferenciální rovnice]] · Rovnice pro neznámou funkci a její derivace; řešení je funkce, počáteční podmínka určí start.
 - [[dolní součet]] · Součet obdélníků pod grafem s výškou minima na každém kousku dělení.
 - [[doplnění na čtverec]] · Kvadratický výraz přepíšeš na (t + něco)² + konstanta.
 - [[dosazení mezí]] · [F]ₐᵇ = F(b) − F(a): dosaď horní mez, dosaď dolní, odečti.
@@ -153,6 +155,9 @@ tags: [predmet, MA1]
 - [[metoda per partes]] · ∫ f′g = [fg]ₐᵇ − ∫ fg′: otočené pravidlo pro derivaci součinu.
 - [[minimum]] · Dolní odhad, který sám leží v množině. Každá neprázdná podmnožina ℕ ho má.
 - [[mocninná řada]] · ∑ aₙ(x − p)ⁿ, „polynom nekonečného stupně“ se středem p.
+- [[model prokrastinace]] · Ẇ = K/((T₁ − t) + α): práce zrychluje k deadline, α brání výbuchu do nekonečna.
+- [[model Romea a Julie]] · Soustava Ṙ = aR + bJ, J̇ = cR + dJ, maticově ẋ = Ax; vývoj určuje matice.
+- [[model závaží na pružině]] · mÿ + cẏ + ky = F₀ cos ωt: setrvačnost, tlumení, pružina a periodická vnější síla.
 - [[následník]] · Další číslo v řadě: succ(n) = n ∪ {n}, tedy n + 1.
 - [[násobnost kořene]] · Kolikrát lze z polynomu vytknout závorku (x − p).
 - [[neabsolutní konvergence]] · ∑ aₙ konverguje, ∑ |aₙ| ne; např. ∑ (−1)ⁿ/n.
@@ -166,6 +171,7 @@ tags: [predmet, MA1]
 - [[neurčitý výraz]] · 0/0, ∞/∞, 0 · ∞, 1^∞…: z limit částí nepoznáš výsledek, musí se počítat dál.
 - [[nevlastní integrál]] · Integrál funkce, která je spojitá jen do kraje intervalu (u kraje může utíkat do nekonečna nebo nebýt definovaná): spočítáš plochu do x a pošleš x ke kraji.
 - [[nevlastní limita]] · Limita rovná ±∞. Vlastní je reálné číslo; rozhoduje výsledek, ne směr.
+- [[Newtonův zákon ochlazování]] · Ṫ = −k(T − T_env): rozdíl teplot klesá exponenciálně, T(t) = (T₀ − T_env)e^(−kt) + T_env.
 - [[nezápornost integrálu]] · f ≥ 0 na [a; b] ⇒ ∫ₐᵇ f ≥ 0; důsledek omezenosti.
 - [[norma]] · „délka“ vektoru: nezáporná, homogenní, trojúhelníková nerovnost.
 - [[norma indukovaná skalárním součinem]] · ‖x‖ = √⟨x ∣ x⟩; každý skalární součin dá normu, obráceně ne.
@@ -183,6 +189,7 @@ tags: [predmet, MA1]
 - [[ostrý lokální extrém]] · Kolem p jsou všechny hodnoty přísně větší (ostré minimum) nebo přísně menší (ostré maximum).
 - [[otevřené ε-okolí funkce]] · Uε(f) = {g ∣ ‖f − g‖ < ε}; v sup-normě pás ±ε kolem grafu.
 - [[p-řada]] · ∑ 1/nᵖ, měřítko pro srovnávání řad.
+- [[panic point]] · Čas, kdy práce W dosáhne kapacity V_max; t_panic = T₁ + α − (T₁ − T₀ + α)e^(−V_max/K).
 - [[parciální zlomek]] · Nejjednodušší kostka racionálních funkcí: ve jmenovateli mocnina jednoho ireducibilního polynomu, v čitateli konstanta (u lineárního) nebo lineární výraz (u kvadratického).
 - [[per partes se zacyklením]] · U exponenciála krát sin/cos dají dvě per partes zase původní integrál I; vznikne rovnice I = (známé) − I a z ní se I vyjádří.
 - [[podmnožina]] · A ⊆ B: všechno z A je i v B. Prázdná množina je podmnožinou čehokoliv.
@@ -205,6 +212,7 @@ tags: [predmet, MA1]
 - [[první moment]] · Otáčivý účinek hmoty vzhledem k počátku: ∫ₐᵇ t · f(t) dt.
 - [[racionální čísla]] · Zlomky; jedno číslo je celá rodina zlomků 2/−3 = 4/−6 = 6/−9.
 - [[racionální funkce]] · „Zlomek z polynomů“: polynom lomeno nenulový polynom, definovaný všude, kde jmenovatel není nula.
+- [[řada pro kosinus]] · cos x = 1 − x²/2! + x⁴/4! − …, vyjde řešením f″ + f = 0 řadou; poloměr +∞.
 - [[řada s nezápornými členy]] · Jen se přičítá, takže částečné součty neklesají a řada nemůže kmitat.
 - [[reálná čísla]] · Racionální přímka se zaplněnými dírami: úplné uspořádané těleso Dedekindových řezů.
 - [[rekurzivní definice]] · Úloha spočítaná pomocí o krok menší úlohy plus kotva, kde se zastavit.
@@ -251,8 +259,10 @@ tags: [predmet, MA1]
 - [[věta o derivaci integrálu podle horní meze]] · f spojitá ⇒ (∫ₐˣ f)′ = f(x) na [a; b].
 - [[věta o derivaci inverzní funkce]] · (f⁻¹)′(q) = 1/f′(f⁻¹(q)), když f′ je spojitá a nenulová.
 - [[věta o derivaci složené funkce]] · Chain Rule: (g ∘ f)′(p) = g′(f(p)) · f′(p), derivace vrstev se násobí.
+- [[věta o derivování mocninných řad]] · Mocninnou řadu jde uvnitř intervalu konvergence derivovat člen po členu, poloměr zůstane R.
 - [[věta o detekci limity]] · Limitu určí substituce se stejnou limitou, jejichž obrazy pokryjí kus směru.
 - [[věta o extrémech]] · EVT: spojitá funkce na [a; b] nabývá maxima i minima.
+- [[věta o integrování mocninných řad]] · Mocninnou řadu jde uvnitř intervalu konvergence integrovat člen po členu, poloměr zůstane R.
 - [[věta o ireducibilních reálných polynomech]] · Nad ℝ jsou nerozložitelné jen lineární polynomy a kvadratické se záporným diskriminantem, protože komplexní kořeny chodí v párech z, z̄.
 - [[věta o jednoznačnosti limity]] · Limita ve směru je nejvýš jedna.
 - [[věta o L²-skalárním součinu]] · ∫ₐᵇ fg je skalární součin na C([a; b]) a √∫ₐᵇ f² je norma.

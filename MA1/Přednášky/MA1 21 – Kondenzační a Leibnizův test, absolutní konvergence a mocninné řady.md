@@ -277,7 +277,7 @@ Druhá část (handout 11B) je o řadách, jejichž členy nejsou konstanty, ale
 > Řady (2)–(4) mají stejné $R = 1$, a přesto se v krajních bodech chovají všemi možnými způsoby. Krajní body dosaď a vyšetři jako číselné řady (nutná podmínka, p-řady, Leibniz). A pozor na střed: pro $\sum a_n(x - 2)^n$ s $R = 1$ jsou krajní body $1$ a $3$, ne $\pm 1$.
 
 > [!navic] Co následuje · slajdy 10–17
-> Uvnitř intervalu konvergence jde mocninnou řadu derivovat i integrovat člen po členu a poloměr konvergence se nezmění. Tím se zpětně ospravedlní výpočet $f' = f$ u exponenciály. Hlavní využití: řešení diferenciálních rovnic ve tvaru mocninné řady (například $f'' + f = 0$, $f(0) = 1$, $f'(0) = 0$ vede na řadu pro $\cos x$). Podrobněji v B0B01MA2.
+> Uvnitř intervalu konvergence jde mocninnou řadu derivovat i integrovat člen po členu a poloměr konvergence se nezmění. Tím se zpětně ospravedlní výpočet $f' = f$ u exponenciály. Hlavní využití: řešení diferenciálních rovnic ve tvaru mocninné řady (například $f'' + f = 0$, $f(0) = 1$, $f'(0) = 0$ vede na řadu pro $\cos x$). Probírá se v [[MA1 22 – Derivování mocninných řad a modely s diferenciálními rovnicemi|MA1 22]] ([[věta o derivování mocninných řad]], [[řada pro kosinus]]).
 
 ## Kartičky
 
@@ -357,4 +357,4 @@ Druhá část (handout 11B) je o řadách, jejichž členy nejsou konstanty, ale
 > $0{,}999\ldots = \sum_{n \ge 1}\frac{9}{10^n} = \frac{9/10}{1 - 1/10} =$ **$1$**. $0{,}1666\ldots = \frac{1}{10} + \sum_{n \ge 2}\frac{6}{10^n} = \frac{1}{10} + \frac{6/100}{9/10} = \frac{1}{10} + \frac{1}{15} =$ **$\frac{1}{6}$**.
 
 ---
-← [[MA1 20 – Srovnání v limitě, integrální test, p-řady, podílový a odmocninový test|3. 12. 2026 Srovnání v limitě, integrální test, p-řady, podílový a odmocninový test]]
+← [[MA1 20 – Srovnání v limitě, integrální test, p-řady, podílový a odmocninový test|3. 12. 2026 Srovnání v limitě, integrální test, p-řady, podílový a odmocninový test]] · [[MA1 22 – Derivování mocninných řad a modely s diferenciálními rovnicemi|10. 12. 2026 Derivování mocninných řad a modely s diferenciálními rovnicemi]] →
