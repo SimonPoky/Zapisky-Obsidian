@@ -350,4 +350,4 @@ Dyadický rozvoj je jen jiný zápis $A = U\Sigma V^{\mathsf{T}}$: matice $U\Sig
 > Vlastní čísla $3$ a $-1$ s $\vec{w}_1 = \frac{1}{\sqrt{2}}(1; 1)$, $\vec{w}_2 = \frac{1}{\sqrt{2}}(1; -1)$. **$\sigma_1 = 3$, $\sigma_2 = \vert -1\vert = 1$**, $\vec{v}_i = \vec{w}_i$, $\vec{u}_1 = \vec{w}_1$, $\vec{u}_2 = A\vec{w}_2 = -\vec{w}_2$: záporné znaménko se přesune do levého vektoru.
 
 ---
-← [[LAG 21 – QR rozklad, lineární regrese, ortogonální a symetrické matice|9. 12. 2026 QR rozklad, lineární regrese, ortogonální a symetrické matice]]
+← [[LAG 21 – QR rozklad, lineární regrese, ortogonální a symetrické matice|9. 12. 2026 QR rozklad, lineární regrese, ortogonální a symetrické matice]] · [[LAG 23 – Pseudoinverze a afinní podprostory|16. 12. 2026 Pseudoinverze a afinní podprostory]] →

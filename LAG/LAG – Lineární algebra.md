@@ -10,7 +10,7 @@ tags: [predmet, LAG]
 
 [Poznámky k přednáškám (PDF) ↗](https://math.fel.cvut.cz/cz/lide/gromadan/LA26/notes.pdf) · [Stránka přednášky ↗](https://math.fel.cvut.cz/cz/lide/gromadan/lag26p.html) · [Sbírka příkladů (Velebil) ↗](https://math.fel.cvut.cz/en/people/velebil/files/lag_2026_podzim/lag_sbirka_2026_01_21.pdf)
 
-**Kartičky:** 575 povinných + 193 příkladů · [otevřít aplikaci ↗](https://claude.ai/artifact/3CKfKeuwtwrWiz3FSfSh5B) · [[Archiv přednášek#Kartičky|jak to funguje]]
+**Kartičky:** 609 povinných + 201 příkladů · [otevřít aplikaci ↗](https://claude.ai/artifact/3CKfKeuwtwrWiz3FSfSh5B) · [[Archiv přednášek#Kartičky|jak to funguje]]
 
 ## Přednášky
 
@@ -36,6 +36,7 @@ tags: [predmet, LAG]
 - **4. 12. 2026** [[LAG 20 – Gramova matice, pozitivně definitní matice a metoda nejmenších čtverců|Gramova matice, pozitivně definitní matice a metoda nejmenších čtverců]] · symetrická matice ♥, pozitivně definitní matice ♥, ⟨x∣y⟩ = xᵀAy, A = TᵀT, spektrální kritérium, Sylvesterovo kritérium, Gramova matice, G = AᵀA, projekce pomocí Gramovy matice, Gram a LN, matice ortogonální projekce, metoda nejmenších čtverců, normální rovnice
 - **9. 12. 2026** [[LAG 21 – QR rozklad, lineární regrese, ortogonální a symetrické matice|QR rozklad, lineární regrese, ortogonální a symetrické matice]] · projekce přes AG⁻¹Aᵀ a přes ONB, P² = P = Pᵀ, matice s ortonormálními sloupci, QR rozklad, nejmenší čtverce přes Rx = Qᵀb, interpolační polynom, lineární regrese, linearizace logaritmem (kapacita kondenzátoru), ortogonální matice, AᵀA = E ⟺ A⁻¹ = Aᵀ, det = ±1, ortogonální grupa, symetrická ⟺ ⟨x∣Ay⟩ = ⟨Ax∣y⟩, kolmost vlastních vektorů, spektrální věta, ortogonální diagonalizace A = UDUᵀ
 - **11. 12. 2026** [[LAG 22 – Spektrální rozklad a singulární rozklad|Spektrální rozklad a singulární rozklad]] · A = UDUᵀ geometricky (otoč, natáhni, otoč zpět), D = UᵀAU, xᵀy a xyᵀ, vnější součin a hodnost 1, AB jako součet vnějších součinů, projekce uuᵀ, spektrální rozklad Σ λᵢPᵢ, Aᵏ = Σ λᵢᵏPᵢ, obdélníková diagonální matice, singulární rozklad A = UΣVᵀ, singulární hodnoty a vektory, dyadický rozvoj, SVD zkosení a matice 2 × 3
+- **16. 12. 2026** [[LAG 23 – Pseudoinverze a afinní podprostory|Pseudoinverze a afinní podprostory]] · (AB)⁻¹ = B⁻¹A⁻¹, inverze ze SVD A⁻¹ = VΣ⁻¹Uᵀ, pravá a levá inverze, nejkratší vzor kolmý k jádru, Mooreova–Penroseova pseudoinverze, Penroseovy podmínky, A⁺ = VΣ⁺Uᵀ, body a vektory, afinní obal a afinní kombinace, afinní podprostor a zaměření, nadrovina, rovnoběžné, různoběžné a mimoběžné podprostory, Q ⊆ R ⟺ a − b ∈ W, různoběžnost ⟺ a − b ∈ V + W
 
 ## Zápočtové testy
 
@@ -116,6 +117,9 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 
 - [[abelovská grupa]] · Grupa, ve které nezáleží na pořadí: xy = yx; třeba (ℤ, +).
 - [[adjungovaná matice]] · Matice algebraických doplňků, ale transponovaná: na místě (i, j) stojí doplněk prvku z místa (j, i).
+- [[afinní kombinace]] · Vážený průměr bodů s váhami se součtem 1, (1 − t)a + tb; na rozdíl od součtu bodů nezávisí na počátku.
+- [[afinní obal]] · aff{a, b} = {(1 − t)a + tb}: přímka, která prochází dvěma body.
+- [[afinní podprostor]] · Lineární podprostor posunutý z počátku, Q = a + V; přímky a roviny kdekoli, množiny řešení soustav.
 - [[algebraická násobnost]] · Kolikrát se vlastní číslo opakuje jako kořen charakteristického polynomu.
 - [[algebraický doplněk]] · Determinant matice, která zbude po škrtnutí řádku a sloupce daného prvku, se znaménkem podle šachovnice (+ v levém horním rohu).
 - [[alternativní definice lineární závislosti]] · LZ právě když je některý vektor kombinací ostatních (i jen předchozích).
@@ -173,9 +177,11 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[identické zobrazení]] · Zobrazení „nedělej nic“, id(x) = x; lineární, při skládání hraje roli jedničky.
 - [[injektivní zobrazení]] · Prosté: různé vstupy mají různé výstupy, f(x₁) = f(x₂) ⇒ x₁ = x₂.
 - [[interpolační polynom]] · Polynom stupně ≤ n přesně přes n + 1 bodů; koeficienty z lineární soustavy.
+- [[inverze součinu matic]] · (AB)⁻¹ = B⁻¹A⁻¹: inverze složení vrací kroky v obráceném pořadí.
 - [[inverze v permutaci]] · Dvojice i < j s π(i) > π(j), „předběhnutí“; v obrázku šipek křížení.
 - [[inverzní matice]] · A⁻¹ s A⁻¹A = E: matice inverzního zobrazení, existuje jen k regulární matici.
 - [[inverzní matice pomocí adjungované matice]] · Inverzi jde napsat vzorcem: adjungovaná matice vydělená determinantem.
+- [[inverzní matice ze singulárního rozkladu]] · Regulární A = UΣVᵀ má A⁻¹ = VΣ⁻¹Uᵀ, singulární hodnoty se obrátí.
 - [[inverzní zobrazení]] · Bijekce puštěná pozpátku: f⁻¹(y) je ten jediný x s f(x) = y.
 - [[izomorfismus]] · Lineární bijekce V → W: převodník, který zachová sčítání i násobení.
 - [[izomorfní prostory]] · V ≅ W, existuje mezi nimi izomorfismus; chová se jako rovnost.
@@ -192,6 +198,7 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[kritérium diagonalizovatelnosti]] · Diagonalizovatelná ⟺ n vlastních čísel s násobnostmi a geometrická = algebraická násobnost u každého.
 - [[kritérium linearity]] · Lineární právě když A(αx + y) = αAx + Ay: místo dvou podmínek stačí jedna.
 - [[Kroneckerovo delta]] · δᵢⱼ = 1 pro i = j, jinak 0; v součtu vybere jediný člen.
+- [[levá inverze]] · CA = E: vrátí každý obraz na jeho jediný vzor; existuje pro prostou A.
 - [[lineární forma]] · Lineární zobrazení z prostoru do čísel, třeba y ↦ 2y₁ − y₂ + 3y₃.
 - [[lineární kombinace]] · Recept „vezmi α₁ krát první vektor, α₂ krát druhý… a všechno sečti“. Čísla αᵢ jsou dávky jednotlivých ingrediencí.
 - [[lineární nezávislost]] · Nula jde z vektorů namíchat jen triviálně, žádný vektor není navíc. Např. ((1; 0), (0; 1)).
@@ -218,10 +225,12 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[matice zobrazení v kanonické bázi]] · Matice (Ae₁ ⋯ Aeₙ): sloupce jsou obrazy jednotkových vektorů, Ax je pak matice krát x.
 - [[maximová norma]] · ‖x‖∞ = největší absolutní hodnota složky; norma, ale ne ze skalárního součinu.
 - [[metoda nejmenších čtverců pomocí QR rozkladu]] · S A = QR stačí vyřešit trojúhelníkovou soustavu Rx = Qᵀb.
+- [[mimoběžné afinní podprostory]] · Nejsou rovnoběžné a nemají společný bod; poprvé v ℝ³.
 - [[množina lineárních zobrazení]] · Lin(V, W), katalog všech lineárních zobrazení z V do W.
 - [[monomorfismus]] · Lineární zobrazení, které je prosté; ekvivalentně ker A = {0}.
 - [[multilinearita determinantu]] · Determinant je lineární v každém sloupci (i řádku) zvlášť: součet v jednom sloupci se rozdělí na dva determinanty a násobek se vytkne.
 - [[multilineární zobrazení]] · Zobrazení více proměnných, které je lineární v každé proměnné zvlášť, když ostatní zmrazíš.
+- [[nadrovina]] · Afinní podprostor dimenze n − 1, popsaný jednou rovnicí: přímka v rovině, rovina v prostoru.
 - [[netriviální lineární kombinace]] · Kombinace s aspoň jedním nenulovým koeficientem.
 - [[nilpotentní matice]] · Nᵏ = O pro nějaké k; diagonalizovatelná je jen nulová.
 - [[normální rovnice]] · Přibližné řešení metodou nejmenších čtverců dostaneš tak, že soustavu vynásobíš zleva Aᵀ a vyřešíš přesně.
@@ -248,6 +257,7 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[ortonormální báze]] · Báze z kolmých vektorů délky 1, třeba kanonická báze.
 - [[ortonormální posloupnost]] · Ortogonální posloupnost, ve které má každý vektor délku 1: ⟨xᵢ∣xⱼ⟩ = δᵢⱼ.
 - [[parametrický tvar řešení]] · Každá neznámá jako výraz v parametrech: x = 3 + t − 2s, y = t, z = s.
+- [[Penroseovy podmínky]] · AXA = A, XAX = X a symetrické AX, XA: čtyři rovnosti, které určují pseudoinverzi jednoznačně.
 - [[permutace]] · Bijekce {1, …, n} → {1, …, n}, přeházení pořadí; všechny tvoří grupu Sₙ s n! prvky.
 - [[pivot]] · První nenulové číslo nenulového řádku stupňovité matice; počet pivotů = hodnost.
 - [[podgrupa]] · Neprázdná část grupy uzavřená na operaci a inverze; obdoba podprostoru.
@@ -258,17 +268,22 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[posloupnosti]] · Nekonečně dlouhý sloupec čísel. Sčítá se člen po členu.
 - [[pozitivně definitní matice]] · Symetrická matice, pro kterou je xᵀAx („délka na druhou“ v jejím skalárním součinu) kladné pro každý nenulový vektor.
 - [[pozitivně semidefinitní matice]] · Symetrická matice se všemi vlastními čísly ≥ 0, značí se A ≥ 0.
+- [[pravá inverze]] · AB = E: ke každému výstupu vybere jeden vzor; existuje pro A, která je na.
 - [[přibližné řešení metodou nejmenších čtverců]] · Když soustava Ax = b nemá řešení (víc rovnic než neznámých, chyby měření), vezmi x, pro které je vektor chyb Ax − b nejkratší, tedy součet čtverců odchylek nejmenší.
 - [[prostor funkcí]] · Funkce je vektor, jehož „pozice“ nejsou 1, …, n, ale prvky množiny A. Hodnota f(t) je složka na pozici t.
 - [[prostor polynomů stupně nejvýše n]] · Polynomy se stupněm nejvýše n; podprostor 𝔽[x] dimenze n + 1.
 - [[průnik podprostorů]] · Vektory ležící v obou podprostorech; vždy obsahuje 0.
+- [[pseudoinverze]] · A⁺: nedosažitelný výstup promítne do obrazu a vezme nejkratší vzor průmětu; pro regulární A je to A⁻¹.
+- [[pseudoinverze ze singulárního rozkladu]] · A⁺ = VΣ⁺Uᵀ: obrátí jen nenulové singulární hodnoty.
 - [[Pythagorova věta]] · Pro kolmé vektory je ‖x + y‖² = ‖x‖² + ‖y‖².
 - [[QR rozklad]] · A = QR: Q jsou ortonormalizované sloupce A z Grama–Schmidta, R horní trojúhelníková.
 - [[regulární matice]] · Čtvercová matice, pro kterou je x ↦ Ax izomorfismus; má inverzi.
 - [[regulární operátor]] · Lineární operátor V → V, který je bijekcí.
 - [[reprezentace lineární formy skalárním součinem]] · Každá lineární forma na ℝⁿ je skalární součin s vektorem svých koeficientů (Rieszova věta).
+- [[rovnoběžné afinní podprostory]] · Zaměření jednoho leží v zaměření druhého, V ≤ W nebo W ≤ V; i vnořené a totožné.
 - [[rozšířená matice soustavy]] · Soustava zapsaná jen čísly: koeficienty u neznámých v tabulce, pravé strany za svislou čarou. Neznámé se nepíšou, poznají se podle sloupce.
 - [[rozvoj determinantu]] · Determinant spočítáš z libovolného jednoho řádku nebo sloupce: každý jeho prvek vynásob jeho algebraickým doplňkem a sečti.
+- [[různoběžné afinní podprostory]] · Nejsou rovnoběžné a protnou se.
 - [[Sarrusovo pravidlo]] · Pomůcka pro determinant 3 × 3: opiš pod matici první dva řádky, tři součiny „dolů doprava“ přičti, tři „dolů doleva“ odečti.
 - [[singulární hodnota]] · σᵢ = √λᵢ(AᵀA) > 0, o kolik matice natahuje v hlavních kolmých směrech.
 - [[singulární matice]] · Čtvercová matice, která není regulární: zobrazení x ↦ Ax slepí dva různé vektory, takže nemá inverzi a soustava Ax = b nemá jediné řešení.
@@ -278,6 +293,7 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[skalární násobek lineárního zobrazení]] · (αA)x = α(Ax): nejdřív zobraz, pak vynásob.
 - [[sloupcové vektory]] · Sloupce n čísel. Nejběžnější lineární prostor; skoro všechno se do něj nakonec převede.
 - [[složené zobrazení]] · BA = B ∘ A: nejdřív A, potom B, čte se zprava doleva jako g(f(x)).
+- [[směrové vektory]] · Generátory zaměření; vektory, kterými se po afinním podprostoru dá jít.
 - [[součet lineárních zobrazení]] · (A + B)x = Ax + Bx: sčítá se bod po bodu.
 - [[součet podprostorů]] · Všechny součty v + w; nejmenší podprostor obsahující V i W, obdoba sjednocení.
 - [[součin matic]] · Řádek krát sloupec; j-tý sloupec AB je A krát j-tý sloupec B. Obecně AB ≠ BA.
@@ -359,6 +375,7 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[věta o řádkových úpravách a regulární matici]] · A jde upravit na B, právě když B = TA pro regulární T.
 - [[věta o regularitě a determinantu]] · Čtvercová matice je regulární, právě když má nenulový determinant.
 - [[věta o rozkladu pozitivně definitní matice]] · Matice je pozitivně definitní, právě když je „čtvercem“ TᵀT nějaké regulární matice.
+- [[věta o různoběžnosti]] · Nerovnoběžné a + V, b + W se protnou právě když a − b ∈ V + W.
 - [[věta o skalárním součinu v ortonormální bázi]] · V ortonormální bázi se každý skalární součin počítá jako standardní ze souřadnic.
 - [[věta o součtu obalů]] · span M + span N = span(M ∪ N): generátory součtu se sjednotí.
 - [[věta o součtu podprostorů]] · Součet dvou podprostorů je podprostor (sjednocení obecně ne).
@@ -370,6 +387,7 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[věta o vlastním podprostoru]] · Vlastní vektory k jednomu λ spolu s nulou tvoří podprostor, jádro A − λ·id.
 - [[věta o vlastnostech lineárního prostoru]] · Nulový i opačný vektor jsou jediné, α ⊙ x = 0 jen pro α = 0 nebo x = 0 a −x = (−1) ⊙ x.
 - [[věta o vlastnostech normy]] · Norma ze skalárního součinu je kladná, absolutně homogenní, splňuje trojúhelníkovou nerovnost i rovnoběžníkovou rovnost.
+- [[věta o vnoření rovnoběžných podprostorů]] · Při V ≤ W je a + V ⊆ b + W právě když a − b ∈ W: stačí ověřit jeden bod.
 - [[věta o výběru báze]] · Z konečné generující množiny jde vybrat bázi.
 - [[věta o zachování lineárních kombinací]] · Obraz lineární kombinace je stejná kombinace obrazů.
 - [[věta o zadání lineárního zobrazení na bázi]] · Obrazy vektorů báze jdou zvolit libovolně a určí lineární zobrazení jednoznačně.
@@ -385,6 +403,7 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 - [[vzorec pro inverzní matici 2 × 2]] · Na hlavní diagonále prohoď a a d, na vedlejší změň znaménka b a c a všechno vyděl determinantem.
 - [[vzorec pro ortogonální projekci]] · Projekce do V je součet průmětů na vektory ortogonální báze V.
 - [[zachování hodnosti při řádkových úpravách]] · Řádkové úpravy mění obraz matice, ale ne jeho dimenzi: rank TA = rank A.
+- [[zaměření]] · Lineární podprostor V v zápisu Q = a + V, tedy všechny rozdíly bodů Q; určené jednoznačně.
 - [[zbytková třída]] · [i] = {i + kn | k ∈ ℤ}: všechna čísla se stejným zbytkem po dělení n.
 - [[zlatý řez]] · Číslo φ₊ = (1 + √5)/2 ≈ 1,618, jediné kladné číslo, jehož druhá mocnina je o 1 větší než ono samo.
 - [[znaménko permutace]] · sgn π = (−1)^(počet inverzí): +1 sudá, −1 lichá permutace.
@@ -403,7 +422,7 @@ Stejný formát jako u 1. testu: jedna definice ze seznamu, napsaná přesně, s
 
 | část | pravidla |
 |---|---|
-| Zápočtové testy | 2 testy, nejspíš v 8. a 12. týdnu. Každý max. 20 b., na úspěch aspoň 10 b. Opravný termín bude hromadný. |
+| Zápočtové testy | 2 testy, nejspíš v 8. a 12. týdnu. Každý max. 20 b., na úspěch aspoň 10 b. Opravný termín je hromadný ve středu 6. 1. 2027 večer, přihlásit se přes KOS. |
 | Zkoušková písemka | 60 minut, 3 části po 20 b.: A kvíz (správně +5, špatně −2), B definice a důkaz, C výpočet. Nutné minimum je 30 b. |
 | Bonus ze semestru | Body z testů minus 3 b. za každý absolvovaný pokus (oba testy napoprvé: −6 b.) plus body za kvízy. |
 | Ústní zkouška | Nepovinná, od 45 b. celkem. Lze získat až +15 b., ztratit nejvýš 5 b. |
